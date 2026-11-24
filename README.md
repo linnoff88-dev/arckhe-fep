@@ -1,4 +1,4 @@
-﻿# ðŸŽ“ FEP - Fundamentos e Engenharia de Prompt
+# ðŸŽ“ FEP - Fundamentos e Engenharia de Prompt
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -9,8 +9,8 @@
 > **Do Zero ao Especialista em Engenharia de Prompt e Agentes de IA**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://inematds.github.io/FEP/)
-[![Portuguese](https://img.shields.io/badge/Language-Portuguese-green)](https://github.com/inematds/FEP)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/
+[![Portuguese](https://img.shields.io/badge/Language-Portuguese-green)](https://github.com/linnoff88-dev/FEP)
 
 ---
 
@@ -179,7 +179,7 @@ Quer ajudar a construir a plataforma?
 
 **Contribua:**
 ```bash
-git clone https://github.com/inematds/FEP.git
+git clone https://github.com/linnoff88-dev/FEP.git
 cd FEP
 # Leia docs/front-end-spec.md para entender o design
 # Use docs/ai-ui-generation-prompt.md para gerar o cÃ³digo
@@ -326,7 +326,7 @@ FEP/
 ContribuiÃ§Ãµes sÃ£o bem-vindas! Aqui estÃ¡ como vocÃª pode ajudar:
 
 ### 1. Reportar Erros
-- Encontrou um erro no conteÃºdo? [Abra uma issue](https://github.com/inematds/FEP/issues)
+- Encontrou um erro no conteÃºdo? [Abra uma issue](https://github.com/linnoff88-dev/FEP/issues)
 - SugestÃµes de melhoria sÃ£o sempre bem-vindas!
 
 ### 2. Melhorar o ConteÃºdo
@@ -366,8 +366,8 @@ Este projeto estÃ¡ licenciado sob a **MIT License** - veja o arquivo [LICENSE]
 
 **Manus** - Especialista em Engenharia de Prompt
 
-ðŸ“§ **Contato:** inematds@gmail.com
-ðŸ”— **GitHub:** [@inematds](https://github.com/inematds)
+ðŸ“§ **Contato:** linnoff88-dev@gmail.com
+ðŸ”— **GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
@@ -388,8 +388,8 @@ Se este curso foi Ãºtil para vocÃª:
 Precisa de ajuda?
 
 - ðŸ“– **DocumentaÃ§Ã£o:** Leia os materiais do curso
-- ðŸ’¬ **Issues:** [GitHub Issues](https://github.com/inematds/FEP/issues)
-- ðŸ“§ **Email:** inematds@gmail.com
+- ðŸ’¬ **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/FEP/issues)
+- ðŸ“§ **Email:** linnoff88-dev@gmail.com
 
 ---
 
@@ -428,7 +428,7 @@ Precisa de ajuda?
 
 **Feito com â¤ï¸ para a comunidade de IA em PortuguÃªs**
 
-[![Star on GitHub](https://img.shields.io/github/stars/inematds/FEP?style=social)](https://github.com/inematds/FEP)
+[![Star on GitHub](https://img.shields.io/github/stars/linnoff88-dev/FEP?style=social)](https://github.com/linnoff88-dev/FEP)
 
 </div>
 

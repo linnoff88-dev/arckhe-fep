@@ -3,11 +3,11 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"/>
-<meta content="fep" name="inema-course"/>
-<script data-inema-antifouc="">
-    (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('inema.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'inema-dark'),m={'inema-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})();
+<meta content="fep" name="ARCKHÉ-course"/>
+<script data-ARCKHÉ-antifouc="">
+    (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})();
     </script>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "fep",
   "tracks": [
@@ -222,7 +222,7 @@
         /* Theme Toggle */
         .theme-toggle { position: fixed; top: 1rem; right: 1rem; width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s; z-index: 9999; }
 
-        /* INEMA Light Mode Overrides - Base */
+        /* ARCKHÉ Light Mode Overrides - Base */
         html:not(.dark) body { background-color: #f8fafc; }
         html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
         html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
@@ -235,10 +235,10 @@
         html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
         html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 
-        /* INEMA Light Mode - Remove gradients */
+        /* ARCKHÉ Light Mode - Remove gradients */
         html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 
-        /* INEMA Light Mode - Special colors */
+        /* ARCKHÉ Light Mode - Special colors */
         html:not(.dark) .text-primary { color: #a16207; }
         html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
         html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
@@ -247,31 +247,31 @@
         html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
         html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
-        /* INEMA Light Mode - Nav */
+        /* ARCKHÉ Light Mode - Nav */
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
-        /* INEMA Light Mode - Trilha 1 (Iniciante - Emerald) */
+        /* ARCKHÉ Light Mode - Trilha 1 (Iniciante - Emerald) */
         html:not(.dark) .text-emerald-400 { color: #059669; }
         html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
         html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
         html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
         html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
 
-        /* INEMA Light Mode - Trilha 2 (Técnico - Blue) */
+        /* ARCKHÉ Light Mode - Trilha 2 (Técnico - Blue) */
         html:not(.dark) .text-blue-400 { color: #2563eb; }
         html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
         html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
         html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
         html:not(.dark) .hover\:text-blue-400:hover { color: #2563eb; }
 
-        /* INEMA Light Mode - Trilha 3 (Avançado - Purple) */
+        /* ARCKHÉ Light Mode - Trilha 3 (Avançado - Purple) */
         html:not(.dark) .text-purple-400 { color: #7c3aed; }
         html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
         html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
         html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
         html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
 
-        /* INEMA Light Mode - Trilha 4 (Masterclass - Amber) */
+        /* ARCKHÉ Light Mode - Trilha 4 (Masterclass - Amber) */
         html:not(.dark) .text-amber-400 { color: #92400e; }
         html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
         html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
@@ -280,35 +280,35 @@
     </style>
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="../assets/v2.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/FEP/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/FEP/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/FEP/es/" hreflang="es" rel="alternate"/></head>
-<body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors" data-inema-v2="2"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
-<a class="inema-skip" href="#conteudo">Ir al contenido</a>
-<nav aria-label="Navegación principal" class="inema-v2-nav">
-<div class="inema-v2-nav__inner">
-<div class="inema-v2-brand">
-<a class="inema-v2-brand__home" href="index.html">🎓 FEP</a>
-<span aria-hidden="true" class="inema-v2-brand__sep">|</span>
-<a class="inema-v2-brand__club" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors" data-ARCKHÉ-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<a class="ARCKHÉ-skip" href="#conteudo">Ir al contenido</a>
+<nav aria-label="Navegación principal" class="ARCKHÉ-v2-nav">
+<div class="ARCKHÉ-v2-nav__inner">
+<div class="ARCKHÉ-v2-brand">
+<a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a>
+<span aria-hidden="true" class="ARCKHÉ-v2-brand__sep">|</span>
+<a class="ARCKHÉ-v2-brand__club" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
-<div aria-label="Rutas" class="inema-v2-links"><a class="inema-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Principiante</span></a><a class="inema-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Técnico</span></a><a class="inema-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Avanzado</span></a><a class="inema-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div>
-<div class="inema-v2-actions">
-<button class="inema-v2-action" data-inema-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">Mi recorrido</span><span class="inema-v2-badge" data-count="0" data-inema-journey-badge=""></span></button>
-<button aria-expanded="false" class="inema-v2-action" data-inema-appearance-toggle="[data-inema-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Apariencia</span></button>
-<button aria-label="Cambiar tema" class="inema-v2-action" data-inema-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Tema</span></button>
+<div aria-label="Rutas" class="ARCKHÉ-v2-links"><a class="ARCKHÉ-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Principiante</span></a><a class="ARCKHÉ-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Técnico</span></a><a class="ARCKHÉ-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Avanzado</span></a><a class="ARCKHÉ-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div>
+<div class="ARCKHÉ-v2-actions">
+<button class="ARCKHÉ-v2-action" data-ARCKHÉ-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">Mi recorrido</span><span class="ARCKHÉ-v2-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span></button>
+<button aria-expanded="false" class="ARCKHÉ-v2-action" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Apariencia</span></button>
+<button aria-label="Cambiar tema" class="ARCKHÉ-v2-action" data-ARCKHÉ-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Tema</span></button>
 </div>
 </div>
-<div aria-label="Preferencias de apariencia" class="inema-appearance-pop inema-v2-appearance" data-inema-appearance="" data-open="false">
-<div class="inema-v2-appearance__group"><span class="inema-v2-appearance__label">Tema</span><div class="inema-segment">
-<button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Contraste</button>
+<div aria-label="Preferencias de apariencia" class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-ARCKHÉ-appearance="" data-open="false">
+<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Tema</span><div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Contraste</button>
 </div></div>
-<div class="inema-v2-appearance__group"><span class="inema-v2-appearance__label">Fuente y tamaño</span><div class="inema-segment">
-<button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button>
+<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Fuente y tamaño</span><div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div></div>
-<div class="inema-v2-appearance__group"><span class="inema-v2-appearance__label">Lectura</span><div class="inema-segment">
-<button data-inema-set-linewidth="60" type="button">Estrecha</button><button data-inema-set-linewidth="68" type="button">Media</button><button data-inema-set-linewidth="75" type="button">Amplia</button><button data-inema-set-leading="1.45" type="button">Compacta</button><button data-inema-set-leading="1.7" type="button">Cómodo</button>
+<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Lectura</span><div class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-linewidth="60" type="button">Estrecha</button><button data-ARCKHÉ-set-linewidth="68" type="button">Media</button><button data-ARCKHÉ-set-linewidth="75" type="button">Amplia</button><button data-ARCKHÉ-set-leading="1.45" type="button">Compacta</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button>
 </div></div>
-<div class="inema-v2-appearance__group"><span class="inema-v2-appearance__label">Acento</span><div class="inema-accent-grid">
-<button aria-label="Emerald" data-inema-set-accent="emerald" type="button"></button><button aria-label="Azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Rosa" data-inema-set-accent="rose" type="button"></button>
+<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Acento</span><div class="ARCKHÉ-accent-grid">
+<button aria-label="Emerald" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Rosa" data-ARCKHÉ-set-accent="rose" type="button"></button>
 </div></div>
 </div>
 </nav>
@@ -332,7 +332,7 @@
 <span class="text-sm text-gray-500 dark:text-gray-400 hidden md:inline">Ingeniería de prompts</span>
 </a>
 <span class="text-neutral-600 mx-2">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <!-- Desktop Menu -->
 <div class="hidden md:flex space-x-8 items-center">
@@ -354,7 +354,7 @@
 </div>
 <a class="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 font-medium transition-colors" href="exercicios.html">Ejercicios</a>
 <a class="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 font-medium transition-colors" href="recursos.html">Recursos</a>
-<a class="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 font-medium transition-colors flex items-center" href="https://github.com/inematds/FEP" target="_blank">
+<a class="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 font-medium transition-colors flex items-center" href="https://github.com/linnoff88-dev/FEP" target="_blank">
 <svg class="w-5 h-5 mr-1" fill="currentColor" viewbox="0 0 24 24">
 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path>
 </svg>
@@ -377,17 +377,17 @@
 <a class="block py-2 text-gray-600 dark:text-gray-300 hover:text-amber-500 dark:hover:text-amber-400" href="nivel-masterclass.html">👑 Masterclass</a>
 <a class="block py-2 text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400" href="exercicios.html">Ejercicios</a>
 <a class="block py-2 text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400" href="recursos.html">🎁 Recursos</a>
-<a class="block py-2 text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400" href="https://github.com/inematds/FEP" target="_blank">GitHub</a>
+<a class="block py-2 text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400" href="https://github.com/linnoff88-dev/FEP" target="_blank">GitHub</a>
 </div>
 </div>
 </nav>
 <!-- Hero Section -->
 <main id="conteudo">
-<aside aria-label="Progreso de esta página" class="inema-v2-page-tools">
-<div><div class="inema-v2-page-tools__eyebrow">Curso FEP</div><div class="inema-v2-page-tools__title">Tu recorrido por la Ingeniería de Prompts</div><div class="inema-v2-page-tools__counter" data-inema-section-counter=""></div></div>
-<div aria-label="Progreso: Tu recorrido por la ingeniería de prompts" aria-valuemax="100" aria-valuemin="0" class="inema-v2-meter" data-inema-meter="curso" role="progressbar">
-<div class="inema-v2-meter__row"><span data-inema-meter-frac="">0 de 0</span><strong data-inema-meter-pct="">0%</strong></div>
-<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
+<aside aria-label="Progreso de esta página" class="ARCKHÉ-v2-page-tools">
+<div><div class="ARCKHÉ-v2-page-tools__eyebrow">Curso FEP</div><div class="ARCKHÉ-v2-page-tools__title">Tu recorrido por la Ingeniería de Prompts</div><div class="ARCKHÉ-v2-page-tools__counter" data-ARCKHÉ-section-counter=""></div></div>
+<div aria-label="Progreso: Tu recorrido por la ingeniería de prompts" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-v2-meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div class="ARCKHÉ-v2-meter__row"><span data-ARCKHÉ-meter-frac="">0 de 0</span><strong data-ARCKHÉ-meter-pct="">0%</strong></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
 </aside>
 <section class="relative py-24 overflow-hidden">
@@ -641,8 +641,8 @@
 <div>
 <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white">Comunidad</h3>
 <ul class="space-y-2 text-gray-600 dark:text-gray-500">
-<li><a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="https://github.com/inematds/FEP" target="_blank">GitHub</a></li>
-<li><a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="mailto:inematds@gmail.com">Contacto</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="https://github.com/linnoff88-dev/FEP" target="_blank">GitHub</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="mailto:linnoff88-dev@gmail.com">Contacto</a></li>
 </ul>
 </div>
 </div>
@@ -687,6 +687,6 @@
     </script>
 <script src="../assets/v2.js"></script>
 <script src="assets/learn.js"></script>
-<script>if(window.INEMA&&typeof window.INEMA.init==='function'){window.INEMA.init();}</script>
+<script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script>
 </body>
 </html>

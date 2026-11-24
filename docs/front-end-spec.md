@@ -665,7 +665,7 @@ graph TD
 - Course Content: `docs/md/` folder in repository
 - Exercise Content: `docs/md/Exercícios Práticos e Projetos.md`
 - Visual Assets: `docs/md/*.png` files
-- Repository: https://github.com/inematds/FEP
+- Repository: https://github.com/linnoff88-dev/FEP
 
 ### Design Inspirations
 

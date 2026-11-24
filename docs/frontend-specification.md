@@ -867,7 +867,7 @@ document.addEventListener('click', (e) => {
   "provider": {
     "@type": "Organization",
     "name": "FEP",
-    "sameAs": "https://github.com/inematds/FEP"
+    "sameAs": "https://github.com/linnoff88-dev/FEP"
   },
   "educationalLevel": "Beginner to Advanced",
   "coursePrerequisites": "Nenhum conhecimento prévio necessário",

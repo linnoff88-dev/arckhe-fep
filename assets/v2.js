@@ -19,16 +19,16 @@
     var legacyTheme = target.closest('#theme-toggle');
     if (legacyTheme) {
       setTimeout(function () {
-        if (!window.INEMA) return;
-        var theme = document.documentElement.classList.contains('dark') ? 'inema-dark' : 'claro';
-        window.INEMA.setPref('theme', theme);
+        if (!window.ARCKHÉ) return;
+        var theme = document.documentElement.classList.contains('dark') ? 'ARCKHÉ-dark' : 'claro';
+        window.ARCKHÉ.setPref('theme', theme);
       }, 0);
     }
 
-    var resume = target.closest('[data-inema-resume]');
-    if (resume && window.INEMA) {
+    var resume = target.closest('[data-ARCKHÉ-resume]');
+    if (resume && window.ARCKHÉ) {
       event.preventDefault();
-      window.INEMA.resume();
+      window.ARCKHÉ.resume();
     }
   });
 
