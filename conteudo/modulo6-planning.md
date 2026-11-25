@@ -28,29 +28,29 @@ As principais técnicas incluem Chain-of-Thought (CoT), Tree of Thoughts (ToT), 
 **Linear reasoning step-by-step**
 
 ```
-Problema: Se João tem 15 maçãs e dá 1/3 para Maria, quantas maçãs ficam?
+Problema: Se Joêo tem 15 maçês e dá 1/3 para Maria, quantas maçês ficam?
 
 Sem CoT:
-"João fica com 10 maçãs" ❌ (errado)
+"Joêo fica com 10 maçês" ❌ (errado)
 
 Com CoT:
 "Vamos pensar passo a passo:
-1. João tem 15 maçãs inicialmente
+1. Joêo tem 15 maçês inicialmente
 2. Ele dá 1/3 para Maria
-3. 1/3 de 15 = 15 ÷ 3 = 5 maçãs
-4. João fica com: 15 - 5 = 10 maçãs
+3. 1/3 de 15 = 15 ÷ 3 = 5 maçês
+4. Joêo fica com: 15 - 5 = 10 maçês
 
-Resposta: 10 maçãs" ✅
+Resposta: 10 maçês" ✅
 ```
 
-**Implementação:**
+**Implementaçêo:**
 ```python
 cot_prompt = """
 Resolva este problema passo a passo:
 
 Problema: {problem}
 
-Solução (pense em voz alta):
+Soluçêo (pense em voz alta):
 Passo 1:
 Passo 2:
 Passo 3:
@@ -75,7 +75,7 @@ response = llm.invoke(cot_prompt.format(problem="Uma loja oferece 25% de descont
            [continua explorando]
 ```
 
-**Implementação:**
+**Implementaçêo:**
 ```python
 def tree_of_thoughts(problem, max_depth=3):
     def explore_path(current_thought, depth):
@@ -112,7 +112,7 @@ def tree_of_thoughts(problem, max_depth=3):
 ```
 
 ### 3. Graph of Thoughts (GoT)
-**Thoughts conectados em grafo, não apenas árvore**
+**Thoughts conectados em grafo, nêo apenas árvore**
 
 ```
     T1 ←→ T2
@@ -127,10 +127,10 @@ Pensamentos podem se informar mutuamente, criar loops de refinamento.
 
 ```
 1. Generate skeleton (high-level plan)
-   - Introdução
+   - Introduçêo
    - Ponto 1
    - Ponto 2
-   - Conclusão
+   - Conclusêo
 
 2. Expand each section in parallel
    [Intro] → detailed intro
@@ -141,7 +141,7 @@ Pensamentos podem se informar mutuamente, criar loops de refinamento.
 3. Combine
 ```
 
-**Implementação:**
+**Implementaçêo:**
 ```python
 async def skeleton_of_thought(topic):
     # 1. Generate skeleton
@@ -331,7 +331,7 @@ def mcts_planning(initial_state, iterations=100):
 1. **Match Technique to Problem**:
    - CoT: Reasoning matemático, lógica
    - ToT: Problemas com múltiplas abordagens viáveis
-   - Reflexion: Tarefas que beneficiam de iteração
+   - Reflexion: Tarefas que beneficiam de iteraçêo
    - Skeleton: Content generation longo
 
 2. **Set Computation Budgets**: Limit depth, iterations, branches

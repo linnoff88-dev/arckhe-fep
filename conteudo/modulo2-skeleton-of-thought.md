@@ -22,7 +22,7 @@ Skeleton of Thought:
     ↓
 [IA gera estrutura]
     ↓
-"Agora expanda cada seção"
+"Agora expanda cada seçêo"
     ↓
 [Conteúdo organizado e coerente]
 ```
@@ -40,14 +40,14 @@ Você: Crie um outline detalhado para um artigo sobre
      "Como usar IA no trabalho"
 
 IA:
-I. Introdução
+I. Introduçêo
    A. O que é IA no contexto profissional
    B. Por que é relevante agora
 
-II. Áreas de Aplicação
-    A. Automação de tarefas repetitivas
+II. Áreas de Aplicaçêo
+    A. Automaçêo de tarefas repetitivas
     B. Análise de dados
-    C. Criação de conteúdo
+    C. Criaçêo de conteúdo
     D. Atendimento ao cliente
 
 III. Como Começar
@@ -57,10 +57,10 @@ III. Como Começar
 
 IV. Desafios e Limitações
     A. Resistência da equipe
-    B. Custo de implementação
+    B. Custo de implementaçêo
     C. Questões éticas
 
-V. Conclusão
+V. Conclusêo
    A. Recap dos benefícios
    B. Próximos passos
 ```
@@ -68,7 +68,7 @@ V. Conclusão
 #### **ETAPA 2: Expandir o Esqueleto** 📝
 
 ```
-Você: Agora expanda cada seção do outline em 2-3 parágrafos
+Você: Agora expanda cada seçêo do outline em 2-3 parágrafos
 
 IA: [Gera conteúdo completo seguindo a estrutura]
 ```
@@ -91,7 +91,7 @@ IA: [Gera conteúdo completo seguindo a estrutura]
 4. **Flexibilidade:**
    - Pode expandir apenas partes relevantes
 
-5. **Precisão:**
+5. **Precisêo:**
    - Estrutura clara → conteúdo alinhado ao objetivo
 
 ---
@@ -107,17 +107,17 @@ IA: [Gera conteúdo completo seguindo a estrutura]
 - **Roteiros de vídeo** (cenas sequenciais)
 - **Livros ou e-books** (capítulos e subcapítulos)
 
-### 🚫 **Não usar para:**
+### 🚫 **Nêo usar para:**
 
 - Tarefas curtas (tweets, descrições)
 - Conteúdo criativo livre (poesias, brainstorming)
-- Quando você NÃO quer estrutura rígida
+- Quando você NêO quer estrutura rígida
 
 ---
 
 ## Variações da Técnica
 
-### **Variação 1: Skeleton com Aprovação**
+### **Variaçêo 1: Skeleton com Aprovaçêo**
 
 ```
 PASSO 1: Crie outline
@@ -129,11 +129,11 @@ PASSO 3: Expanda o outline aprovado
 
 ---
 
-### **Variação 2: Skeleton Iterativo**
+### **Variaçêo 2: Skeleton Iterativo**
 
 ```
 PASSO 1: Crie outline de alto nível (só títulos principais)
-PASSO 2: Expanda seção II em sub-tópicos
+PASSO 2: Expanda seçêo II em sub-tópicos
 PASSO 3: Expanda sub-tópico II.C em conteúdo
 ```
 
@@ -141,17 +141,17 @@ PASSO 3: Expanda sub-tópico II.C em conteúdo
 
 ---
 
-### **Variação 3: Skeleton com Estimativas**
+### **Variaçêo 3: Skeleton com Estimativas**
 
 ```
-Você: Crie outline para apresentação de 30 minutos.
-     Indique tempo estimado para cada seção.
+Você: Crie outline para apresentaçêo de 30 minutos.
+     Indique tempo estimado para cada seçêo.
 
 IA:
-I. Introdução (5 min)
+I. Introduçêo (5 min)
 II. Problema (8 min)
-III. Solução (12 min)
-IV. Demonstração (3 min)
+III. Soluçêo (12 min)
+IV. Demonstraçêo (3 min)
 V. Q&A (2 min)
 ```
 
@@ -170,7 +170,7 @@ Você: Crie um outline para artigo "10 Dicas de Produtividade para
 IA:
 # 10 Dicas de Produtividade para Desenvolvedores
 
-## Introdução (150 palavras)
+## Introduçêo (150 palavras)
 - Por que produtividade é crucial para devs
 - Overview das 10 dicas
 
@@ -180,7 +180,7 @@ IA:
 
 ## Dica 2: Automatize Tarefas Repetitivas (150 palavras)
 - Scripts úteis
-- Ferramentas de automação
+- Ferramentas de automaçêo
 
 [... Dicas 3-9 ...]
 
@@ -188,7 +188,7 @@ IA:
 - Técnica Pomodoro
 - Benefícios comprovados
 
-## Conclusão (150 palavras)
+## Conclusêo (150 palavras)
 - Recap das dicas
 - Incentivo para implementar
 ```
@@ -197,7 +197,7 @@ IA:
 
 ```
 Você: Altere Dica 5 para "Aprenda Vim ou Emacs" e adicione uma
-     dica sobre pair programming antes da conclusão.
+     dica sobre pair programming antes da conclusêo.
 
 IA: [Atualiza o outline]
 ```
@@ -205,32 +205,32 @@ IA: [Atualiza o outline]
 ### 📝 **FASE 3: Expandir**
 
 ```
-Você: Perfeito! Agora expanda cada seção do outline com o conteúdo completo.
+Você: Perfeito! Agora expanda cada seçêo do outline com o conteúdo completo.
 
 IA: [Gera artigo de 1500-2000 palavras seguindo a estrutura]
 ```
 
 ---
 
-## Exemplo: Apresentação de Vendas
+## Exemplo: Apresentaçêo de Vendas
 
 ### 🦴 **Esqueleto**
 
 ```
 Você: Crie estrutura para pitch de vendas de 15 minutos sobre
-     software de gestão de projetos
+     software de gestêo de projetos
 
 IA:
 Slide 1: Título + Gancho (1 min)
 Slide 2: Problema que resolvemos (2 min)
-Slide 3: Nossa Solução - Overview (2 min)
+Slide 3: Nossa Soluçêo - Overview (2 min)
 Slide 4-6: Features Principais (6 min - 2 min cada)
 Slide 7: Case de Sucesso (2 min)
 Slide 8: Pricing (1 min)
 Slide 9: Call to Action (1 min)
 ```
 
-### 📝 **Expansão Seletiva**
+### 📝 **Expansêo Seletiva**
 
 ```
 Você: Expanda apenas Slides 4-6 (features) com detalhes técnicos
@@ -242,7 +242,7 @@ IA: [Gera conteúdo detalhado só das features]
 
 ## Skeleton + Outras Técnicas
 
-### 🔗 **Combinação Poderosa:**
+### 🔗 **Combinaçêo Poderosa:**
 
 **Skeleton + Few-Shot:**
 ```
@@ -271,7 +271,7 @@ IA: [Outline + raciocínio por trás das escolhas]
 
 ---
 
-## Comparação: Com vs Sem Skeleton
+## Comparaçêo: Com vs Sem Skeleton
 
 ### ❌ **Sem Skeleton (Direto):**
 
@@ -298,18 +298,18 @@ Você: Crie outline para artigo sobre machine learning
 
 IA: [Outline com 5 seções]
 
-Você: Adicione seção sobre aplicações práticas. Reduza conclusão.
+Você: Adicione seçêo sobre aplicações práticas. Reduza conclusêo.
 
 IA: [Outline ajustado]
 
-Você: Perfeito! Expanda cada seção em 200 palavras.
+Você: Perfeito! Expanda cada seçêo em 200 palavras.
 
 IA: [Artigo bem estruturado de primeira]
 ```
 
 **Benefícios:**
 - Ajustes rápidos e baratos (só texto)
-- Uma única geração de conteúdo
+- Uma única geraçêo de conteúdo
 - Resultado alinhado desde o início
 
 ---
@@ -319,15 +319,15 @@ IA: [Artigo bem estruturado de primeira]
 ### **Template 1: Artigo/Blogpost**
 ```
 Crie outline para artigo sobre [TÓPICO] com:
-- Introdução (contexto + gancho)
+- Introduçêo (contexto + gancho)
 - 3-5 seções principais
-- Conclusão (resumo + CTA)
+- Conclusêo (resumo + CTA)
 - Estimativa: [PALAVRAS] palavras no total
 ```
 
-### **Template 2: Apresentação**
+### **Template 2: Apresentaçêo**
 ```
-Crie outline para apresentação de [MINUTOS] minutos sobre [TÓPICO]:
+Crie outline para apresentaçêo de [MINUTOS] minutos sobre [TÓPICO]:
 - Indicar número de slides
 - Tempo estimado por slide
 - Tipo de conteúdo (texto, imagem, gráfico, etc.)
@@ -349,14 +349,14 @@ Crie outline para curso sobre [TÓPICO]:
 
 ```
 Ruim:
-I. Introdução
+I. Introduçêo
 II. Desenvolvimento
-III. Conclusão
+III. Conclusêo
 ```
 
 ✅ **Melhor:**
 ```
-I. Introdução: Por que Python é ideal para iniciantes
+I. Introduçêo: Por que Python é ideal para iniciantes
 II. Fundamentos: Variáveis, loops, funções
 III. Projeto Prático: Construindo calculadora
 IV. Próximos Passos: Frameworks e bibliotecas
@@ -364,7 +364,7 @@ IV. Próximos Passos: Frameworks e bibliotecas
 
 ---
 
-### ❌ **Erro 2: Não Revisar o Esqueleto**
+### ❌ **Erro 2: Nêo Revisar o Esqueleto**
 
 ```
 Fluxo ruim:
@@ -391,10 +391,10 @@ Se artigo tem 10 seções mas você só precisa de 3, expanda apenas essas 3.
 1. Escolha um conteúdo que você precisa criar
 2. Peça à IA para criar o outline
 3. Revise e ajuste a estrutura
-4. Expanda apenas uma seção
+4. Expanda apenas uma seçêo
 5. Compare a qualidade vs gerar tudo direto
 
-**Reflexão:** O controle sobre a estrutura valeu o esforço extra?
+**Reflexêo:** O controle sobre a estrutura valeu o esforço extra?
 
 ---
 

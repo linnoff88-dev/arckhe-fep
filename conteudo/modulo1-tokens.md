@@ -1,13 +1,13 @@
-## O que são Tokens?
+## O que sêo Tokens?
 
-Tokens são como o LLM "lê" texto. Uma palavra pode ser 1 token ou vários tokens.
+Tokens sêo como o LLM "lê" texto. Uma palavra pode ser 1 token ou vários tokens.
 
-### Exemplos de Tokenização
+### Exemplos de Tokenizaçêo
 
 - "Olá" = 1 token
 - "Brasília" = 2 tokens (Bras + ília)
 - "ChatGPT" = 2 tokens (Chat + GPT)
-- Espaços e pontuação também são tokens!
+- Espaços e pontuaçêo também sêo tokens!
 
 **Regra geral:** ~4 caracteres = 1 token em português
 
@@ -31,7 +31,7 @@ O "context window" é a quantidade máxima de tokens que o modelo pode processar
 ## Por que Tokens Importam?
 
 ### 1. Limites Físicos
-Se você ultrapassar o context window, o modelo não funciona.
+Se você ultrapassar o context window, o modelo nêo funciona.
 
 ### 2. Custo
 APIs cobram por token - tanto input quanto output.

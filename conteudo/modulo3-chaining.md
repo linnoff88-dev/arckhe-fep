@@ -4,24 +4,24 @@
 
 **Prompt Chaining** é a técnica de conectar múltiplos prompts em sequência, onde **a saída de um alimenta a entrada do próximo**. É como criar um pipeline de processamento onde cada estágio tem uma responsabilidade específica, refina e expande o trabalho anterior.
 
-Imagine uma linha de montagem: cada estação realiza uma tarefa específica e passa o produto para a próxima. Prompt chaining funciona exatamente assim com LLMs.
+Imagine uma linha de montagem: cada estaçêo realiza uma tarefa específica e passa o produto para a próxima. Prompt chaining funciona exatamente assim com LLMs.
 
 ---
 
-## Chaining vs Decomposição: Qual a Diferença?
+## Chaining vs Decomposiçêo: Qual a Diferença?
 
-Embora relacionados, são conceitos distintos:
+Embora relacionados, sêo conceitos distintos:
 
-| Aspecto | Decomposição | Chaining |
+| Aspecto | Decomposiçêo | Chaining |
 |---------|--------------|----------|
 | **Foco** | Quebrar problema complexo | Conectar prompts em pipeline |
-| **Execução** | Manual (você executa cada etapa) | Pode ser automatizado via API |
+| **Execuçêo** | Manual (você executa cada etapa) | Pode ser automatizado via API |
 | **Outputs** | Intermediários e final | Cada etapa alimenta a próxima |
-| **Uso** | Planejamento e estruturação | Implementação e automação |
+| **Uso** | Planejamento e estruturaçêo | Implementaçêo e automaçêo |
 
 **Em resumo:**
-- **Decomposição** = Estratégia de quebrar problemas
-- **Chaining** = Técnica de implementação e automação
+- **Decomposiçêo** = Estratégia de quebrar problemas
+- **Chaining** = Técnica de implementaçêo e automaçêo
 
 Você pode decompor uma tarefa E implementá-la via chaining!
 
@@ -31,7 +31,7 @@ Você pode decompor uma tarefa E implementá-la via chaining!
 
 ### Benefícios Principais
 
-1. **Especialização**
+1. **Especializaçêo**
    - Cada prompt foca em UMA coisa bem feita
    - Sem conflito de objetivos
    - Qualidade superior em cada etapa
@@ -46,12 +46,12 @@ Você pode decompor uma tarefa E implementá-la via chaining!
    - Corrija apenas a etapa problemática
    - Teste isoladamente cada componente
 
-4. **Automação**
+4. **Automaçêo**
    - Via API, pode rodar automaticamente
    - Escalável para milhares de operações
    - Reduz trabalho manual
 
-5. **Reutilização**
+5. **Reutilizaçêo**
    - Chains podem ser reutilizadas
    - Componentes modulares
    - Library de chains para diferentes tasks
@@ -70,19 +70,19 @@ Você pode decompor uma tarefa E implementá-la via chaining!
          ▼
 ┌─────────────────┐
 │  PROMPT 1       │ → Processamento inicial
-│  (Preparação)   │
+│  (Preparaçêo)   │
 └────────┬────────┘
          │ [Output 1]
          ▼
 ┌─────────────────┐
 │  PROMPT 2       │ → Refinamento
-│  (Transformação)│
+│  (Transformaçêo)│
 └────────┬────────┘
          │ [Output 2]
          ▼
 ┌─────────────────┐
 │  PROMPT 3       │ → Síntese
-│  (Finalização)  │
+│  (Finalizaçêo)  │
 └────────┬────────┘
          │
          ▼
@@ -97,7 +97,7 @@ Você pode decompor uma tarefa E implementá-la via chaining!
 2. **Prompt:** Instruções específicas para esta etapa
 3. **Processing:** LLM executa a tarefa
 4. **Output:** Resultado que alimenta próximo elo
-5. **Validação (opcional):** Checar se output é adequado
+5. **Validaçêo (opcional):** Checar se output é adequado
 
 ---
 
@@ -108,7 +108,7 @@ Você pode decompor uma tarefa E implementá-la via chaining!
 A forma mais básica: A → B → C → Resultado
 
 ```
-Exemplo: Tradução e Resumo
+Exemplo: Traduçêo e Resumo
 ┌────────────┐    ┌────────────┐    ┌────────────┐
 │  Texto em  │ -> │  Traduzir  │ -> │  Resumir   │ -> Resumo em PT
 │   inglês   │    │  para PT   │    │  em 3 pts  │
@@ -135,16 +135,16 @@ Uma entrada, múltiplos processamentos paralelos, depois síntese.
 
 **Exemplo prático:**
 - Input: Proposta de novo produto
-- Ramificação 1: Análise técnica (viabilidade)
-- Ramificação 2: Análise financeira (ROI)
-- Ramificação 3: Análise de mercado (demanda)
-- Síntese: Decisão integrada
+- Ramificaçêo 1: Análise técnica (viabilidade)
+- Ramificaçêo 2: Análise financeira (ROI)
+- Ramificaçêo 3: Análise de mercado (demanda)
+- Síntese: Decisêo integrada
 
 ---
 
-### 3. Chain com Validação (Loop Condicional)
+### 3. Chain com Validaçêo (Loop Condicional)
 
-Inclui step de validação que pode retornar para etapa anterior.
+Inclui step de validaçêo que pode retornar para etapa anterior.
 
 ```
 ┌──────┐    ┌──────────┐    ┌──────────┐    ┌────────┐
@@ -155,7 +155,7 @@ Inclui step de validação que pode retornar para etapa anterior.
                  └─────────────────┘
 ```
 
-**Quando usar:** Quando qualidade/format é crítico e erros são inaceitáveis.
+**Quando usar:** Quando qualidade/format é crítico e erros sêo inaceitáveis.
 
 **Exemplo prático:**
 1. Gerar código SQL
@@ -188,7 +188,7 @@ Item 5 ──> [Processar] ──┘
 
 ## Exemplos Práticos Completos
 
-### Exemplo 1: Pipeline de Criação de Conteúdo SEO-Optimizado
+### Exemplo 1: Pipeline de Criaçêo de Conteúdo SEO-Optimizado
 
 #### Objetivo
 Criar artigo de blog completo, otimizado para SEO, pronto para publicar.
@@ -198,7 +198,7 @@ Criar artigo de blog completo, otimizado para SEO, pronto para publicar.
 #### **PROMPT 1 - Keyword Research**
 
 ```
-Tarefa: Identificar keywords para artigo sobre "automação de marketing para e-commerce"
+Tarefa: Identificar keywords para artigo sobre "automaçêo de marketing para e-commerce"
 
 Output esperado (formato JSON):
 {
@@ -226,13 +226,13 @@ Contexto:
 ```json
 {
   "keyword_principal": {
-    "termo": "automação de marketing e-commerce",
+    "termo": "automaçêo de marketing e-commerce",
     "volume_busca": 1200,
     "dificuldade": "média"
   },
   "keywords_secundarias": [
     {"termo": "email marketing automatizado", "volume": 890, "dificuldade": "média"},
-    {"termo": "carrinho abandonado automação", "volume": 560, "dificuldade": "fácil"},
+    {"termo": "carrinho abandonado automaçêo", "volume": 560, "dificuldade": "fácil"},
     ...
   ],
   ...
@@ -251,35 +251,35 @@ Com base nas keywords:
 Crie outline de artigo seguindo estrutura SEO:
 
 1. Título (H1) - deve conter keyword principal
-2. Introdução (2-3 parágrafos)
+2. Introduçêo (2-3 parágrafos)
    - Hook
    - Problema
    - Promessa do artigo
 3. 5-7 seções (H2s) cada uma com:
    - Título com keyword secundária quando possível
    - 2-3 sub-seções (H3s)
-4. Conclusão com CTA
+4. Conclusêo com CTA
 
 Requisitos:
 - Fluxo lógico e natural
 - Keywords integradas organicamente
-- Cada seção deve agregar valor claro
+- Cada seçêo deve agregar valor claro
 ```
 
 **Output:**
 ```markdown
-# Como a Automação de Marketing Revoluciona E-commerce em 2024
+# Como a Automaçêo de Marketing Revoluciona E-commerce em 2024
 
-## Introdução
+## Introduçêo
 [Hook sobre crescimento do e-commerce]
 [Problema: muito manual e ineficiente]
-[Promessa: guia completo de automação]
+[Promessa: guia completo de automaçêo]
 
-## 1. O que é Automação de Marketing para E-commerce
-   ### 1.1 Definição e conceitos principais
+## 1. O que é Automaçêo de Marketing para E-commerce
+   ### 1.1 Definiçêo e conceitos principais
    ### 1.2 Diferença vs marketing tradicional
 
-## 2. Principais Ferramentas de Automação
+## 2. Principais Ferramentas de Automaçêo
    ### 2.1 Plataformas recomendadas
    ### 2.2 Comparativo de features
    ...
@@ -307,8 +307,8 @@ Estilo:
 Estrutura:
 - 1500-2000 palavras total
 - Cada H2: 200-300 palavras
-- Introdução: 150 palavras
-- Conclusão: 100 palavras com CTA claro
+- Introduçêo: 150 palavras
+- Conclusêo: 100 palavras com CTA claro
 
 SEO:
 - Keyword principal: 3-5 vezes no texto
@@ -320,7 +320,7 @@ SEO:
 
 ---
 
-#### **PROMPT 4 - Otimização SEO**
+#### **PROMPT 4 - Otimizaçêo SEO**
 
 ```
 Otimize este artigo para SEO on-page:
@@ -340,11 +340,11 @@ Output em seções separadas para cada task acima.
 **Output:**
 ```markdown
 ## 1. Densidade de Keywords
-Keyword principal "automação marketing e-commerce": 1.3% ✓
+Keyword principal "automaçêo marketing e-commerce": 1.3% ✓
 Ajustes sugeridos: [lista de locais para adicionar/remover]
 
 ## 2. Meta Description
-"Descubra como automação de marketing transforma e-commerce:
+"Descubra como automaçêo de marketing transforma e-commerce:
 aumente vendas, recupere carrinhos e fidelize clientes.
 Guia completo 2024."
 
@@ -355,22 +355,22 @@ Guia completo 2024."
 
 ---
 
-#### **PROMPT 5 - Edição e Polimento Final**
+#### **PROMPT 5 - Ediçêo e Polimento Final**
 
 ```
-Faça edição final deste artigo:
+Faça ediçêo final deste artigo:
 
 [COLAR ARTIGO + OTIMIZAÇÕES SEO]
 
-Checklist de edição:
+Checklist de ediçêo:
 1. Gramática e ortografia
 2. Clareza: frases complexas → simples
 3. Redundâncias: remover repetições
 4. Transições: melhorar fluxo entre parágrafos
-5. CTAs: garantir clareza e persuasão
+5. CTAs: garantir clareza e persuasêo
 6. Formatting: bullets, negritos, itálicos para escaneabilidade
 
-Output: Versão final PRONTA PARA PUBLICAR
+Output: Versêo final PRONTA PARA PUBLICAR
 ```
 
 **Output:** Artigo polido, otimizado, publicável.
@@ -387,7 +387,7 @@ Você agora tem:
 - ✅ Conteúdo de alta qualidade, pronto para ranquear
 
 **Tempo estimado:**
-- Fazer tudo em um prompt: 1 iteração de baixa qualidade
+- Fazer tudo em um prompt: 1 iteraçêo de baixa qualidade
 - Com chain: 5 prompts focados = resultado profissional
 
 ---
@@ -427,7 +427,7 @@ Gere:
 2. Top 10 produtos por receita
 3. Vendas por mês (tendência)
 4. Análise de sazonalidade
-5. Segmentação de clientes (RFM)
+5. Segmentaçêo de clientes (RFM)
 
 Output: Relatório estruturado com números
 ```
@@ -440,14 +440,14 @@ Baseado na análise:
 [OUTPUT PROMPT 2]
 
 Identifique:
-1. 5 insights mais relevantes (não-óbvios)
+1. 5 insights mais relevantes (nêo-óbvios)
 2. Correlações significativas
 3. Oportunidades de crescimento
 4. Riscos ou sinais de alerta
 
 Para cada insight:
 - Evidência nos dados
-- Implicação para negócio
+- Implicaçêo para negócio
 - Confiança (alta/média/baixa)
 ```
 
@@ -465,13 +465,13 @@ Estrutura:
 3. Recomendações (3 ações priorizadas)
 4. Próximos Passos
 
-Tom: Direto, orientado a ação, sem jargão técnico
+Tom: Direto, orientado a açêo, sem jargêo técnico
 Tamanho: 1 página (500 palavras)
 ```
 
 ---
 
-## Implementação Técnica
+## Implementaçêo Técnica
 
 ### Manual (Conversational)
 
@@ -480,7 +480,7 @@ Tamanho: 1 página (500 palavras)
 3. Repita até o fim
 
 **Prós:** Simples, sem código
-**Contras:** Trabalhoso, não escalável
+**Contras:** Trabalhoso, nêo escalável
 
 ---
 
@@ -510,7 +510,7 @@ output2 = response2.content[0].text
 ```
 
 **Prós:** Escalável, automático, rápido
-**Contras:** Requer programação, custo de tokens
+**Contras:** Requer programaçêo, custo de tokens
 
 ---
 
@@ -543,13 +543,13 @@ result = chain({"initial_input": data})
 ### ✅ O que Fazer
 
 1. **Mantenha chains curtos (3-5 etapas)**
-   - Chains muito longos são difíceis de debugar
+   - Chains muito longos sêo difíceis de debugar
    - Cada etapa adiciona latência
    - Mais etapas = mais pontos de falha
 
 2. **Use formatos estruturados entre etapas**
    - JSON, XML para passar dados
-   - Facilita parsing e validação
+   - Facilita parsing e validaçêo
    - Evita ambiguidade
 
 3. **Documente cada elo do chain**
@@ -572,9 +572,9 @@ result = chain({"initial_input": data})
    - Retry logic?
    - Fallbacks?
 
-7. **Log tudo em produção**
+7. **Log tudo em produçêo**
    - Inputs e outputs de cada etapa
-   - Tempo de execução
+   - Tempo de execuçêo
    - Erros e exceções
 
 ### ❌ O que Evitar
@@ -583,11 +583,11 @@ result = chain({"initial_input": data})
    - Difícil debugar
    - Lento
    - Frágil
-   - Solução: Crie sub-chains
+   - Soluçêo: Crie sub-chains
 
 2. **Passar contexto desnecessário**
    - Cada etapa só precisa do relevante
-   - Muito contexto = tokens desperdiçados + confusão
+   - Muito contexto = tokens desperdiçados + confusêo
    - Filtre e selecione o que passar
 
 3. **Acoplar etapas fortemente**
@@ -597,7 +597,7 @@ result = chain({"initial_input": data})
 
 4. **Ignorar custos**
    - Chains consomem muitos tokens
-   - Monitore custo por execução
+   - Monitore custo por execuçêo
    - Otimize prompts para eficiência
 
 ---
@@ -627,7 +627,7 @@ result = chain({"initial_input": data})
 
 ### 4. Translate → Adapt → Localize
 ```
-1. Traduza: Conversão linguística
+1. Traduza: Conversêo linguística
 2. Adapte: Ajuste cultural
 3. Localize: Refinamento local
 ```
@@ -649,7 +649,7 @@ result = chain({"initial_input": data})
 - **Helicone**: Analytics para LLM chains
 - **Weights & Biases**: Tracking de experiments
 
-### Inspiração
+### Inspiraçêo
 
 - 📖 LangChain documentation (exemplos de chains)
 - 🎓 Curso "LLM Chains in Production"
@@ -662,24 +662,24 @@ result = chain({"initial_input": data})
 **Desafio:** Crie um chain para analisar reviews de produtos e gerar relatório de sentiment + ações.
 
 **Chain sugerido:**
-1. Classificação de sentimento (cada review)
-2. Extração de temas mencionados
-3. Agregação estatística
-4. Identificação de problemas críticos
+1. Classificaçêo de sentimento (cada review)
+2. Extraçêo de temas mencionados
+3. Agregaçêo estatística
+4. Identificaçêo de problemas críticos
 5. Relatório com recomendações
 
 **Tente implementar** usando os conceitos aprendidos!
 
 ---
 
-## Conclusão
+## Conclusêo
 
 Prompt Chaining é uma técnica poderosa para criar workflows complexos e automatizáveis com LLMs. Ao dividir processos em etapas especializadas e conectá-las inteligentemente, você obtém resultados de qualidade profissional e escalabilidade.
 
 **Lembre-se:**
 - Chains devem ser focados e modulares
 - Valide outputs entre etapas
-- Documente e monitore em produção
+- Documente e monitore em produçêo
 - Comece simples, evolua conforme necessário
 
 **Próximo passo:** Identifique um processo repetitivo seu e transforme em chain automatizado!

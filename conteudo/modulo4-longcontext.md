@@ -4,7 +4,7 @@
 
 Long Context Management envolve técnicas e estratégias para trabalhar efetivamente com janelas de contexto grandes (100k+ tokens) oferecidas por modelos modernos como Claude 3.5 Sonnet (200k), GPT-4 Turbo (128k) e Gemini 1.5 Pro (1M+ tokens).
 
-Não se trata apenas de colocar mais texto no contexto, mas de organizá-lo, estruturá-lo e gerenciá-lo de forma que o modelo possa encontrar e utilizar informações relevantes eficientemente.
+Nêo se trata apenas de colocar mais texto no contexto, mas de organizá-lo, estruturá-lo e gerenciá-lo de forma que o modelo possa encontrar e utilizar informações relevantes eficientemente.
 
 ## Por Que Usar
 
@@ -18,7 +18,7 @@ Não se trata apenas de colocar mais texto no contexto, mas de organizá-lo, est
 **Quando usar:**
 - Análise de documentos legais extensos
 - Code review de repositórios inteiros
-- Sumarização de livros ou papers acadêmicos
+- Sumarizaçêo de livros ou papers acadêmicos
 - Conversas mult
 
 i-turn complexas (customer support, tutoring)
@@ -33,7 +33,7 @@ Organize o documento com marcadores claros:
 ```xml
 <document>
   <metadata>
-    <title>Contrato de Prestação de Serviços</title>
+    <title>Contrato de Prestaçêo de Serviços</title>
     <date>2025-01-15</date>
     <parties>ClienteCorp, FornecedorLtda</parties>
   </metadata>
@@ -81,7 +81,7 @@ Step 1: "Leia este código inteiro e crie um índice de:
 - Todas as classes
 - Dependências principais"
 
-Step 2: "Usando o índice, encontre a função responsável por X"
+Step 2: "Usando o índice, encontre a funçêo responsável por X"
 ```
 
 ## Exemplos Práticos
@@ -122,10 +122,10 @@ Analise estes 3 contratos em busca de cláusulas conflitantes:
 
 Identifique:
 1. Cláusulas de prazo que conflitam entre si
-2. Valores que não batem
+2. Valores que nêo batem
 3. Obrigações duplicadas ou contraditórias
 
-Para cada conflito, cite: contrato, seção e texto específico.
+Para cada conflito, cite: contrato, seçêo e texto específico.
 ```
 
 ### Exemplo 3: Conversational Memory
@@ -167,9 +167,9 @@ for turn in dialogue:
 
 1. **Use Marcadores de Estrutura**: XML tags, markdown headers, delimitadores claros para ajudar o modelo a navegar
 
-2. **Informação Relevante no Início e Fim**: Modelos têm melhor recall de informações no começo e fim do contexto (recency/primacy effect)
+2. **Informaçêo Relevante no Início e Fim**: Modelos têm melhor recall de informações no começo e fim do contexto (recency/primacy effect)
 
-3. **Cite Fontes**: Peça ao modelo para citar de onde tirou cada informação
+3. **Cite Fontes**: Peça ao modelo para citar de onde tirou cada informaçêo
    ```
    Sempre cite a fonte: [Contract A, Section 3.2]
    ```
@@ -178,22 +178,22 @@ for turn in dialogue:
 
 5. **Monitore Custos**: Long context é mais caro - use somente quando necessário
 
-6. **Test Needle in Haystack**: Teste se o modelo encontra informação específica em meio a muito texto
+6. **Test Needle in Haystack**: Teste se o modelo encontra informaçêo específica em meio a muito texto
 
 ## Erros Comuns e Como Evitar
 
 ### ❌ Erro 1: "Lost in the Middle"
-Informação crucial no meio do contexto pode ser negligenciada.
+Informaçêo crucial no meio do contexto pode ser negligenciada.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Coloque info mais importante no início ou fim
 - Repita informações críticas
-- Use instruções explícitas: "Preste atenção especial à seção X"
+- Use instruções explícitas: "Preste atençêo especial à seçêo X"
 
 ### ❌ Erro 2: Contexto Desorganizado
-Text dump sem estrutura dificulta navegação.
+Text dump sem estrutura dificulta navegaçêo.
 
-### ✅ Solução
+### ✅ Soluçêo
 Use estrutura clara com headers, IDs, metadata:
 ```xml
 <document id="doc1" type="contract" priority="high">
@@ -202,8 +202,8 @@ Use estrutura clara com headers, IDs, metadata:
 ### ❌ Erro 3: Assumir Recall Perfeito
 Esperar que modelo lembre de cada detalhe em 200k tokens.
 
-### ✅ Solução
-- Para informação crítica, crie índice primeiro
+### ✅ Soluçêo
+- Para informaçêo crítica, crie índice primeiro
 - Use two-pass: primeiro scan, depois análise detalhada
 - Valide outputs cruzando com original
 
@@ -212,9 +212,9 @@ Esperar que modelo lembre de cada detalhe em 200k tokens.
 - **Claude 3.5 Documentation**: Guias de uso de long context
 - **LangChain TextSplitters**: Ferramentas para chunking inteligente
 - **Anthropic's Context Window Guide**: Best practices oficiais
-- **"Lost in the Middle" Paper**: Research sobre degradação em long context
+- **"Lost in the Middle" Paper**: Research sobre degradaçêo em long context
 - **LlamaIndex**: Framework especializado em contexto longo e RAG
 
 ---
 
-**Resumo**: Long Context Management permite aproveitar janelas de contexto massivas de modelos modernos, mas requer estruturação cuidadosa, organização clara e estratégias para garantir que informação relevante seja encontrada e utilizada efetivamente.
+**Resumo**: Long Context Management permite aproveitar janelas de contexto massivas de modelos modernos, mas requer estruturaçêo cuidadosa, organizaçêo clara e estratégias para garantir que informaçêo relevante seja encontrada e utilizada efetivamente.

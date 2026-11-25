@@ -1,6 +1,6 @@
 # 🎓 Engenharia de Prompt: Jornada Completa em 3 Níveis
 
-> *"A excelência não é um destino, é uma jornada contínua."*
+> *"A excelência nêo é um destino, é uma jornada contínua."*
 
 ---
 
@@ -8,11 +8,11 @@
 
 ---
 
-## ✨ Bem-vindo à Sua Transformação
+## ✨ Bem-vindo à Sua Transformaçêo
 
 Este é um curso único, projetado para levá-lo de **iniciante absoluto** a **mestre em engenharia de agentes de IA**, através de uma jornada cuidadosamente estruturada em **3 níveis progressivos**.
 
-Cada nível foi criado com um design **ilustrativo, emotivo, agradável e elegante**, para tornar seu aprendizado não apenas eficaz, mas também inspirador.
+Cada nível foi criado com um design **ilustrativo, emotivo, agradável e elegante**, para tornar seu aprendizado nêo apenas eficaz, mas também inspirador.
 
 ---
 
@@ -25,7 +25,7 @@ Cada nível foi criado com um design **ilustrativo, emotivo, agradável e elegan
 ![Iniciante](https://private-us-east-1.manuscdn.com/sessionFile/Tt7Ib35oeDxsbfJGAq8LrO/sandbox/5QIV6CuKYmMBTkS0yMkZqR-images_1761164901702_na1fn_L2hvbWUvdWJ1bnR1L2RpYWdyYW1zL2hlcm9faW5pY2lhbnRl.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvVHQ3SWIzNW9lRHhzYmZKR0FxOExyTy9zYW5kYm94LzVRSVY2Q3VLWW1NQlRrUzB5TWtacVItaW1hZ2VzXzE3NjExNjQ5MDE3MDJfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwyUnBZV2R5WVcxekwyaGxjbTlmYVc1cFkybGhiblJsLnBuZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=ZbYJCb4e0pbmLiV3l-K~nwSkDHaCVT1ZcXQ533kFaID-nMXsZ~cpGhspkP-FQzf1dw8Ki0mKsXxpFH2zRxwwH2WwCuGAcL1k1qhB5cYD3bxHem3iOo4c-beh9-fi6MV99MchR0N23eSOlnycOcOp3FmCvBSMJxImUzO~zS6nkTpRzawkfAzS9lgwq9U9YnW61Z1JBbKz434weatuNY49nybhiIqth1ZAddxWaVc3PRM71BqcxL94gY-HCsuQzBoqIYuEsvItLfisE-RHPQ9zOqALojKhbcBv52riYAuR6BD0tqFzPHzFWIeonx64Btsv-SJaYTw1K86bej3Tvm2nAA__)
 
 #### Para Quem É?
-Você nunca usou IA antes ou quer solidificar seus fundamentos. Não é necessário conhecimento técnico.
+Você nunca usou IA antes ou quer solidificar seus fundamentos. Nêo é necessário conhecimento técnico.
 
 #### O Que Você Vai Aprender?
 - Como funcionam os modelos de linguagem
@@ -34,7 +34,7 @@ Você nunca usou IA antes ou quer solidificar seus fundamentos. Não é necessá
 - Aplicações práticas do dia a dia
 - Erros comuns e como evitá-los
 
-#### Duração
+#### Duraçêo
 ⏱️ **12-15 horas** de conteúdo acolhedor e prático
 
 #### Tom & Estilo
@@ -55,20 +55,20 @@ Você nunca usou IA antes ou quer solidificar seus fundamentos. Não é necessá
 Você domina os fundamentos e quer aplicar engenharia de prompt em cenários profissionais reais.
 
 #### O Que Você Vai Aprender?
-- Técnicas intermediárias: Decomposição, Chaining, Instruções Negativas
+- Técnicas intermediárias: Decomposiçêo, Chaining, Instruções Negativas
 - Técnicas avançadas: Structured Outputs, Long Context, Multimodal
 - Engenharia de Contexto e RAG (Retrieval-Augmented Generation)
-- Sistemas em produção: Testing, Segurança, CI/CD
-- Otimização de performance e custo
+- Sistemas em produçêo: Testing, Segurança, CI/CD
+- Otimizaçêo de performance e custo
 
-#### Duração
+#### Duraçêo
 ⏱️ **35-45 horas** de conteúdo técnico intensivo
 
 #### Tom & Estilo
-🔧 Profissional, prático, orientado a resultados. Foco em implementação real.
+🔧 Profissional, prático, orientado a resultados. Foco em implementaçêo real.
 
 #### Destaque
-💼 Casos de uso empresariais, código pronto para usar, arquiteturas de produção, métricas e KPIs.
+💼 Casos de uso empresariais, código pronto para usar, arquiteturas de produçêo, métricas e KPIs.
 
 ---
 
@@ -84,18 +84,18 @@ Você domina técnicas avançadas e quer alcançar a maestria em engenharia de a
 #### O Que Você Vai Aprender?
 - Context Engineering Avançada: Context Rot, Memória Hierárquica
 - Agentes Autônomos: ReAct, Reflexion, Claude Skills
-- Sistemas em Produção: Reliability, Red Team, Observabilidade
+- Sistemas em Produçêo: Reliability, Red Team, Observabilidade
 - Fronteiras da IA: Extended Thinking, Multi-Agente, Voice AI
 - Ética e Alinhamento de Agentes
 
-#### Duração
-⏱️ **50-60 horas** de imersão profunda
+#### Duraçêo
+⏱️ **50-60 horas** de imersêo profunda
 
 #### Tom & Estilo
-🌟 Inspirador, visionário, premium. Para quem quer liderar a inovação.
+🌟 Inspirador, visionário, premium. Para quem quer liderar a inovaçêo.
 
 #### Destaque
-🚀 Arquiteturas de ponta, projeto final completo, certificação de mestre, contribuição para o campo.
+🚀 Arquiteturas de ponta, projeto final completo, certificaçêo de mestre, contribuiçêo para o campo.
 
 ---
 
@@ -114,13 +114,13 @@ Você domina técnicas avançadas e quer alcançar a maestria em engenharia de a
 #### 🐢 Trilha Completa (Recomendada)
 ```
 Nível 1 (12-15h) → Nível 2 (35-45h) → Nível 3 (50-60h)
-Total: 97-120 horas | Duração: 12-16 semanas
+Total: 97-120 horas | Duraçêo: 12-16 semanas
 ```
 
 #### 🏃 Trilha Acelerada (Para quem tem experiência)
 ```
-Nível 1 (revisão: 4h) → Nível 2 (20h) → Nível 3 (40h)
-Total: 64 horas | Duração: 8-10 semanas
+Nível 1 (revisêo: 4h) → Nível 2 (20h) → Nível 3 (40h)
+Total: 64 horas | Duraçêo: 8-10 semanas
 ```
 
 #### 🎯 Trilha Focada (Objetivo específico)
@@ -131,16 +131,16 @@ Ex: Apenas Nível 2 para aplicações profissionais
 
 ---
 
-## 📊 Comparação dos Níveis
+## 📊 Comparaçêo dos Níveis
 
 | Aspecto | 🌟 Iniciante | ⚡ Técnico | 👑 Masterclass |
 |:--------|:------------|:----------|:--------------|
 | **Pré-requisito** | Nenhum | Fundamentos | Técnicas avançadas |
-| **Foco** | Conceitos | Aplicação | Inovação |
+| **Foco** | Conceitos | Aplicaçêo | Inovaçêo |
 | **Exemplos** | Dia a dia | Empresariais | Cutting-edge |
 | **Código** | Mínimo | Moderado | Avançado |
 | **Projetos** | Exercícios | 3 projetos | 1 projeto complexo |
-| **Certificação** | Conclusão | Técnica | Mestre |
+| **Certificaçêo** | Conclusêo | Técnica | Mestre |
 | **Investimento** | 12-15h | 35-45h | 50-60h |
 
 ---
@@ -149,17 +149,17 @@ Ex: Apenas Nível 2 para aplicações profissionais
 
 ### 🖼️ Imagens Hero
 
-- **hero_iniciante.png** - Ilustração acolhedora para o nível iniciante
-- **hero_tecnico.png** - Ilustração profissional para o nível técnico
-- **hero_masterclass.png** - Ilustração premium para a masterclass
+- **hero_iniciante.png** - Ilustraçêo acolhedora para o nível iniciante
+- **hero_tecnico.png** - Ilustraçêo profissional para o nível técnico
+- **hero_masterclass.png** - Ilustraçêo premium para a masterclass
 
 ### 📊 Diagramas Técnicos
 
-- **journey_path.png** - Visualização da progressão pelos 3 níveis
-- **prompt_evolution.png** - Evolução de prompts básicos a agentes
+- **journey_path.png** - Visualizaçêo da progressêo pelos 3 níveis
+- **prompt_evolution.png** - Evoluçêo de prompts básicos a agentes
 - **react_loop.png** - Diagrama do loop agêntico ReAct
 - **rag_architecture.png** - Arquitetura completa de um sistema RAG
-- **course_progression.png** - Progressão dos 8 módulos originais
+- **course_progression.png** - Progressêo dos 8 módulos originais
 
 ---
 
@@ -183,12 +183,12 @@ Ex: Apenas Nível 2 para aplicações profissionais
 
 ---
 
-## 🎓 Sistema de Certificação
+## 🎓 Sistema de Certificaçêo
 
 ### 🌟 Certificado Iniciante
 **Requisitos:**
 - Completar 80% dos exercícios práticos
-- Demonstrar compreensão dos conceitos fundamentais
+- Demonstrar compreensêo dos conceitos fundamentais
 
 ### ⚡ Certificado Técnico
 **Requisitos:**
@@ -200,8 +200,8 @@ Ex: Apenas Nível 2 para aplicações profissionais
 **Requisitos:**
 - Completar projeto final complexo
 - Passar em auditoria de segurança (red team)
-- Demonstrar sistema em produção
-- Contribuir com inovação
+- Demonstrar sistema em produçêo
+- Contribuir com inovaçêo
 - Mentorar 1 pessoa no nível técnico
 
 ---
@@ -243,15 +243,15 @@ Ex: Apenas Nível 2 para aplicações profissionais
 
 ---
 
-## 🌟 Depoimentos (Simulados para Inspiração)
+## 🌟 Depoimentos (Simulados para Inspiraçêo)
 
 > *"Comecei sem saber nada sobre IA. O Nível 1 me deu confiança, o Nível 2 me deu habilidades profissionais, e o Nível 3 me transformou em um líder técnico."*  
 > — **Ana Silva**, Engenheira de IA
 
-> *"A progressão é perfeita. Cada nível me preparou exatamente para o próximo. Hoje construo agentes autônomos em produção."*  
+> *"A progressêo é perfeita. Cada nível me preparou exatamente para o próximo. Hoje construo agentes autônomos em produçêo."*  
 > — **Carlos Santos**, Tech Lead
 
-> *"O design emotivo e elegante tornou o aprendizado um prazer. Não é apenas um curso, é uma experiência transformadora."*  
+> *"O design emotivo e elegante tornou o aprendizado um prazer. Nêo é apenas um curso, é uma experiência transformadora."*  
 > — **Maria Costa**, Product Manager
 
 ---
@@ -270,7 +270,7 @@ Leia as descrições acima e escolha onde começar.
 Defina um horário fixo para estudar (ex: 1h por dia, 3x por semana).
 
 ### Passo 4: Pratique Ativamente
-Não apenas leia — faça os exercícios, experimente, crie.
+Nêo apenas leia — faça os exercícios, experimente, crie.
 
 ### Passo 5: Compartilhe Sua Jornada
 Ensine o que aprendeu, documente seus projetos, inspire outros.
@@ -279,7 +279,7 @@ Ensine o que aprendeu, documente seus projetos, inspire outros.
 
 ## 📞 Suporte e Comunidade
 
-- 📖 **Documentação Oficial:** [Anthropic](https://docs.anthropic.com/) | [OpenAI](https://platform.openai.com/docs/)
+- 📖 **Documentaçêo Oficial:** [Anthropic](https://docs.anthropic.com/) | [OpenAI](https://platform.openai.com/docs/)
 - 💬 **Comunidades:** Reddit r/PromptEngineering | Discord de IA
 - 🎥 **Vídeos:** YouTube channels sobre Prompt Engineering
 - 📝 **Blogs:** Medium, Towards Data Science
@@ -297,9 +297,9 @@ Ensine o que aprendeu, documente seus projetos, inspire outros.
 
 ---
 
-## 📝 Notas de Versão
+## 📝 Notas de Versêo
 
-**Versão 1.0 — Outubro 2025**
+**Versêo 1.0 — Outubro 2025**
 
 ### O Que Há de Novo
 - ✨ 3 versões progressivas do curso (Iniciante, Técnico, Masterclass)
@@ -313,7 +313,7 @@ Ensine o que aprendeu, documente seus projetos, inspire outros.
 - 🎥 Vídeo-aulas complementares
 - 💻 Repositório de código no GitHub
 - 🤝 Comunidade exclusiva de alunos
-- 📱 Versão mobile-friendly
+- 📱 Versêo mobile-friendly
 
 ---
 
@@ -321,16 +321,16 @@ Ensine o que aprendeu, documente seus projetos, inspire outros.
 
 Você está prestes a embarcar em uma jornada transformadora. Cada nível foi criado com cuidado, pensando em você — em suas dúvidas, seus desafios, seus sonhos.
 
-**Não importa onde você está começando. O que importa é que você está começando.**
+**Nêo importa onde você está começando. O que importa é que você está começando.**
 
-A IA está moldando o futuro do trabalho, da criatividade e da inovação. E você, ao dominar a engenharia de prompt e agentes, estará na vanguarda dessa transformação.
+A IA está moldando o futuro do trabalho, da criatividade e da inovaçêo. E você, ao dominar a engenharia de prompt e agentes, estará na vanguarda dessa transformaçêo.
 
 **Seja bem-vindo. Sua jornada começa agora.** ✨
 
 ---
 
-**🎓 Desenvolvido com dedicação por Manus**  
-*Versão 1.0 — Outubro 2025*
+**🎓 Desenvolvido com dedicaçêo por Manus**  
+*Versêo 1.0 — Outubro 2025*
 
 ---
 
@@ -349,7 +349,7 @@ A IA está moldando o futuro do trabalho, da criatividade e da inovação. E voc
             ↓
     Aplicações profissionais
     RAG e Context Engineering
-    Sistemas em produção
+    Sistemas em produçêo
             ↓
         👑 MASTERCLASS
          (50-60h)
@@ -361,5 +361,5 @@ A IA está moldando o futuro do trabalho, da criatividade e da inovação. E voc
         🚀 MAESTRIA
 ```
 
-**Sua transformação está a um clique de distância. Escolha seu nível e comece agora!** 🎯
+**Sua transformaçêo está a um clique de distância. Escolha seu nível e comece agora!** 🎯
 

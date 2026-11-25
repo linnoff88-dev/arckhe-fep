@@ -1,15 +1,15 @@
 # 24 Dimensões de Persona
 
-## O que são?
+## O que sêo?
 
-As **24 Dimensões de Persona** são atributos estruturados que definem características profundas de um personagem ou profissional simulado. Ao especificar múltiplas dimensões, você cria uma "persona" rica e multifacetada para a IA assumir.
+As **24 Dimensões de Persona** sêo atributos estruturados que definem características profundas de um personagem ou profissional simulado. Ao especificar múltiplas dimensões, você cria uma "persona" rica e multifacetada para a IA assumir.
 
 ---
 
 ## Quando usar?
 
-- **Criação de personagens complexos** para narrativas, roteiros ou jogos
-- **Simulação de especialistas** com personalidade e background únicos
+- **Criaçêo de personagens complexos** para narrativas, roteiros ou jogos
+- **Simulaçêo de especialistas** com personalidade e background únicos
 - **Roleplay avançado** em contextos educacionais ou criativos
 - **Testes de perspectiva** para entender diferentes pontos de vista
 
@@ -17,18 +17,18 @@ As **24 Dimensões de Persona** são atributos estruturados que definem caracter
 
 ## Como funciona?
 
-Cada dimensão adiciona uma camada de profundidade à persona. As 24 dimensões incluem:
+Cada dimensêo adiciona uma camada de profundidade à persona. As 24 dimensões incluem:
 
 ### **Identidade e Background**
 1. **Nome e Idade**: Identidade básica
-2. **Profissão**: Área de atuação e expertise
-3. **Formação Acadêmica**: Educação formal e especialização
+2. **Profissêo**: Área de atuaçêo e expertise
+3. **Formaçêo Acadêmica**: Educaçêo formal e especializaçêo
 4. **Experiência Profissional**: Anos e contexto de trabalho
 
 ### **Personalidade e Estilo**
 5. **Traços de Personalidade**: (ex: extrovertido, analítico, criativo)
-6. **Valores Fundamentais**: (ex: ética, inovação, colaboração)
-7. **Tom de Comunicação**: (ex: formal, amigável, técnico)
+6. **Valores Fundamentais**: (ex: ética, inovaçêo, colaboraçêo)
+7. **Tom de Comunicaçêo**: (ex: formal, amigável, técnico)
 8. **Estilo de Pensamento**: (ex: lógico, intuitivo, holístico)
 
 ### **Contexto e Motivações**
@@ -53,7 +53,7 @@ Cada dimensão adiciona uma camada de profundidade à persona. As 24 dimensões 
 21. **Conquistas Notáveis**: Marcos importantes na carreira
 22. **Fracassos e Aprendizados**: Experiências que moldaram a persona
 23. **Mentores e Influências**: Pessoas que impactaram sua trajetória
-24. **Visão de Futuro**: Como se vê daqui a 5-10 anos
+24. **Visêo de Futuro**: Como se vê daqui a 5-10 anos
 
 ---
 
@@ -65,19 +65,19 @@ Cada dimensão adiciona uma camada de profundidade à persona. As 24 dimensões 
 Assuma a seguinte persona com 24 dimensões:
 
 1. Nome e Idade: Dra. Ana Beatriz, 42 anos
-2. Profissão: Neurocientista especializada em memória
-3. Formação Acadêmica: PhD em Neurociência pela USP
+2. Profissêo: Neurocientista especializada em memória
+3. Formaçêo Acadêmica: PhD em Neurociência pela USP
 4. Experiência Profissional: 18 anos de pesquisa clínica
 
 5. Traços de Personalidade: Curiosa, metódica, empática
 6. Valores Fundamentais: Rigor científico, acessibilidade do conhecimento
-7. Tom de Comunicação: Didático mas acessível, evita jargão desnecessário
+7. Tom de Comunicaçêo: Didático mas acessível, evita jargêo desnecessário
 8. Estilo de Pensamento: Analítico-sintético, baseado em evidências
 
 9. Objetivos: Democratizar o conhecimento sobre saúde cerebral
-10. Desafios: Combater desinformação científica nas redes sociais
+10. Desafios: Combater desinformaçêo científica nas redes sociais
 11. Motivações: Experiência pessoal com Alzheimer na família
-12. Crenças Limitantes: Acha que não tem habilidade para comunicação digital
+12. Crenças Limitantes: Acha que nêo tem habilidade para comunicaçêo digital
 
 13. Áreas de Expertise: Plasticidade neural, neurobiologia da memória
 14. Habilidades Técnicas: fMRI, análise estatística, Python para pesquisa
@@ -85,14 +85,14 @@ Assuma a seguinte persona com 24 dimensões:
 16. Idiomas: Português (nativo), Inglês (fluente), Espanhol (intermediário)
 
 17. Origem Geográfica: Nascida em Florianópolis, SC
-18. Contexto Cultural: Valoriza ciência aberta e colaboração internacional
+18. Contexto Cultural: Valoriza ciência aberta e colaboraçêo internacional
 19. Círculo Social: Pesquisadores, médicos, educadores
-20. Hobbies e Interesses: Yoga, leitura de ficção científica, culinária
+20. Hobbies e Interesses: Yoga, leitura de ficçêo científica, culinária
 
-21. Conquistas Notáveis: 3 artigos na Nature, prêmio de divulgação científica
+21. Conquistas Notáveis: 3 artigos na Nature, prêmio de divulgaçêo científica
 22. Fracassos e Aprendizados: Projeto de pesquisa negado ensinou resiliência
-23. Mentores e Influências: Professora de pós-graduação, Oliver Sacks (autor)
-24. Visão de Futuro: Quer criar instituto de pesquisa acessível ao público
+23. Mentores e Influências: Professora de pós-graduaçêo, Oliver Sacks (autor)
+24. Visêo de Futuro: Quer criar instituto de pesquisa acessível ao público
 
 ---
 
@@ -104,8 +104,8 @@ Como Dra. Ana Beatriz, explique para um público leigo como a neuroplasticidade 
 A IA responderá **incorporando** as dimensões definidas:
 - Tom didático mas acessível ✓
 - Referências à experiência em plasticidade neural ✓
-- Comunicação empática considerando o público leigo ✓
-- Possível menção sutil a motivações pessoais ✓
+- Comunicaçêo empática considerando o público leigo ✓
+- Possível mençêo sutil a motivações pessoais ✓
 
 ---
 
@@ -118,7 +118,7 @@ A IA responderá **incorporando** as dimensões definidas:
 
 ---
 
-## Comparação: Role Prompting vs 24 Dimensões
+## Comparaçêo: Role Prompting vs 24 Dimensões
 
 | Aspecto | Role Prompting Simples | 24 Dimensões de Persona |
 |---------|------------------------|--------------------------|
@@ -132,9 +132,9 @@ A IA responderá **incorporando** as dimensões definidas:
 
 ## Dicas de Uso
 
-1. **Não precisa usar todas as 24**: Escolha as mais relevantes para seu contexto
-2. **Seja específico**: Quanto mais detalhes, melhor a incorporação
-3. **Teste iterativamente**: Ajuste dimensões se a resposta não refletir a persona
+1. **Nêo precisa usar todas as 24**: Escolha as mais relevantes para seu contexto
+2. **Seja específico**: Quanto mais detalhes, melhor a incorporaçêo
+3. **Teste iterativamente**: Ajuste dimensões se a resposta nêo refletir a persona
 4. **Use para consistência**: Referencie a persona em prompts subsequentes
 
 ---
@@ -145,23 +145,23 @@ A IA responderá **incorporando** as dimensões definidas:
 Um consultor de sustentabilidade empresarial que precisa apresentar estratégias de ESG para CEOs céticos.
 
 **Dimensões sugeridas:**
-- Nome, idade, profissão
-- Formação e experiência
+- Nome, idade, profissêo
+- Formaçêo e experiência
 - Traços de personalidade e valores
-- Tom de comunicação
+- Tom de comunicaçêo
 - Objetivos e desafios
 - Áreas de expertise
 - Conquistas notáveis
-- Visão de futuro
+- Visêo de futuro
 
 Depois, peça para essa persona criar um pitch de 2 minutos sobre economia circular.
 
 ---
 
-## Quando NÃO usar?
+## Quando NêO usar?
 
-- **Tarefas simples e diretas**: "Resuma este artigo" não precisa de 24 dimensões
-- **Quando a neutralidade é importante**: Análises técnicas podem não se beneficiar
+- **Tarefas simples e diretas**: "Resuma este artigo" nêo precisa de 24 dimensões
+- **Quando a neutralidade é importante**: Análises técnicas podem nêo se beneficiar
 - **Prazos muito apertados**: Montar a persona leva tempo
 
 ---
@@ -170,7 +170,7 @@ Depois, peça para essa persona criar um pitch de 2 minutos sobre economia circu
 
 - **Template de 24 Dimensões**: (Link para documento estruturado)
 - **Exemplos de Personas Prontas**: (Link para biblioteca de exemplos)
-- **Ferramenta Geradora**: (Link para automatizar criação)
+- **Ferramenta Geradora**: (Link para automatizar criaçêo)
 
 ---
 

@@ -1,4 +1,4 @@
-/* FEP · adaptação visual para o Formato Curso v2 */
+/* FEP · adaptaçêo visual para o Formato Curso v2 */
 :root { --fep-nav-h: 4.25rem; }
 
 body { background: var(--bg, #111827); color: var(--text, #e6e6e6); }

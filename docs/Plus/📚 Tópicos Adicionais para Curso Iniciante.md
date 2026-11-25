@@ -17,19 +17,19 @@
 
 1. **Exemplos em Prompts** - 95 tópicos mencionam
 2. **Persona** - 90 tópicos mencionam
-3. **Contextualização** - 69 tópicos mencionam
+3. **Contextualizaçêo** - 69 tópicos mencionam
 4. **Resumos** - 55 tópicos mencionam
 5. **Role Prompting** - 47 tópicos mencionam
 6. **Explicações** - 44 tópicos mencionam
-7. **Formatação de Saída** - 42 tópicos mencionam
+7. **Formataçêo de Saída** - 42 tópicos mencionam
 8. **Brainstorming** - 33 tópicos mencionam
-9. **Revisão de Texto** - 18 tópicos mencionam
+9. **Revisêo de Texto** - 18 tópicos mencionam
 10. **Escrita de Emails** - 18 tópicos mencionam
 
 ### 🎓 Técnicas Intermediárias
 
 11. **Tokens** - 17 tópicos mencionam
-12. **Tradução** - 16 tópicos mencionam
+12. **Traduçêo** - 16 tópicos mencionam
 13. **Comparações** - 16 tópicos mencionam
 14. **Refinamento Iterativo** - 12 tópicos mencionam
 15. **Chain of Thought** - 8 tópicos mencionam
@@ -61,7 +61,7 @@
   Traduza para inglês: "Bom dia, como vai?"
   ```
 - **Vantagens:** Rápido, simples
-- **Limitações:** Pode não capturar nuances
+- **Limitações:** Pode nêo capturar nuances
 
 #### 2. One-Shot Prompting
 - **O que é:** Fornecer 1 exemplo antes do pedido
@@ -71,12 +71,12 @@
   Exemplo: "Olá" → "Hello"
   Agora traduza: "Bom dia"
   ```
-- **Vantagens:** Mostra padrão desejado
-- **Limitações:** Um exemplo pode não ser suficiente
+- **Vantagens:** Mostra padrêo desejado
+- **Limitações:** Um exemplo pode nêo ser suficiente
 
 #### 3. Few-Shot Prompting
 - **O que é:** Fornecer 2-5 exemplos antes do pedido
-- **Quando usar:** Tarefas que exigem padrão específico
+- **Quando usar:** Tarefas que exigem padrêo específico
 - **Exemplo prático:**
   ```
   Exemplos:
@@ -86,7 +86,7 @@
   
   Agora traduza: "Até logo"
   ```
-- **Vantagens:** IA aprende o padrão
+- **Vantagens:** IA aprende o padrêo
 - **Limitações:** Consome mais tokens
 
 **Exercício prático:**
@@ -114,14 +114,14 @@
 
 #### 2. Como Criar Personas Efetivas
 - **Elementos essenciais:**
-  - Profissão/Especialização
+  - Profissêo/Especializaçêo
   - Nível de experiência
-  - Tom de comunicação
+  - Tom de comunicaçêo
   - Objetivo/Perspectiva
   
 - **Template:**
   ```
-  Você é um [profissão] com [X anos] de experiência em [área].
+  Você é um [profissêo] com [X anos] de experiência em [área].
   Seu estilo é [tom: formal/casual/técnico/didático].
   Você [característica especial: sempre usa analogias/foca em exemplos práticos/etc.].
   ```
@@ -133,10 +133,10 @@
 
 ---
 
-### **MÓDULO NOVO: Formatação de Saída**
+### **MÓDULO NOVO: Formataçêo de Saída**
 
 **Por quê adicionar:**
-- 42 tópicos mencionam "Formatação de Saída"
+- 42 tópicos mencionam "Formataçêo de Saída"
 - Essencial para obter resultados estruturados
 
 **Conteúdo sugerido:**
@@ -175,7 +175,7 @@ Extraia informações no formato JSON:
 ```
 Crie um guia em Markdown com:
 # Título
-## Seção
+## Seçêo
 - Item 1
 - Item 2
 ```
@@ -183,7 +183,7 @@ Crie um guia em Markdown com:
 #### 2. Especificando Estrutura
 - Como pedir formato específico
 - Como pedir campos específicos
-- Como pedir organização específica
+- Como pedir organizaçêo específica
 
 #### 3. Exercícios
 - Transformar texto livre em lista
@@ -192,10 +192,10 @@ Crie um guia em Markdown com:
 
 ---
 
-### **MÓDULO EXPANDIDO: Contextualização**
+### **MÓDULO EXPANDIDO: Contextualizaçêo**
 
 **Por quê expandir:**
-- 69 tópicos mencionam "Contextualização"
+- 69 tópicos mencionam "Contextualizaçêo"
 - Fundamental para respostas relevantes
 
 **Conteúdo adicional sugerido:**
@@ -208,7 +208,7 @@ Contexto: Estou explicando para uma criança de 10 anos.
 Explique o que é fotossíntese.
 ```
 
-**Contexto de Situação:**
+**Contexto de Situaçêo:**
 ```
 Contexto: Estou em uma entrevista de emprego.
 Como devo responder "Qual seu maior defeito?"
@@ -216,7 +216,7 @@ Como devo responder "Qual seu maior defeito?"
 
 **Contexto de Background:**
 ```
-Contexto: Sou iniciante em programação, nunca programei antes.
+Contexto: Sou iniciante em programaçêo, nunca programei antes.
 Explique o que é uma variável.
 ```
 
@@ -232,16 +232,16 @@ Redija o email.
 - **Ideal:** Background + Objetivo + Restrições
 - **Excessivo:** Informações irrelevantes (evitar)
 
-#### 3. Template de Contextualização
+#### 3. Template de Contextualizaçêo
 ```
 CONTEXTO:
-- Situação: [Descrição]
+- Situaçêo: [Descriçêo]
 - Público: [Quem vai ler/usar]
 - Objetivo: [O que você quer alcançar]
 - Restrições: [Limitações, se houver]
 
 PEDIDO:
-[Sua solicitação específica]
+[Sua solicitaçêo específica]
 ```
 
 #### 4. Exercícios
@@ -259,8 +259,8 @@ PEDIDO:
 
 **Conteúdo sugerido:**
 
-#### 1. O Que São Tokens
-- Definição simples: "Pedaços de texto"
+#### 1. O Que Sêo Tokens
+- Definiçêo simples: "Pedaços de texto"
 - 1 token ≈ 4 caracteres em português
 - 1 token ≈ 0.75 palavras em inglês
 
@@ -306,7 +306,7 @@ PEDIDO:
 
 **Temperatura Baixa (0-0.3):**
 - Tarefas factuais
-- Extração de dados
+- Extraçêo de dados
 - Traduções técnicas
 - Respostas consistentes
 
@@ -319,7 +319,7 @@ PEDIDO:
 **Temperatura Alta (0.8-1.0):**
 - Brainstorming
 - Escrita criativa
-- Geração de ideias
+- Geraçêo de ideias
 - Variações de texto
 
 #### 3. Exemplos Práticos
@@ -345,8 +345,8 @@ Temperatura 0.9:
 **Por quê expandir:**
 - 55 tópicos mencionam "Resumos"
 - 18 tópicos mencionam "Escrita de Emails"
-- 18 tópicos mencionam "Revisão de Texto"
-- 16 tópicos mencionam "Tradução"
+- 18 tópicos mencionam "Revisêo de Texto"
+- 16 tópicos mencionam "Traduçêo"
 - 16 tópicos mencionam "Comparações"
 
 **Novos sub-módulos sugeridos:**
@@ -377,15 +377,15 @@ Resuma incluindo 2-3 citações mais importantes:
 
 #### 2. Escrita de Emails Profissionais
 **Tipos de email:**
-- Email de apresentação
+- Email de apresentaçêo
 - Email de follow-up
-- Email de solicitação
+- Email de solicitaçêo
 - Email de agradecimento
-- Email de reclamação/feedback
+- Email de reclamaçêo/feedback
 
 **Template geral:**
 ```
-Contexto: [Situação]
+Contexto: [Situaçêo]
 Tom: [Formal/Semi-formal/Casual]
 Objetivo: [O que você quer alcançar]
 
@@ -393,23 +393,23 @@ Redija um email para [destinatário] sobre [assunto].
 
 Estrutura:
 - Assunto: [Claro e direto]
-- Saudação: [Apropriada]
-- Introdução: [Contexto breve]
-- Corpo: [Pedido/Informação]
+- Saudaçêo: [Apropriada]
+- Introduçêo: [Contexto breve]
+- Corpo: [Pedido/Informaçêo]
 - Fechamento: [CTA se necessário]
 - Despedida: [Profissional]
 ```
 
-#### 3. Revisão e Melhoria de Textos
-**Tipos de revisão:**
+#### 3. Revisêo e Melhoria de Textos
+**Tipos de revisêo:**
 - Gramática e ortografia
-- Clareza e concisão
+- Clareza e concisêo
 - Tom e estilo
-- Estrutura e organização
+- Estrutura e organizaçêo
 
 **Prompts específicos:**
 ```
-Revisão Gramatical:
+Revisêo Gramatical:
 Corrija erros de gramática e ortografia:
 [Texto]
 
@@ -421,16 +421,16 @@ Ajuste de Tom:
 Reescreva em tom [formal/casual/técnico]:
 [Texto]
 
-Reestruturação:
+Reestruturaçêo:
 Reorganize para melhor fluxo lógico:
 [Texto]
 ```
 
-#### 4. Tradução Contextual
-**Além de tradução literal:**
-- Tradução com adaptação cultural
-- Tradução mantendo tom
-- Tradução técnica vs. casual
+#### 4. Traduçêo Contextual
+**Além de traduçêo literal:**
+- Traduçêo com adaptaçêo cultural
+- Traduçêo mantendo tom
+- Traduçêo técnica vs. casual
 
 **Template:**
 ```
@@ -443,11 +443,11 @@ Público: [Quem vai ler]
 Texto:
 [Texto original]
 
-Observação: Adapte expressões idiomáticas quando necessário.
+Observaçêo: Adapte expressões idiomáticas quando necessário.
 ```
 
 #### 5. Comparações Estruturadas
-**Tipos de comparação:**
+**Tipos de comparaçêo:**
 - Produtos/Serviços
 - Conceitos/Ideias
 - Opções/Alternativas
@@ -466,7 +466,7 @@ Formato: Tabela comparativa
 Inclua:
 - Pontos fortes de cada
 - Pontos fracos de cada
-- Recomendação baseada em [contexto]
+- Recomendaçêo baseada em [contexto]
 ```
 
 ---
@@ -485,9 +485,9 @@ Inclua:
 - Quebrar problema em passos
 - Pensar em voz alta
 
-#### 2. Versão Simples para Iniciantes
+#### 2. Versêo Simples para Iniciantes
 ```
-Problema: [Descrição]
+Problema: [Descriçêo]
 
 Resolva passo a passo:
 1. Primeiro, [passo 1]
@@ -518,7 +518,7 @@ Pense passo a passo.
 
 #### 5. Exercícios
 - Resolver problema matemático com CoT
-- Tomar decisão complexa com CoT
+- Tomar decisêo complexa com CoT
 - Comparar resposta com/sem CoT
 
 ---
@@ -569,13 +569,13 @@ V3: "Escreva um guia de 500 palavras sobre marketing digital para pequenas empre
 
 **Expandir ou condensar:**
 ```
-"Expanda a seção sobre [tópico]"
+"Expanda a seçêo sobre [tópico]"
 "Condense para [X] palavras"
 ```
 
 #### 4. Exercícios
 - Refinar prompt 3 vezes seguidas
-- Documentar o que melhorou em cada iteração
+- Documentar o que melhorou em cada iteraçêo
 - Criar "antes e depois" de prompts
 
 ---
@@ -588,13 +588,13 @@ V3: "Escreva um guia de 500 palavras sobre marketing digital para pequenas empre
 
 **Conteúdo sugerido:**
 
-#### 1. O Que São Instruções Negativas
-- Dizer o que NÃO fazer
+#### 1. O Que Sêo Instruções Negativas
+- Dizer o que NêO fazer
 - Evitar comportamentos indesejados
 - Complementar instruções positivas
 
 #### 2. Quando Usar
-- IA costuma fazer algo que você não quer
+- IA costuma fazer algo que você nêo quer
 - Precisa evitar formato específico
 - Quer excluir tópicos/abordagens
 
@@ -603,34 +603,34 @@ V3: "Escreva um guia de 500 palavras sobre marketing digital para pequenas empre
 **Evitar tom:**
 ```
 Explique [tópico].
-Não use jargão técnico.
-Não seja condescendente.
+Nêo use jargêo técnico.
+Nêo seja condescendente.
 ```
 
 **Evitar conteúdo:**
 ```
 Sugira 5 nomes para empresa de tecnologia.
-Não use palavras como "tech", "digital", "cloud".
+Nêo use palavras como "tech", "digital", "cloud".
 ```
 
 **Evitar formato:**
 ```
 Resuma o artigo.
-Não use bullet points.
-Não inclua citações.
+Nêo use bullet points.
+Nêo inclua citações.
 ```
 
 **Evitar abordagem:**
 ```
 Escreva sobre inteligência artificial.
-Não foque em aspectos negativos ou medos.
-Não mencione ficção científica.
+Nêo foque em aspectos negativos ou medos.
+Nêo mencione ficçêo científica.
 ```
 
 #### 4. Combinando Positivo e Negativo
 ```
 Faça: [Instruções positivas]
-Não faça: [Instruções negativas]
+Nêo faça: [Instruções negativas]
 ```
 
 #### 5. Exercícios
@@ -651,8 +651,8 @@ Não faça: [Instruções negativas]
 ### **PARTE 2: Técnicas Essenciais (5-6h)**
 5. **EXPANDIDO:** Zero-Shot, One-Shot, Few-Shot
 6. **EXPANDIDO:** Persona e Role Prompting
-7. Contextualização Efetiva
-8. **NOVO:** Formatação de Saída
+7. Contextualizaçêo Efetiva
+8. **NOVO:** Formataçêo de Saída
 9. **NOVO:** Instruções Negativas
 
 ### **PARTE 3: Técnicas Intermediárias (3-4h)**
@@ -663,13 +663,13 @@ Não faça: [Instruções negativas]
 ### **PARTE 4: Aplicações Práticas (6-8h)**
 13. **EXPANDIDO:** Resumos Efetivos
 14. **EXPANDIDO:** Escrita de Emails Profissionais
-15. **EXPANDIDO:** Revisão e Melhoria de Textos
-16. **NOVO:** Tradução Contextual
+15. **EXPANDIDO:** Revisêo e Melhoria de Textos
+16. **NOVO:** Traduçêo Contextual
 17. **NOVO:** Comparações Estruturadas
 18. Brainstorming de Ideias
 19. Explicações Simples
 
-### **PARTE 5: Consolidação (2-3h)**
+### **PARTE 5: Consolidaçêo (2-3h)**
 20. Checklist do Prompt Efetivo
 21. Biblioteca de Templates Prontos
 22. Erros Comuns e Como Evitar
@@ -693,14 +693,14 @@ Não faça: [Instruções negativas]
 ### Técnicas Adicionadas:
 ✅ One-Shot Prompting  
 ✅ Biblioteca de Personas  
-✅ Formatação de Saída (JSON, Tabelas, Markdown)  
+✅ Formataçêo de Saída (JSON, Tabelas, Markdown)  
 ✅ Tokens e Limites  
 ✅ Temperatura e Criatividade  
 ✅ Chain of Thought (Simplificado)  
 ✅ Instruções Negativas  
-✅ Tradução Contextual  
+✅ Traduçêo Contextual  
 ✅ Comparações Estruturadas  
-✅ Templates Prontos para Cada Aplicação  
+✅ Templates Prontos para Cada Aplicaçêo  
 
 ---
 
@@ -719,13 +719,13 @@ Não faça: [Instruções negativas]
 - Comparar respostas
 - Identificar qual persona é melhor para cada contexto
 
-**Formatação:**
+**Formataçêo:**
 - Extrair dados de texto livre
 - Formatar em JSON
 - Formatar em tabela
 - Formatar em lista
 
-**Contextualização:**
+**Contextualizaçêo:**
 - Prompt sem contexto
 - Adicionar contexto mínimo
 - Adicionar contexto completo
@@ -756,7 +756,7 @@ Não faça: [Instruções negativas]
 1. Criar persona do assistente
 2. Fazer resumo de artigo longo
 3. Escrever email profissional baseado no resumo
-4. Gerar lista de tarefas (formatação estruturada)
+4. Gerar lista de tarefas (formataçêo estruturada)
 5. Comparar 3 ferramentas de produtividade
 6. Traduzir email para inglês
 7. Revisar e melhorar um texto
@@ -767,7 +767,7 @@ Não faça: [Instruções negativas]
 **Entregável:**
 - Documento com todos os prompts
 - Resultados obtidos
-- Reflexão sobre o que aprendeu
+- Reflexêo sobre o que aprendeu
 - Biblioteca pessoal de prompts favoritos
 
 ---
@@ -794,7 +794,7 @@ Não faça: [Instruções negativas]
 
 ---
 
-## ✨ Conclusão
+## ✨ Conclusêo
 
 Com base na análise de **159 tópicos** do seu repositório, identificamos **10 novos módulos** e **7 expansões** que podem enriquecer significativamente o curso iniciante, mantendo-o acessível mas muito mais completo.
 
@@ -803,7 +803,7 @@ Com base na análise de **159 tópicos** do seu repositório, identificamos **10
 - ✅ +10 técnicas fundamentais
 - ✅ +50 exercícios práticos
 - ✅ Cobertura de 94% dos tópicos relevantes do repositório
-- ✅ Preparação sólida para nível intermediário
+- ✅ Preparaçêo sólida para nível intermediário
 
 ---
 

@@ -2,14 +2,14 @@
 
 ## O Que É
 
-Model Context Protocol (MCP) é um protocolo padronizado open-source criado pela Anthropic para conectar LLMs a fontes de dados e ferramentas externas de forma segura, eficiente e interoperável. É como USB para AI - um padrão universal que permite que qualquer LLM se conecte a qualquer sistema através de uma interface consistente.
+Model Context Protocol (MCP) é um protocolo padronizado open-source criado pela Anthropic para conectar LLMs a fontes de dados e ferramentas externas de forma segura, eficiente e interoperável. É como USB para AI - um padrêo universal que permite que qualquer LLM se conecte a qualquer sistema através de uma interface consistente.
 
 MCP substitui integrações personalizadas e frágeis por um protocolo padronizado que funciona com qualquer modelo compatível.
 
 ## Por Que Usar
 
 **Benefícios:**
-- **Padronização**: Uma integração funciona com múltiplos LLMs
+- **Padronizaçêo**: Uma integraçêo funciona com múltiplos LLMs
 - **Segurança**: Controles de acesso e permissões builtin
 - **Simplicidade**: Conectar sistemas complexos com config mínima
 - **Manutenibilidade**: Updates centralizados em vez de N integrações
@@ -41,7 +41,7 @@ External System (DB, API, Files, etc)
 **Tools**: Ações que server pode executar
 **Prompts**: Templates reutilizáveis
 
-## Implementação Básica
+## Implementaçêo Básica
 
 ### MCP Server em Python
 
@@ -307,9 +307,9 @@ def rate_limit_check(tool_name: str):
 
 | Aspecto | MCP | Function Calling Direto | Custom Integration |
 |---------|-----|-------------------------|-------------------|
-| **Padronização** | ✅ Universal | ❌ Model-specific | ❌ One-off |
-| **Portabilidade** | ✅ Multi-model | ❌ Vendor lock-in | ❌ Não portável |
-| **Manutenção** | ✅ Centralizada | ⚠️ Por model | ❌ N integrações |
+| **Padronizaçêo** | ✅ Universal | ❌ Model-specific | ❌ One-off |
+| **Portabilidade** | ✅ Multi-model | ❌ Vendor lock-in | ❌ Nêo portável |
+| **Manutençêo** | ✅ Centralizada | ⚠️ Por model | ❌ N integrações |
 | **Segurança** | ✅ Builtin | ⚠️ DIY | ⚠️ DIY |
 | **Learning Curve** | ⚠️ Média | ✅ Simples | ❌ Alta |
 

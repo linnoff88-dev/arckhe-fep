@@ -7,10 +7,10 @@ Prompt Testing & A/B é a prática de testar sistematicamente diferentes versõe
 ## Por Que Usar
 
 **Benefícios:**
-- **Decisões Baseadas em Dados**: Não guess, teste
-- **Otimização Contínua**: Melhoria incremental over time
+- **Decisões Baseadas em Dados**: Nêo guess, teste
+- **Otimizaçêo Contínua**: Melhoria incremental over time
 - **ROI Comprovado**: Justificar investimentos em eng. de prompt
-- **Descoberta de Edge Cases**: Encontrar falhas antes de produção
+- **Descoberta de Edge Cases**: Encontrar falhas antes de produçêo
 - **Confiança**: Deploy com evidência de qualidade
 
 ## Como Funciona
@@ -117,7 +117,7 @@ harness.compare(metrics=["bleu_score", "latency", "cost"])
 ### Exemplo 3: Regression Testing
 
 ```python
-# Garantir que mudanças não quebram casos existentes
+# Garantir que mudanças nêo quebram casos existentes
 def test_prompt_regression():
     test_suite = load_golden_dataset()  # Casos validados manualmente
 
@@ -130,8 +130,8 @@ def test_prompt_regression():
 ## Métricas Importantes
 
 ### Métricas Quantitativas
-- **Accuracy/F1 Score**: Para classificação
-- **BLEU/ROUGE**: Para geração de texto
+- **Accuracy/F1 Score**: Para classificaçêo
+- **BLEU/ROUGE**: Para geraçêo de texto
 - **Exact Match**: Output deve ser exatamente X
 - **Latência p50/p95**: Performance time
 - **Cost per Query**: Eficiência

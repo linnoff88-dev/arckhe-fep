@@ -2,15 +2,15 @@
 
 ## O Que É
 
-Model-Specific Optimization envolve adaptar e otimizar seus prompts para as características únicas de cada modelo de LLM (Claude, GPT, Gemini, Llama, etc.). Cada modelo tem preferências de formatação, pontos fortes, limitações e idiossincrasias que, quando aproveitados corretamente, resultam em melhor performance.
+Model-Specific Optimization envolve adaptar e otimizar seus prompts para as características únicas de cada modelo de LLM (Claude, GPT, Gemini, Llama, etc.). Cada modelo tem preferências de formataçêo, pontos fortes, limitações e idiossincrasias que, quando aproveitados corretamente, resultam em melhor performance.
 
 ## Por Que Usar
 
 **Benefícios:**
 - **Performance Máxima**: Aproveitar os pontos fortes de cada modelo
-- **Redução de Custos**: Usar modelo certo para cada tarefa
+- **Reduçêo de Custos**: Usar modelo certo para cada tarefa
 - **Confiabilidade**: Evitar pitfalls conhecidos de cada modelo
-- **Portabilidade**: Facilitar migração entre modelos
+- **Portabilidade**: Facilitar migraçêo entre modelos
 - **Benchmarking**: Comparar modelos de forma justa
 
 ## Claude (Anthropic)
@@ -23,7 +23,7 @@ Model-Specific Optimization envolve adaptar e otimizar seus prompts para as cara
 - Honestidade sobre limitações
 
 **Preferências:**
-- **XML Tags** para estruturação clara
+- **XML Tags** para estruturaçêo clara
   ```xml
   <document><section></section></document>
   ```
@@ -59,14 +59,14 @@ Model-Specific Optimization envolve adaptar e otimizar seus prompts para as cara
 ## GPT-4 (OpenAI)
 
 **Pontos Fortes:**
-- Criatividade e geração de conteúdo
-- Conversação natural
+- Criatividade e geraçêo de conteúdo
+- Conversaçêo natural
 - Multimodal (GPT-4V)
 - Function calling robusto
 
 **Preferências:**
 - **JSON** para structured outputs
-- Markdown para formatação
+- Markdown para formataçêo
 - Conversational tone funciona bem
 - System messages + few-shot examples
 
@@ -95,7 +95,7 @@ Model-Specific Optimization envolve adaptar e otimizar seus prompts para as cara
 - Contexto ultra-longo (1M+ tokens)
 - Multilingual superior
 - Processamento de vídeo e áudio
-- Integração com Google ecosystem
+- Integraçêo com Google ecosystem
 
 **Preferências:**
 - Structured prompts com seções claras
@@ -116,15 +116,15 @@ Model-Specific Optimization envolve adaptar e otimizar seus prompts para as cara
 **Dicas:**
 - Prompts mais simples e diretos
 - Few-shot é especialmente importante
-- Formatação clara com delimitadores
+- Formataçêo clara com delimitadores
 
 ## Token Optimization Strategies
 
-Otimizar o uso de tokens é crucial para reduzir custos e melhorar a eficiência. Aqui estão estratégias específicas por modelo:
+Otimizar o uso de tokens é crucial para reduzir custos e melhorar a eficiência. Aqui estêo estratégias específicas por modelo:
 
 ### Técnicas Universais de Economia
 
-1. **Compressão Semântica**
+1. **Compressêo Semântica**
    - Substitua frases longas por equivalentes curtos
    - Use listas e bullets em vez de parágrafos
    - Remova palavras desnecessárias mantendo clareza
@@ -139,13 +139,13 @@ Eu gostaria que você analisasse cuidadosamente o seguinte texto e me fornecesse
 Analise o texto e resuma os pontos principais e argumentos do autor.
 ```
 
-2. **Reutilização de Contexto**
+2. **Reutilizaçêo de Contexto**
    - Para múltiplas queries similares, use system prompt + mensagens curtas
    - Evite repetir instruções em cada mensagem
    - Use referências ("conforme mencionado acima") em vez de repetir
 
 3. **Structured Outputs**
-   - JSON/XML são mais compactos que prosa
+   - JSON/XML sêo mais compactos que prosa
    - Especifique formato exato para evitar output verboso
 
 **Exemplo:**
@@ -170,7 +170,7 @@ Analise o texto e resuma os pontos principais e argumentos do autor.
 </cached_context>
 
 <!-- Parte que muda (50 tokens) -->
-<query>Como implementar autenticação JWT?</query>
+<query>Como implementar autenticaçêo JWT?</query>
 ```
 
 ### Economia Específica por Modelo
@@ -188,13 +188,13 @@ Analise o texto e resuma os pontos principais e argumentos do autor.
 **Gemini:**
 - Aproveite contexto ultra-longo para batch processing
 - Processe múltiplos itens numa única chamada
-- Multimodal: imagens podem substituir milhares de tokens de descrição
+- Multimodal: imagens podem substituir milhares de tokens de descriçêo
 
 ### Métricas de Economia
 
 | Técnica | Economia Média | Complexidade |
 |---------|----------------|--------------|
-| Compressão Semântica | 30-40% | Baixa |
+| Compressêo Semântica | 30-40% | Baixa |
 | Prompt Caching | 60-90% | Média |
 | Structured Outputs | 20-30% | Baixa |
 | Batch Processing | 40-60% | Média |
@@ -203,7 +203,7 @@ Analise o texto e resuma os pontos principais e argumentos do autor.
 ## Dicas Práticas
 
 1. **Teste Multi-Model**: Benchmark mesma tarefa em 2-3 modelos
-2. **Use Abstração**: Crie templates que funcionam em vários modelos
+2. **Use Abstraçêo**: Crie templates que funcionam em vários modelos
 3. **Monitor Performance**: Track qual modelo performa melhor para quê
 4. **Custo vs Qualidade**: Use modelo mais barato que atende requisitos
 5. **Track Token Usage**: Monitore input/output tokens para identificar oportunidades de economia

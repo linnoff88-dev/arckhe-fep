@@ -8,11 +8,11 @@
 
 ---
 
-## 💫 Bem-vindo à Sua Transformação
+## 💫 Bem-vindo à Sua Transformaçêo
 
 Imagine ter um assistente brilhante ao seu lado, pronto para ajudar em qualquer tarefa: escrever emails, criar conteúdo, aprender novos conceitos ou resolver problemas. Esse futuro já chegou, e você está prestes a descobrir como aproveitá-lo ao máximo.
 
-Este curso foi criado com **carinho e cuidado** especialmente para você que está começando. Não importa se você nunca usou uma ferramenta de IA antes — vamos caminhar juntos, passo a passo, até que você se sinta confiante e empoderado.
+Este curso foi criado com **carinho e cuidado** especialmente para você que está começando. Nêo importa se você nunca usou uma ferramenta de IA antes — vamos caminhar juntos, passo a passo, até que você se sinta confiante e empoderado.
 
 ---
 
@@ -28,7 +28,7 @@ Ao final desta jornada, você será capaz de:
 | **Aprender qualquer assunto** | Acelerar seu crescimento pessoal |
 | **Automatizar tarefas repetitivas** | Focar no que realmente importa |
 
-**⏱️ Duração:** 12-15 horas de puro aprendizado prático  
+**⏱️ Duraçêo:** 12-15 horas de puro aprendizado prático  
 **🎓 Nível:** Iniciante absoluto — começamos do zero!  
 **❤️ Filosofia:** Aprender fazendo, com exemplos reais e aplicáveis
 
@@ -42,13 +42,13 @@ Ao final desta jornada, você será capaz de:
 
 ## 📖 PARTE 1: Descobrindo o Mundo da IA
 
-### 🤖 O Que São Esses "Modelos de Linguagem"?
+### 🤖 O Que Sêo Esses "Modelos de Linguagem"?
 
 Feche os olhos por um momento e imagine uma biblioteca infinita. Agora imagine alguém que leu **todos** os livros dessa biblioteca — romances, manuais técnicos, poesia, artigos científicos, conversas cotidianas. Essa pessoa aprendeu padrões, estilos de escrita e formas de se comunicar em milhares de contextos diferentes.
 
 **Isso é um Modelo de Linguagem de Grande Porte (LLM).** 🌟
 
-Ferramentas como ChatGPT, Claude e Gemini são como ter esse leitor universal ao seu alcance, pronto para conversar, criar e ajudar. Eles não "pensam" como nós, mas são extraordinariamente bons em entender o que você quer e gerar respostas úteis e coerentes.
+Ferramentas como ChatGPT, Claude e Gemini sêo como ter esse leitor universal ao seu alcance, pronto para conversar, criar e ajudar. Eles nêo "pensam" como nós, mas sêo extraordinariamente bons em entender o que você quer e gerar respostas úteis e coerentes.
 
 ---
 
@@ -56,7 +56,7 @@ Ferramentas como ChatGPT, Claude e Gemini são como ter esse leitor universal ao
 
 #### 💬 Token — As Palavras da IA
 
-Pense nos tokens como as "palavras" que a IA lê. Às vezes uma palavra inteira é um token, às vezes ela é dividida em pedaços menores. Você não precisa se preocupar com isso agora — apenas saiba que é assim que a IA "vê" o texto.
+Pense nos tokens como as "palavras" que a IA lê. Às vezes uma palavra inteira é um token, às vezes ela é dividida em pedaços menores. Você nêo precisa se preocupar com isso agora — apenas saiba que é assim que a IA "vê" o texto.
 
 #### 🧠 Contexto — A Memória da Conversa
 
@@ -68,9 +68,9 @@ A resposta é o que a IA gera para você. Ela analisa seu pedido, busca em seu "
 
 ---
 
-### 💡 O Que É um Prompt? (E Por Que Ele É Tão Importante)
+### 💡 O Que É um Prompt? (E Por Que Ele É Têo Importante)
 
-Um **prompt** é simplesmente o que você diz para a IA. É sua instrução, sua pergunta, seu pedido.
+Um **prompt** é simplesmente o que você diz para a IA. É sua instruçêo, sua pergunta, seu pedido.
 
 Aqui está o segredo: **a qualidade da resposta depende da qualidade do seu prompt.**
 
@@ -84,14 +84,14 @@ Veja a diferença:
 
 "Me fale sobre marketing."
 
-*Resultado:* Uma resposta genérica e superficial que pode não ser útil.
+*Resultado:* Uma resposta genérica e superficial que pode nêo ser útil.
 
 </td>
 <td width="50%" style="background: #e8f5e9; padding: 20px; border-radius: 10px;">
 
 **✨ Prompt Claro**
 
-"Explique em 3 parágrafos simples o que é marketing digital e por que é importante para pequenas empresas que estão começando."
+"Explique em 3 parágrafos simples o que é marketing digital e por que é importante para pequenas empresas que estêo começando."
 
 *Resultado:* Uma resposta focada, prática e diretamente aplicável!
 
@@ -109,7 +109,7 @@ A diferença? **Clareza, especificidade e contexto.**
 
 > **"Seja claro, seja específico, seja humano."**
 
-A IA não adivinha o que está na sua cabeça. Quanto mais você explicar o que quer, melhor será o resultado.
+A IA nêo adivinha o que está na sua cabeça. Quanto mais você explicar o que quer, melhor será o resultado.
 
 ---
 
@@ -119,7 +119,7 @@ Pense em um prompt como uma receita. Você precisa dos ingredientes certos:
 
 ```
 ┌─────────────────────────────────────────────┐
-│  1️⃣ O QUE você quer (a ação)               │
+│  1️⃣ O QUE você quer (a açêo)               │
 │     → "Escreva", "Explique", "Crie"        │
 │                                             │
 │  2️⃣ SOBRE O QUÊ (o tópico)                 │
@@ -135,7 +135,7 @@ Pense em um prompt como uma receita. Você precisa dos ingredientes certos:
 
 ---
 
-### 🎯 Exercício Prático: Sua Primeira Transformação
+### 🎯 Exercício Prático: Sua Primeira Transformaçêo
 
 **Desafio:** Transforme este prompt vago em um prompt poderoso!
 
@@ -143,19 +143,19 @@ Pense em um prompt como uma receita. Você precisa dos ingredientes certos:
 "Fale sobre café."
 
 **Seu Prompt Melhorado:** ✍️  
-_[Pause aqui e escreva sua versão antes de ver a solução]_
+_[Pause aqui e escreva sua versêo antes de ver a soluçêo]_
 
 ---
 
-**💡 Solução Inspiradora:**
+**💡 Soluçêo Inspiradora:**
 
-> "Escreva um parágrafo de 100 palavras explicando os 3 principais benefícios do café para a saúde, usando linguagem simples e acessível. O público são pessoas que querem entender se devem incluir café em sua rotina matinal."
+> "Escreva um parágrafo de 100 palavras explicando os 3 principais benefícios do café para a saúde, usando linguagem simples e acessível. O público sêo pessoas que querem entender se devem incluir café em sua rotina matinal."
 
 **🎉 Viu a diferença?** Você acabou de dar clareza, contexto e propósito ao seu pedido!
 
 ---
 
-## 🌟 PARTE 3: Técnicas Que Vão Mudar Seu Jogo
+## 🌟 PARTE 3: Técnicas Que Vêo Mudar Seu Jogo
 
 ### 🎭 Técnica 1: Dando um Papel à IA (Role Prompting)
 
@@ -169,7 +169,7 @@ Imagine que você pode pedir à IA para "se tornar" qualquer especialista que vo
 
 **Sem Papel** 😐
 
-"Explique o que é inflação."
+"Explique o que é inflaçêo."
 
 *Resultado:* Resposta técnica e possivelmente confusa.
 
@@ -178,9 +178,9 @@ Imagine que você pode pedir à IA para "se tornar" qualquer especialista que vo
 
 **Com Papel** ✨
 
-"Você é um professor de economia que adora usar analogias do dia a dia. Explique o que é inflação para um adolescente de 15 anos, usando o exemplo do preço do lanche na escola."
+"Você é um professor de economia que adora usar analogias do dia a dia. Explique o que é inflaçêo para um adolescente de 15 anos, usando o exemplo do preço do lanche na escola."
 
-*Resultado:* Explicação clara, envolvente e memorável!
+*Resultado:* Explicaçêo clara, envolvente e memorável!
 
 </td>
 </tr>
@@ -190,7 +190,7 @@ Imagine que você pode pedir à IA para "se tornar" qualquer especialista que vo
 
 ### 📚 Técnica 2: Aprendendo com Exemplos (Few-Shot)
 
-Às vezes, a melhor forma de ensinar é mostrando. Você pode dar exemplos do que quer, e a IA seguirá o padrão!
+Às vezes, a melhor forma de ensinar é mostrando. Você pode dar exemplos do que quer, e a IA seguirá o padrêo!
 
 **Exemplo Prático:**
 
@@ -203,8 +203,8 @@ Nome: Maria Silva
 Cargo: Gerente de Projetos
 
 📝 Exemplo 2:
-Frase: "O novo Diretor de TI, João Santos, começou hoje."
-Nome: João Santos
+Frase: "O novo Diretor de TI, Joêo Santos, começou hoje."
+Nome: Joêo Santos
 Cargo: Diretor de TI
 
 ✨ Agora você tenta:
@@ -213,7 +213,7 @@ Nome: ?
 Cargo: ?
 ```
 
-A IA aprenderá o padrão e aplicará perfeitamente!
+A IA aprenderá o padrêo e aplicará perfeitamente!
 
 ---
 
@@ -248,14 +248,14 @@ Quanto o cliente pagará no final?
 
 ---
 
-## 💼 PARTE 4: Aplicações Reais Que Vão Facilitar Sua Vida
+## 💼 PARTE 4: Aplicações Reais Que Vêo Facilitar Sua Vida
 
 ### ✉️ Caso de Uso 1: Emails Profissionais Impecáveis
 
 **Prompt Poderoso:**
 
 ```
-✍️ Contexto: Preciso pedir uma reunião com meu chefe para 
+✍️ Contexto: Preciso pedir uma reuniêo com meu chefe para 
 discutir um aumento salarial.
 
 🎯 Tarefa: Escreva um email profissional e respeitoso.
@@ -264,8 +264,8 @@ discutir um aumento salarial.
 
 💡 Incluir:
 - Agradecimento pela oportunidade de conversar
-- Menção aos meus resultados recentes
-- Proposta de data para a reunião
+- Mençêo aos meus resultados recentes
+- Proposta de data para a reuniêo
 ```
 
 ---
@@ -279,7 +279,7 @@ discutir um aumento salarial.
 
 🎯 Formato: Lista numerada, frases curtas e objetivas.
 
-👥 Público: Preciso apresentar isso em uma reunião de 5 minutos.
+👥 Público: Preciso apresentar isso em uma reuniêo de 5 minutos.
 
 [Cole o texto do artigo aqui]
 ```
@@ -315,7 +315,7 @@ qualidade e experiência.
 
 ---
 
-### ❌ Erro #2: Não Especificar o Formato
+### ❌ Erro #2: Nêo Especificar o Formato
 
 **Ruim:** "Fale sobre os planetas."  
 **Bom:** ✅ "Crie uma tabela com os 8 planetas do sistema solar. Colunas: Nome, Distância do Sol, Uma Curiosidade Interessante."
@@ -324,8 +324,8 @@ qualidade e experiência.
 
 ### ❌ Erro #3: Fazer Múltiplas Perguntas de Uma Vez
 
-**Ruim:** "Explique IA, blockchain e computação quântica."  
-**Bom:** ✅ "Explique brevemente (em 2 frases cada) estes 3 conceitos: IA, blockchain e computação quântica."
+**Ruim:** "Explique IA, blockchain e computaçêo quântica."  
+**Bom:** ✅ "Explique brevemente (em 2 frases cada) estes 3 conceitos: IA, blockchain e computaçêo quântica."
 
 ---
 
@@ -340,9 +340,9 @@ qualidade e experiência.
 
 ### 🏆 Desafio 1: Email de Agradecimento
 
-**Situação:** Você acabou de ter uma entrevista de emprego para uma vaga de Analista de Marketing em uma startup de tecnologia.
+**Situaçêo:** Você acabou de ter uma entrevista de emprego para uma vaga de Analista de Marketing em uma startup de tecnologia.
 
-**Sua Missão:** Crie um prompt completo para gerar um email de agradecimento profissional.
+**Sua Missêo:** Crie um prompt completo para gerar um email de agradecimento profissional.
 
 **Checklist do seu prompt:**
 - [ ] Definiu o papel da IA?
@@ -353,9 +353,9 @@ qualidade e experiência.
 
 ---
 
-### 🏆 Desafio 2: Explicação Simplificada
+### 🏆 Desafio 2: Explicaçêo Simplificada
 
-**Sua Missão:** Escolha um conceito técnico (criptomoeda, machine learning ou energia solar) e crie um prompt para explicá-lo para alguém sem conhecimento técnico.
+**Sua Missêo:** Escolha um conceito técnico (criptomoeda, machine learning ou energia solar) e crie um prompt para explicá-lo para alguém sem conhecimento técnico.
 
 **Dica:** Use a técnica de "role prompting" — transforme a IA em um professor paciente!
 
@@ -363,21 +363,21 @@ qualidade e experiência.
 
 ### 🏆 Desafio 3: Conteúdo para Redes Sociais
 
-**Situação:** Você trabalha em uma academia de ginástica e precisa promover as novas aulas de yoga.
+**Situaçêo:** Você trabalha em uma academia de ginástica e precisa promover as novas aulas de yoga.
 
-**Sua Missão:** Crie um prompt para gerar 3 legendas criativas para Instagram.
+**Sua Missêo:** Crie um prompt para gerar 3 legendas criativas para Instagram.
 
 **Elementos para incluir:**
 - Público-alvo
 - Tom de voz
 - Tamanho das legendas
-- Chamada para ação
+- Chamada para açêo
 
 ---
 
 ## 🎓 Parabéns, Você Chegou Longe!
 
-![Celebração](https://private-us-east-1.manuscdn.com/sessionFile/Tt7Ib35oeDxsbfJGAq8LrO/sandbox/5QIV6CuKYmMBTkS0yMkZqR-images_1761164901822_na1fn_L2hvbWUvdWJ1bnR1L2RpYWdyYW1zL2pvdXJuZXlfcGF0aA.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvVHQ3SWIzNW9lRHhzYmZKR0FxOExyTy9zYW5kYm94LzVRSVY2Q3VLWW1NQlRrUzB5TWtacVItaW1hZ2VzXzE3NjExNjQ5MDE4MjJfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwyUnBZV2R5WVcxekwycHZkWEp1WlhsZmNHRjBhQS5wbmciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=cCxv2fgxllDImNP2STRqOC1b4iRsDBTzXOmwiXorRa6d34odGfRVWAOqSmPgPAp9eMZDkWgXremRtYZ3DgKZT~iedyiBFgTjF8cAtsWuyVorlTlLJq32hJn4aVKs8z3CFSQS2SXWurpwWsLchWESpSUJ12CJSp2MVpW3Pn2LBGUFZ0KRFZAxFHjAUsHqB2sU09yxpLQpBN6vGXb5uHppqczemNiFa0IPOU-88B1szwpiStH4kHZLhSxzhKd1cRwOlDV2weNzvreTEJC~LXC4YMSDnxNO~9zPJxWLAOjtRy2Kj4W8sbvTC3m8VtmZDymydFWDXh0TiRoN~uaokdzAhQ__)
+![Celebraçêo](https://private-us-east-1.manuscdn.com/sessionFile/Tt7Ib35oeDxsbfJGAq8LrO/sandbox/5QIV6CuKYmMBTkS0yMkZqR-images_1761164901822_na1fn_L2hvbWUvdWJ1bnR1L2RpYWdyYW1zL2pvdXJuZXlfcGF0aA.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvVHQ3SWIzNW9lRHhzYmZKR0FxOExyTy9zYW5kYm94LzVRSVY2Q3VLWW1NQlRrUzB5TWtacVItaW1hZ2VzXzE3NjExNjQ5MDE4MjJfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwyUnBZV2R5WVcxekwycHZkWEp1WlhsZmNHRjBhQS5wbmciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=cCxv2fgxllDImNP2STRqOC1b4iRsDBTzXOmwiXorRa6d34odGfRVWAOqSmPgPAp9eMZDkWgXremRtYZ3DgKZT~iedyiBFgTjF8cAtsWuyVorlTlLJq32hJn4aVKs8z3CFSQS2SXWurpwWsLchWESpSUJ12CJSp2MVpW3Pn2LBGUFZ0KRFZAxFHjAUsHqB2sU09yxpLQpBN6vGXb5uHppqczemNiFa0IPOU-88B1szwpiStH4kHZLhSxzhKd1cRwOlDV2weNzvreTEJC~LXC4YMSDnxNO~9zPJxWLAOjtRy2Kj4W8sbvTC3m8VtmZDymydFWDXh0TiRoN~uaokdzAhQ__)
 
 ---
 
@@ -391,7 +391,7 @@ Olhe para trás e veja o quanto você evoluiu! Você agora sabe:
 ✅ Como aplicar IA em situações reais do dia a dia  
 ✅ Os erros mais comuns e como evitá-los  
 
-**Você não é mais um iniciante — você é um praticante consciente da engenharia de prompt!** 🎉
+**Você nêo é mais um iniciante — você é um praticante consciente da engenharia de prompt!** 🎉
 
 ---
 
@@ -410,18 +410,18 @@ Explore o **Curso Técnico** para aprender técnicas avançadas como:
 - RAG (Retrieval-Augmented Generation)
 - Structured Outputs
 - Prompt Chaining
-- Testing e Otimização
+- Testing e Otimizaçêo
 
 E depois, o **Curso Masterclass** para dominar:
 - Engenharia de Contexto Avançada
-- Construção de Agentes de IA
-- Sistemas em Produção
+- Construçêo de Agentes de IA
+- Sistemas em Produçêo
 
 ---
 
 ## 📚 Glossário do Iniciante
 
-**Prompt** → A instrução que você envia para a IA  
+**Prompt** → A instruçêo que você envia para a IA  
 **LLM** → Large Language Model (o "cérebro" da IA)  
 **Token** → Como a IA "lê" o texto  
 **Contexto** → A "memória" da conversa  
@@ -435,16 +435,16 @@ E depois, o **Curso Masterclass** para dominar:
 
 > *"O futuro pertence àqueles que aprendem mais habilidades e as combinam de formas criativas."* — Robert Greene
 
-Você deu o primeiro passo em uma jornada transformadora. A engenharia de prompt não é apenas uma habilidade técnica — é uma nova forma de pensar, criar e resolver problemas. É a ponte entre a imaginação humana e o poder computacional da IA.
+Você deu o primeiro passo em uma jornada transformadora. A engenharia de prompt nêo é apenas uma habilidade técnica — é uma nova forma de pensar, criar e resolver problemas. É a ponte entre a imaginaçêo humana e o poder computacional da IA.
 
 **Continue curioso. Continue praticando. Continue crescendo.**
 
-O mundo precisa de pessoas como você, que não têm medo de aprender e se adaptar. Você está construindo o futuro, um prompt de cada vez.
+O mundo precisa de pessoas como você, que nêo têm medo de aprender e se adaptar. Você está construindo o futuro, um prompt de cada vez.
 
 ---
 
 **✨ Desenvolvido com carinho por Manus**  
-*Versão 1.0 — Outubro 2025*
+*Versêo 1.0 — Outubro 2025*
 
 ---
 

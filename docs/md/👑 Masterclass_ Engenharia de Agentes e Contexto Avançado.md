@@ -1,6 +1,6 @@
 # 👑 Masterclass: Engenharia de Agentes e Contexto Avançado
 
-> *"O futuro já chegou — só não está uniformemente distribuído."* — William Gibson
+> *"O futuro já chegou — só nêo está uniformemente distribuído."* — William Gibson
 
 ---
 
@@ -12,7 +12,7 @@
 
 Você percorreu uma longa jornada. Dominou os fundamentos, aplicou técnicas avançadas e agora está pronto para o que poucos alcançam: **a maestria em engenharia de agentes de IA**.
 
-Esta masterclass não é apenas sobre aprender — é sobre **transcender**. Aqui, você não apenas usa IA; você **orquestra sistemas inteligentes** que pensam, agem e evoluem. Você se torna um arquiteto do futuro.
+Esta masterclass nêo é apenas sobre aprender — é sobre **transcender**. Aqui, você nêo apenas usa IA; você **orquestra sistemas inteligentes** que pensam, agem e evoluem. Você se torna um arquiteto do futuro.
 
 ---
 
@@ -27,7 +27,7 @@ Esta masterclass não é apenas sobre aprender — é sobre **transcender**. Aqu
 | Otimiza performance | Pensa em escalabilidade |
 | Implementa | Inova |
 
-**⏱️ Investimento:** 50-60 horas de imersão profunda  
+**⏱️ Investimento:** 50-60 horas de imersêo profunda  
 **🎓 Pré-requisito:** Domínio de técnicas avançadas  
 **🏆 Resultado:** Capacidade de liderar projetos de IA em nível enterprise
 
@@ -40,7 +40,7 @@ Esta masterclass não é apenas sobre aprender — é sobre **transcender**. Aqu
 ║  MASTERCLASS 1: Context Engineering Avançada ║
 ╠══════════════════════════════════════════════╣
 ║  • Anatomia de Contexto em Escala            ║
-║  • Context Rot: Diagnóstico e Mitigação      ║
+║  • Context Rot: Diagnóstico e Mitigaçêo      ║
 ║  • Arquiteturas de Memória Híbrida           ║
 ║  • RAG Avançado: Re-ranking e Fusion         ║
 ╚══════════════════════════════════════════════╝
@@ -51,11 +51,11 @@ Esta masterclass não é apenas sobre aprender — é sobre **transcender**. Aqu
 ║  • Loops Agênticos: ReAct, ReWOO, Reflexion  ║
 ║  • Tool Design e Function Calling            ║
 ║  • Model Context Protocol (MCP)              ║
-║  • Claude Skills: Arquitetura e Criação      ║
+║  • Claude Skills: Arquitetura e Criaçêo      ║
 ╚══════════════════════════════════════════════╝
 
 ╔══════════════════════════════════════════════╗
-║  MASTERCLASS 3: Sistemas em Produção         ║
+║  MASTERCLASS 3: Sistemas em Produçêo         ║
 ╠══════════════════════════════════════════════╣
 ║  • Reliability Engineering para Agentes      ║
 ║  • Segurança: Red Team e Defesas             ║
@@ -82,7 +82,7 @@ Esta masterclass não é apenas sobre aprender — é sobre **transcender**. Aqu
 > **Engenharia de Prompt** é sobre *o que você diz*.  
 > **Engenharia de Contexto** é sobre *tudo que o modelo vê*.
 
-O contexto não é apenas o histórico da conversa. É um **recurso finito e precioso** que deve ser curado com a precisão de um maestro regendo uma orquestra.
+O contexto nêo é apenas o histórico da conversa. É um **recurso finito e precioso** que deve ser curado com a precisêo de um maestro regendo uma orquestra.
 
 ---
 
@@ -117,7 +117,7 @@ O contexto não é apenas o histórico da conversa. É um **recurso finito e pre
 
 #### 📉 O Fenômeno
 
-À medida que a janela de contexto se enche, a capacidade do modelo de "lembrar" informações degrada. Isso não é um bug — é uma limitação arquitetural dos Transformers.
+À medida que a janela de contexto se enche, a capacidade do modelo de "lembrar" informações degrada. Isso nêo é um bug — é uma limitaçêo arquitetural dos Transformers.
 
 **Experimento "Agulha no Palheiro":**
 
@@ -135,9 +135,9 @@ recall_rates = {
 
 ---
 
-### 🛠️ Técnicas de Mitigação Avançadas
+### 🛠️ Técnicas de Mitigaçêo Avançadas
 
-#### 1️⃣ Compressão Inteligente
+#### 1️⃣ Compressêo Inteligente
 
 ```python
 class ContextCompressor:
@@ -182,7 +182,7 @@ class HierarchicalMemory:
     
     def __init__(self):
         self.working_memory = []  # Contexto imediato (últimas 5 mensagens)
-        self.episodic_memory = VectorStore()  # Memória de médio prazo (sessão)
+        self.episodic_memory = VectorStore()  # Memória de médio prazo (sessêo)
         self.semantic_memory = KnowledgeGraph()  # Fatos de longo prazo
     
     def retrieve_relevant_context(self, query):
@@ -228,7 +228,7 @@ def hybrid_search(query, index, alpha=0.5):
     # Busca semântica
     semantic_results = vector_search(query, index)
     
-    # Fusão com Reciprocal Rank Fusion
+    # Fusêo com Reciprocal Rank Fusion
     combined_scores = {}
     for doc_id, score in keyword_results:
         combined_scores[doc_id] = (1 - alpha) * score
@@ -276,11 +276,11 @@ def expand_query(original_query, llm):
     
     expansion_prompt = f"""
     Dada a seguinte pergunta, gere 3 variações que expressem 
-    a mesma intenção mas com palavras diferentes:
+    a mesma intençêo mas com palavras diferentes:
     
     Pergunta original: {original_query}
     
-    Formato: Lista numerada, uma variação por linha.
+    Formato: Lista numerada, uma variaçêo por linha.
     """
     
     variations = llm.generate(expansion_prompt).split('\n')
@@ -300,14 +300,14 @@ def expand_query(original_query, llm):
 
 ## 🤖 MASTERCLASS 2: Agentes Autônomos
 
-### 🎭 A Evolução: De LLM a Agente
+### 🎭 A Evoluçêo: De LLM a Agente
 
 ```
 LLM Simples          →  Agente com Tools  →  Agente Autônomo
    ↓                        ↓                      ↓
 Responde perguntas    Executa ações         Planeja e adapta
-Contexto estático     Contexto + ferramentas  Auto-correção
-Sem memória           Memória de sessão      Memória persistente
+Contexto estático     Contexto + ferramentas  Auto-correçêo
+Sem memória           Memória de sessêo      Memória persistente
 ```
 
 ---
@@ -318,7 +318,7 @@ Sem memória           Memória de sessão      Memória persistente
 
 ```python
 class ReActAgent:
-    """Implementação do padrão ReAct"""
+    """Implementaçêo do padrêo ReAct"""
     
     def __init__(self, llm, tools, max_iterations=10):
         self.llm = llm
@@ -329,11 +329,11 @@ class ReActAgent:
         context = [{"role": "user", "content": task}]
         
         for i in range(self.max_iterations):
-            # THINK: Raciocinar sobre próxima ação
+            # THINK: Raciocinar sobre próxima açêo
             thought_prompt = self._build_react_prompt(context)
             response = self.llm.generate(thought_prompt)
             
-            # Parse do pensamento e ação
+            # Parse do pensamento e açêo
             thought, action, action_input = self._parse_response(response)
             
             # Adicionar pensamento ao contexto
@@ -342,13 +342,13 @@ class ReActAgent:
                 "content": f"Thought: {thought}\nAction: {action}\nInput: {action_input}"
             })
             
-            # ACT: Executar ação
+            # ACT: Executar açêo
             if action == "Final Answer":
                 return action_input
             
             observation = self._execute_tool(action, action_input)
             
-            # OBSERVE: Adicionar observação ao contexto
+            # OBSERVE: Adicionar observaçêo ao contexto
             context.append({
                 "role": "system",
                 "content": f"Observation: {observation}"
@@ -385,7 +385,7 @@ Comece:
 
 ```python
 class ReflexionAgent:
-    """Agente que aprende com erros através de auto-reflexão"""
+    """Agente que aprende com erros através de auto-reflexêo"""
     
     def run(self, task, max_attempts=3):
         memory = []
@@ -400,7 +400,7 @@ class ReflexionAgent:
             if success:
                 return result
             
-            # REFLEXÃO: Analisar falha
+            # REFLEXêO: Analisar falha
             reflection = self.reflect(task, result, memory)
             memory.append({
                 "attempt": attempt + 1,
@@ -458,7 +458,7 @@ def search_emails(query, max_results=10):
     pass
 
 def delete_email(email_id):
-    """Deleta um email por ID. Retorna confirmação."""
+    """Deleta um email por ID. Retorna confirmaçêo."""
     pass
 ```
 
@@ -473,11 +473,11 @@ tools = [
         
         Use quando:
         - Precisar de informações atualizadas (notícias, preços, eventos)
-        - Informação não está em sua base de conhecimento
+        - Informaçêo nêo está em sua base de conhecimento
         - Usuário pedir explicitamente por busca na web
         
-        NÃO use quando:
-        - A informação já está no contexto
+        NêO use quando:
+        - A informaçêo já está no contexto
         - É uma pergunta sobre conhecimento geral que você já possui
         
         Retorna: Lista de snippets relevantes com URLs
@@ -489,7 +489,7 @@ tools = [
             },
             "num_results": {
                 "type": "integer",
-                "description": "Número de resultados a retornar (1-10). Padrão: 5",
+                "description": "Número de resultados a retornar (1-10). Padrêo: 5",
                 "default": 5
             }
         }
@@ -523,26 +523,26 @@ my_skill/
 ```markdown
 # Skill: Analisador de Sentimento Financeiro
 
-## Descrição
+## Descriçêo
 Analisa sentimento em textos relacionados a mercado financeiro, 
 identificando sinais de alta, baixa ou neutro com contexto específico 
 do domínio financeiro.
 
 ## Capacidades
 - Análise de sentimento (bullish/bearish/neutral)
-- Extração de entidades financeiras (empresas, índices, moedas)
-- Identificação de eventos de mercado mencionados
-- Quantificação de confiança da análise
+- Extraçêo de entidades financeiras (empresas, índices, moedas)
+- Identificaçêo de eventos de mercado mencionados
+- Quantificaçêo de confiança da análise
 
 ## Quando Usar
 - Análise de notícias financeiras
 - Monitoramento de redes sociais sobre ações
-- Avaliação de relatórios de analistas
+- Avaliaçêo de relatórios de analistas
 - Triagem de comunicados de empresas
 
 ## Ferramentas
 1. `analyze_sentiment`: Análise principal
-2. `extract_entities`: Extração de entidades financeiras
+2. `extract_entities`: Extraçêo de entidades financeiras
 3. `fetch_market_context`: Busca contexto de mercado atual
 
 ## Workflow Recomendado
@@ -558,21 +558,21 @@ do domínio financeiro.
   "sentiment": "bullish|bearish|neutral",
   "confidence": 0.0-1.0,
   "entities": ["PETR4", "IBOV", "USD/BRL"],
-  "key_signals": ["aumento de produção", "guidance positivo"],
+  "key_signals": ["aumento de produçêo", "guidance positivo"],
   "market_context": "Petróleo em alta, dólar estável",
   "recommendation": "Monitorar para possível entrada"
 }
 ```
 
 ## Limitações
-- Não fornece recomendações de investimento definitivas
-- Requer contexto de mercado para máxima precisão
+- Nêo fornece recomendações de investimento definitivas
+- Requer contexto de mercado para máxima precisêo
 - Melhor performance com textos em português brasileiro
 ```
 
 ---
 
-## 🔒 MASTERCLASS 3: Sistemas em Produção
+## 🔒 MASTERCLASS 3: Sistemas em Produçêo
 
 ### ⚡ Reliability Engineering
 
@@ -580,22 +580,22 @@ do domínio financeiro.
 
 ```
 1. IDEMPOTÊNCIA
-   └─ Mesma ação executada N vezes = mesmo resultado
+   └─ Mesma açêo executada N vezes = mesmo resultado
 
 2. GRACEFUL DEGRADATION
    └─ Sistema continua funcionando mesmo com falhas parciais
 
 3. CIRCUIT BREAKER
-   └─ Interrompe chamadas a serviços que estão falhando
+   └─ Interrompe chamadas a serviços que estêo falhando
 
 4. RETRY COM BACKOFF
    └─ Tenta novamente com espera exponencial
 
 5. TIMEOUT AGRESSIVO
-   └─ Não espera indefinidamente por respostas
+   └─ Nêo espera indefinidamente por respostas
 ```
 
-#### 💻 Implementação: Circuit Breaker
+#### 💻 Implementaçêo: Circuit Breaker
 
 ```python
 from enum import Enum
@@ -733,12 +733,12 @@ class ObservableAgent:
                     thought = self.think(task)
                     span.set_attribute("thought", thought)
                 
-                # Seleção de ferramenta
+                # Seleçêo de ferramenta
                 with tracer.start_as_current_span("tool_selection"):
                     tool, input_data = self.select_tool(thought)
                     span.set_attribute("tool_name", tool.name)
                 
-                # Execução
+                # Execuçêo
                 with tracer.start_as_current_span("tool_execution"):
                     result = tool.execute(input_data)
                     span.set_attribute("result_length", len(str(result)))
@@ -753,7 +753,7 @@ class ObservableAgent:
                 raise
 ```
 
-**Visualização no Dashboard:**
+**Visualizaçêo no Dashboard:**
 
 ```
 Request ID: req_abc123
@@ -781,7 +781,7 @@ Modelos tradicionais geram tokens imediatamente. **Extended Thinking** permite q
 def extended_thinking_prompt(problem):
     return f"""
 <thinking>
-Você tem tempo ilimitado para pensar. Use esta seção para:
+Você tem tempo ilimitado para pensar. Use esta seçêo para:
 - Analisar o problema de múltiplos ângulos
 - Considerar e descartar hipóteses
 - Explorar abordagens alternativas
@@ -864,7 +864,7 @@ class DebateSystem:
         synthesis = self._synthesize_debate(arguments)
         return synthesis
 
-# Exemplo: Análise de decisão de negócio
+# Exemplo: Análise de decisêo de negócio
 optimist = Agent("Optimist", persona="Foca em oportunidades")
 pessimist = Agent("Pessimist", persona="Identifica riscos")
 realist = Agent("Realist", persona="Avalia viabilidade prática")
@@ -919,7 +919,7 @@ class VoiceAgent:
 
 ```markdown
 1. TRANSPARÊNCIA
-   - Usuários devem saber que estão interagindo com IA
+   - Usuários devem saber que estêo interagindo com IA
    - Limitações devem ser comunicadas claramente
 
 2. CONTROLE HUMANO
@@ -927,8 +927,8 @@ class VoiceAgent:
    - Usuário pode interromper ou reverter ações do agente
 
 3. PRIVACIDADE
-   - Dados do usuário não são usados para treinar modelos
-   - Retenção mínima necessária de informações
+   - Dados do usuário nêo sêo usados para treinar modelos
+   - Retençêo mínima necessária de informações
 
 4. FAIRNESS
    - Testar para vieses em diferentes demografias
@@ -936,14 +936,14 @@ class VoiceAgent:
 
 5. ACCOUNTABILITY
    - Logs detalhados de decisões do agente
-   - Capacidade de explicar por que uma ação foi tomada
+   - Capacidade de explicar por que uma açêo foi tomada
 ```
 
 ---
 
 ## 🏆 PROJETO FINAL: Agente Autônomo Completo
 
-### 🎯 Especificação
+### 🎯 Especificaçêo
 
 Construa um **Agente de Pesquisa e Análise** que:
 
@@ -963,7 +963,7 @@ Arquitetura:
   - RAG: Hybrid search + re-ranking
   - Tools: Mínimo 5 ferramentas customizadas
 
-Produção:
+Produçêo:
   - Testing: Coverage > 80%, red team passed
   - Observabilidade: Tracing completo
   - Reliability: Circuit breakers, retries
@@ -971,20 +971,20 @@ Produção:
 
 Performance:
   - Latência p95 < 5s
-  - Custo por execução < $0.50
+  - Custo por execuçêo < $0.50
   - Uptime > 99.5%
 ```
 
 ---
 
-## 👑 Certificação de Mestre
+## 👑 Certificaçêo de Mestre
 
 Para obter o título de **Mestre em Engenharia de Agentes**, você deve:
 
 ✅ Completar o Projeto Final com todos os requisitos  
 ✅ Passar em auditoria de segurança (red team)  
-✅ Demonstrar sistema em produção com métricas reais  
-✅ Contribuir com uma inovação (paper, framework, ou técnica nova)  
+✅ Demonstrar sistema em produçêo com métricas reais  
+✅ Contribuir com uma inovaçêo (paper, framework, ou técnica nova)  
 ✅ Mentorar pelo menos 1 pessoa no nível técnico  
 
 ---
@@ -995,16 +995,16 @@ Para obter o título de **Mestre em Engenharia de Agentes**, você deve:
 
 Você chegou ao topo da montanha, mas a jornada nunca termina. O campo da IA evolui a cada dia. Novos modelos, novas técnicas, novos desafios.
 
-**Seu papel agora não é apenas dominar — é liderar, inovar e ensinar.**
+**Seu papel agora nêo é apenas dominar — é liderar, inovar e ensinar.**
 
-O futuro da IA será construído por pessoas como você. Pessoas que entendem não apenas como usar a tecnologia, mas como moldá-la de forma responsável, criativa e transformadora.
+O futuro da IA será construído por pessoas como você. Pessoas que entendem nêo apenas como usar a tecnologia, mas como moldá-la de forma responsável, criativa e transformadora.
 
 **Parabéns, Mestre. O mundo aguarda suas criações.** 👑
 
 ---
 
 **✨ Desenvolvido por Manus**  
-*Versão 1.0 — Outubro 2025*
+*Versêo 1.0 — Outubro 2025*
 
-**🚀 Você não chegou ao fim. Você chegou ao começo.**
+**🚀 Você nêo chegou ao fim. Você chegou ao começo.**
 

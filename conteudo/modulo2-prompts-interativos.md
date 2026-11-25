@@ -1,8 +1,8 @@
 # Prompts Interativos (Conversacionais)
 
-## O Que São Prompts Interativos?
+## O Que Sêo Prompts Interativos?
 
-**Prompts Interativos** são uma técnica de conversação iterativa com a IA, onde você **refina, corrige e direciona** a resposta através de múltiplas rodadas de diálogo.
+**Prompts Interativos** sêo uma técnica de conversaçêo iterativa com a IA, onde você **refina, corrige e direciona** a resposta através de múltiplas rodadas de diálogo.
 
 Em vez de tentar acertar o prompt perfeito de primeira, você **conversa** com o modelo para chegar no resultado ideal.
 
@@ -15,10 +15,10 @@ Em vez de tentar acertar o prompt perfeito de primeira, você **conversa** com o
 ✅ **Corrige desvios** em tempo real
 ✅ **Aprofunda** em partes específicas
 ✅ **Adapta** conforme necessidade
-✅ **Menor pressão** de "acertar de primeira"
+✅ **Menor pressêo** de "acertar de primeira"
 
 ### Quando Usar:
-- Tarefas exploratórias (você não sabe exatamente o que quer)
+- Tarefas exploratórias (você nêo sabe exatamente o que quer)
 - Projetos complexos com múltiplas etapas
 - Quando primeira resposta está "quase lá" mas precisa ajustes
 - Análises que exigem profundidade progressiva
@@ -27,11 +27,11 @@ Em vez de tentar acertar o prompt perfeito de primeira, você **conversa** com o
 
 ## Técnicas de Prompts Interativos
 
-### 1. **Correção de Foco**
+### 1. **Correçêo de Foco**
 
 **Problema:** IA perdeu o foco ou desviou do tema
 
-**Solução: Redirecionar explicitamente**
+**Soluçêo: Redirecionar explicitamente**
 
 ```
 Você: Explique marketing digital para iniciantes
@@ -48,18 +48,18 @@ IA: [Resposta focada em táticas práticas]
 
 ---
 
-### 2. **Correção de Instrução Errada**
+### 2. **Correçêo de Instruçêo Errada**
 
-**Problema:** Você percebeu que deu instrução incorreta
+**Problema:** Você percebeu que deu instruçêo incorreta
 
-**Solução: Corrigir e pedir para refazer**
+**Soluçêo: Corrigir e pedir para refazer**
 
 ```
 Você: Escreva um email formal para meu professor
 
 IA: [Email muito formal e distante]
 
-Você: ❌ Corrijo: quero um tom respeitoso mas amigável, não tão
+Você: ❌ Corrijo: quero um tom respeitoso mas amigável, nêo têo
      formal. Reescreva.
 
 IA: [Email com tom ajustado]
@@ -69,11 +69,11 @@ IA: [Email com tom ajustado]
 
 ---
 
-### 3. **Verificação de Detalhamento**
+### 3. **Verificaçêo de Detalhamento**
 
 **Problema:** Resposta muito superficial ou muito detalhada
 
-**Solução: Pedir ajuste de profundidade**
+**Soluçêo: Pedir ajuste de profundidade**
 
 ```
 Você: O que é Machine Learning?
@@ -104,7 +104,7 @@ IA: [Resposta mais técnica]
 
 ---
 
-### 4. **Exploração Progressiva**
+### 4. **Exploraçêo Progressiva**
 
 Começe amplo, depois vá afunilando:
 
@@ -123,15 +123,15 @@ Rodada 4:
 Você: Crie um plano de 30 dias para o exemplo #1
 ```
 
-**Padrão:** Visão geral → Detalhe → Exemplo → Implementação
+**Padrêo:** Visêo geral → Detalhe → Exemplo → Implementaçêo
 
 ---
 
-### 5. **Verificação de Correção**
+### 5. **Verificaçêo de Correçêo**
 
 **Problema:** Desconfia que resposta está errada
 
-**Solução: Pedir auto-verificação**
+**Soluçêo: Pedir auto-verificaçêo**
 
 ```
 Você: Qual a capital da Austrália?
@@ -141,13 +141,13 @@ IA: Sydney
 Você: ❓ Tem certeza? Verifique novamente.
 
 IA: Corrijo: a capital é Canberra. Sydney é a cidade mais populosa,
-    mas não é a capital.
+    mas nêo é a capital.
 ```
 
 **Frases-chave:**
 - "Esta resposta está correta?"
 - "Verifique se há erros"
-- "Se não tiver certeza, diga 'não sei' em vez de adivinhar"
+- "Se nêo tiver certeza, diga 'nêo sei' em vez de adivinhar"
 
 ---
 
@@ -155,7 +155,7 @@ IA: Corrijo: a capital é Canberra. Sydney é a cidade mais populosa,
 
 **Problema:** Conteúdo bom, mas formato errado
 
-**Solução: Manter conteúdo, mudar formato**
+**Soluçêo: Manter conteúdo, mudar formato**
 
 ```
 Você: Liste benefícios de exercícios físicos
@@ -165,20 +165,20 @@ IA: [Parágrafo longo]
 Você: 📝 Mantenha o conteúdo, mas formate como:
      - Bullet points
      - Cada ponto com título em negrito
-     - Máximo 1 linha de explicação
+     - Máximo 1 linha de explicaçêo
 
 IA: [Lista formatada]
 ```
 
 ---
 
-### 7. **Iteração com Feedback Específico**
+### 7. **Iteraçêo com Feedback Específico**
 
 Em vez de "está errado", diga **exatamente** o que mudar:
 
 ❌ **Ruim:**
 ```
-Você: Esse código não funciona. Conserte.
+Você: Esse código nêo funciona. Conserte.
 ```
 
 ✅ **Bom:**
@@ -189,22 +189,22 @@ Você: O código dá erro na linha 15: "undefined variable x".
 
 ---
 
-## Padrão de Conversa Eficaz
+## Padrêo de Conversa Eficaz
 
-### Template de Iteração:
+### Template de Iteraçêo:
 
 ```
 [RODADA 1 - Pedido Inicial]
 Você: [Tarefa clara e concisa]
 
 [RODADA 2 - Ajuste de Foco]
-Você: Bom, mas [problema]. Ajuste para [solução].
+Você: Bom, mas [problema]. Ajuste para [soluçêo].
 
 [RODADA 3 - Refinamento]
 Você: Melhor! Agora [próximo passo].
 
-[RODADA 4 - Validação]
-Você: Perfeito. Agora [aplicação prática].
+[RODADA 4 - Validaçêo]
+Você: Perfeito. Agora [aplicaçêo prática].
 ```
 
 ---
@@ -215,7 +215,7 @@ Você: Perfeito. Agora [aplicação prática].
 ═══════════════════════════════════════════════════
 RODADA 1: Pedido inicial
 ═══════════════════════════════════════════════════
-Você: Escreva um email pedindo extensão de prazo para trabalho
+Você: Escreva um email pedindo extensêo de prazo para trabalho
 
 IA: [Email genérico]
 
@@ -235,7 +235,7 @@ Você: Menos formal, mais humano. Minha professora é bem acessível.
 IA: [Email tom ajustado]
 
 ═══════════════════════════════════════════════════
-RODADA 4: Verificação final
+RODADA 4: Verificaçêo final
 ═══════════════════════════════════════════════════
 Você: Está bom! Mas remova a última frase que ficou muito
       apologética.
@@ -245,17 +245,17 @@ IA: [Email final perfeito]
 
 ---
 
-## Comandos Úteis para Interação
+## Comandos Úteis para Interaçêo
 
 | Comando | Uso |
 |---------|-----|
 | "Simplifique" | Resposta menos técnica |
 | "Aprofunde" | Mais detalhes |
-| "Reformate como [X]" | Mudar apresentação |
+| "Reformate como [X]" | Mudar apresentaçêo |
 | "Foque apenas em [X]" | Reduzir escopo |
 | "Expanda o ponto [N]" | Detalhar parte específica |
-| "Corrijo: [X]" | Corrigir instrução anterior |
-| "Está correto?" | Pedir verificação |
+| "Corrijo: [X]" | Corrigir instruçêo anterior |
+| "Está correto?" | Pedir verificaçêo |
 | "Continue" | Seguir linha de raciocínio |
 | "Dê exemplo de [X]" | Ilustrar conceito |
 
@@ -263,7 +263,7 @@ IA: [Email final perfeito]
 
 ## Armadilhas a Evitar
 
-### ❌ **Não fazer:**
+### ❌ **Nêo fazer:**
 
 1. **Mudar completamente o assunto sem contexto**
    ```
@@ -272,7 +272,7 @@ IA: [Email final perfeito]
    Você: E sobre carros? ← Confuso! IA perde contexto
    ```
 
-2. **Ser vago demais na correção**
+2. **Ser vago demais na correçêo**
    ```
    Você: Está errado, conserte ← O quê está errado?
    ```
@@ -280,9 +280,9 @@ IA: [Email final perfeito]
 3. **Esperar que IA "lembre" de conversas antigas**
    - IA só lembra do que está na janela atual de contexto
 
-4. **Não dar feedback claro**
+4. **Nêo dar feedback claro**
    ```
-   Você: Meio que não é isso ← Seja específico!
+   Você: Meio que nêo é isso ← Seja específico!
    ```
 
 ---
@@ -294,7 +294,7 @@ IA: [Email final perfeito]
 Tente criar um artigo de blog usando prompts interativos:
 
 1. **Rodada 1:** Peça outline do artigo
-2. **Rodada 2:** Escolha uma seção, peça para expandir
+2. **Rodada 2:** Escolha uma seçêo, peça para expandir
 3. **Rodada 3:** Ajuste o tom (mais casual/formal)
 4. **Rodada 4:** Peça para adicionar exemplos
 5. **Rodada 5:** Revise e corrija possíveis erros
@@ -306,9 +306,9 @@ Tente criar um artigo de blog usando prompts interativos:
 ## Resumo
 
 - **Prompts Interativos** = conversa iterativa para refinar resultados
-- **3 correções principais:** Foco, Instrução, Detalhamento
+- **3 correções principais:** Foco, Instruçêo, Detalhamento
 - **Seja específico** no feedback
-- **Padrão:** Geral → Específico → Refinamento → Validação
+- **Padrêo:** Geral → Específico → Refinamento → Validaçêo
 - **Vantagem:** Mais natural que mega-prompts complexos
 
 **Próximo passo:** Combine prompts interativos com outras técnicas para resultados ainda melhores!

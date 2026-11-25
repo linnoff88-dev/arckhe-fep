@@ -35,7 +35,7 @@
         },
         {
           "id": "1-4",
-          "title": "Módulo 1-4: Formatação de Outputs",
+          "title": "Módulo 1-4: Formataçêo de Outputs",
           "topics": 6,
           "href": "conteudo/iniciante/modulo4-completo.html"
         },
@@ -83,7 +83,7 @@
         },
         {
           "id": "2-6",
-          "title": "Módulo 2-6: Contexto, RAG e Produção",
+          "title": "Módulo 2-6: Contexto, RAG e Produçêo",
           "topics": 7,
           "href": "conteudo/tecnico/modulo6-completo.html"
         }
@@ -101,7 +101,7 @@
         },
         {
           "id": "3-2",
-          "title": "Módulo 3-2: Gestão de Long Context",
+          "title": "Módulo 3-2: Gestêo de Long Context",
           "topics": 6,
           "href": "conteudo/avancado/modulo2-completo.html"
         },
@@ -113,7 +113,7 @@
         },
         {
           "id": "3-4",
-          "title": "Módulo 3-4: Orquestração de Contexto e Skills",
+          "title": "Módulo 3-4: Orquestraçêo de Contexto e Skills",
           "topics": 6,
           "href": "conteudo/avancado/modulo4-completo.html"
         },
@@ -125,7 +125,7 @@
         },
         {
           "id": "3-6",
-          "title": "Módulo 3-6: Preparação para a Masterclass",
+          "title": "Módulo 3-6: Preparaçêo para a Masterclass",
           "topics": 6,
           "href": "conteudo/avancado/modulo6-completo.html"
         }
@@ -161,7 +161,7 @@
         },
         {
           "id": "4-5",
-          "title": "Módulo 4-5: Avaliação, Segurança e Observabilidade",
+          "title": "Módulo 4-5: Avaliaçêo, Segurança e Observabilidade",
           "topics": 6,
           "href": "conteudo/masterclass/modulo5-completo.html"
         },
@@ -256,7 +256,7 @@
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen" data-ARCKHÉ-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo1-tokens.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/conteudo/iniciante/modulo1-tokens.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/conteudo/iniciante/modulo1-tokens.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="ARCKHÉ-skip" href="#conteudo">Pular para o conteúdo</a>
-<nav aria-label="Navegação principal" class="ARCKHÉ-v2-nav">
+<nav aria-label="Navegaçêo principal" class="ARCKHÉ-v2-nav">
 <div class="ARCKHÉ-v2-nav__inner">
 <div class="ARCKHÉ-v2-brand">
 <a class="ARCKHÉ-v2-brand__home" href="../../index.html">🎓 FEP</a>
@@ -331,7 +331,7 @@
       </span>
 <h1 class="text-4xl sm:text-5xl font-bold mb-4">🔤 Tokens e Janela de Contexto</h1>
 <p class="text-xl text-neutral-400 max-w-2xl mx-auto" data-ARCKHÉ-block="m1-1-t2-p1">
-        Tokens são as unidades básicas que LLMs processam - não são palavras, mas pedaços de texto.
+        Tokens sêo as unidades básicas que LLMs processam - nêo sêo palavras, mas pedaços de texto.
         Entender tokens é essencial para saber os limites do que você pode fazer.
       </p>
 </div>
@@ -350,24 +350,24 @@
 <div class="text-xs text-neutral-400">Palavras → Tokens (PT)</div>
 </div>
 </div>
-<!-- Conceito 1: O que são Tokens? -->
+<!-- Conceito 1: O que sêo Tokens? -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/30 to-neutral-800 rounded-2xl p-8 border border-emerald-500/30">
 <div class="flex items-center mb-6">
 <span class="text-4xl mr-4">🧩</span>
 <div>
-<h2 class="text-2xl font-bold text-emerald-400">O que são Tokens?</h2>
+<h2 class="text-2xl font-bold text-emerald-400">O que sêo Tokens?</h2>
 <p class="text-neutral-400" data-ARCKHÉ-block="m1-1-t2-p2">A unidade básica de processamento de LLMs</p>
 </div>
 </div>
 <div class="prose prose-invert max-w-none">
 <p class="text-neutral-300 text-lg mb-6" data-ARCKHÉ-block="m1-1-t2-p3">
-            Tokens são como o LLM "lê" texto. Uma palavra pode ser <strong class="text-emerald-400">1 token ou vários tokens</strong>.
-            O modelo não processa caracteres individuais nem palavras completas - processa tokens.
+            Tokens sêo como o LLM "lê" texto. Uma palavra pode ser <strong class="text-emerald-400">1 token ou vários tokens</strong>.
+            O modelo nêo processa caracteres individuais nem palavras completas - processa tokens.
           </p>
-<!-- Exemplos de Tokenização -->
+<!-- Exemplos de Tokenizaçêo -->
 <div class="bg-neutral-700/50 rounded-xl p-6 mb-6">
-<h3 class="text-xl font-bold text-emerald-400 mb-4">📝 Exemplos de Tokenização</h3>
+<h3 class="text-xl font-bold text-emerald-400 mb-4">📝 Exemplos de Tokenizaçêo</h3>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="bg-neutral-800/50 p-4 rounded-lg">
 <p class="font-mono text-emerald-400 mb-2" data-ARCKHÉ-block="m1-1-t2-p4">"Olá"</p>
@@ -388,7 +388,7 @@
 </div>
 <div class="mt-6 p-4 bg-primary/10 rounded-lg border border-primary/30">
 <p class="text-primary font-semibold">📏 Regra Geral</p>
-<p class="text-neutral-300 mt-1">~4 caracteres = 1 token em português. Espaços e pontuação também contam!</p>
+<p class="text-neutral-300 mt-1">~4 caracteres = 1 token em português. Espaços e pontuaçêo também contam!</p>
 </div>
 </div>
 <!-- Por que importa -->
@@ -398,7 +398,7 @@
 <div class="text-center p-4">
 <div class="text-3xl mb-2">🚫</div>
 <p class="font-semibold text-blue-400 mb-1">Limites Físicos</p>
-<p class="text-xs text-neutral-300">Se ultrapassar o context window, o modelo não funciona</p>
+<p class="text-xs text-neutral-300">Se ultrapassar o context window, o modelo nêo funciona</p>
 </div>
 <div class="text-center p-4">
 <div class="text-3xl mb-2">💰</div>
@@ -551,7 +551,7 @@
 </div>
 <div class="bg-neutral-700/50 p-4 rounded-lg mb-4">
 <p class="text-neutral-300">Se o limite é <strong>16.000 tokens</strong> (GPT-3.5):</p>
-<p class="text-red-400 font-semibold mt-2">❌ NÃO CABE!</p>
+<p class="text-red-400 font-semibold mt-2">❌ NêO CABE!</p>
 </div>
 <div class="bg-emerald-900/20 p-4 rounded-lg border border-emerald-500/30">
 <p class="font-semibold text-emerald-400 mb-2">💡 Soluções:</p>
@@ -582,11 +582,11 @@
 </div>
 <div class="flex items-start gap-3 bg-yellow-900/20 p-4 rounded-lg border-l-4 border-yellow-400">
 <span class="text-yellow-400 text-xl flex-shrink-0">💡</span>
-<span class="text-neutral-300">Para português, estime <strong>1.3x o número de palavras</strong> para ter uma aproximação de tokens.</span>
+<span class="text-neutral-300">Para português, estime <strong>1.3x o número de palavras</strong> para ter uma aproximaçêo de tokens.</span>
 </div>
 <div class="flex items-start gap-3 bg-yellow-900/20 p-4 rounded-lg border-l-4 border-yellow-400">
 <span class="text-yellow-400 text-xl flex-shrink-0">💡</span>
-<span class="text-neutral-300">Deixe sempre <strong>20-30% de margem</strong> para a resposta - não use 100% do contexto com seu prompt.</span>
+<span class="text-neutral-300">Deixe sempre <strong>20-30% de margem</strong> para a resposta - nêo use 100% do contexto com seu prompt.</span>
 </div>
 <div class="flex items-start gap-3 bg-yellow-900/20 p-4 rounded-lg border-l-4 border-yellow-400">
 <span class="text-yellow-400 text-xl flex-shrink-0">💡</span>
@@ -614,14 +614,14 @@
 <h4 class="font-bold text-red-400 mb-2">❌ Ignorar contagem de tokens</h4>
 <p class="text-sm text-neutral-400 mb-3">Exemplo: Colar documento gigante sem verificar se cabe</p>
 <div class="bg-emerald-900/20 p-4 rounded-lg border border-emerald-500/30">
-<p class="text-sm text-emerald-400"><strong>✓ Solução:</strong> Sempre estime tokens antes de enviar. Use ferramentas de contagem.</p>
+<p class="text-sm text-emerald-400"><strong>✓ Soluçêo:</strong> Sempre estime tokens antes de enviar. Use ferramentas de contagem.</p>
 </div>
 </div>
 <div class="bg-neutral-800/50 p-6 rounded-xl">
 <h4 class="font-bold text-red-400 mb-2">❌ Usar todo o context window</h4>
 <p class="text-sm text-neutral-400 mb-3">Exemplo: Prompt de 15.900 tokens em modelo de 16k</p>
 <div class="bg-emerald-900/20 p-4 rounded-lg border border-emerald-500/30">
-<p class="text-sm text-emerald-400"><strong>✓ Solução:</strong> Deixe pelo menos 20-30% para a resposta do modelo.</p>
+<p class="text-sm text-emerald-400"><strong>✓ Soluçêo:</strong> Deixe pelo menos 20-30% para a resposta do modelo.</p>
 </div>
 </div>
 </div>

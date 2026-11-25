@@ -2,9 +2,9 @@
 
 ## O Que É
 
-Embeddings são representações vetoriais densas de dados (texto, imagens, áudio) em espaços de alta dimensão, onde itens semanticamente similares ficam próximos geometricamente. Um embedding transforma informação complexa e não-estruturada em arrays de números que capturam significado, permitindo operações matemáticas sobre conceitos.
+Embeddings sêo representações vetoriais densas de dados (texto, imagens, áudio) em espaços de alta dimensêo, onde itens semanticamente similares ficam próximos geometricamente. Um embedding transforma informaçêo complexa e nêo-estruturada em arrays de números que capturam significado, permitindo operações matemáticas sobre conceitos.
 
-Similarity (similaridade) é a medida de quão "próximos" dois embeddings estão no espaço vetorial, geralmente calculada por cosine similarity, euclidean distance, ou dot product.
+Similarity (similaridade) é a medida de quêo "próximos" dois embeddings estêo no espaço vetorial, geralmente calculada por cosine similarity, euclidean distance, ou dot product.
 
 ## Por Que Usar
 
@@ -17,8 +17,8 @@ Similarity (similaridade) é a medida de quão "próximos" dois embeddings estã
 
 **Quando usar:**
 - Semantic search
-- Recomendação de conteúdo similar
-- Detecção de duplicatas/plagiarismo
+- Recomendaçêo de conteúdo similar
+- Detecçêo de duplicatas/plagiarismo
 - Clustering de documentos
 - Classification zero-shot
 
@@ -37,7 +37,7 @@ Vetor: [0.23, -0.41, 0.67, ..., 0.12]  # 1536 dimensões
 **Propriedade Mágica**: Textos similares têm vetores próximos!
 ```
 "cachorro feliz correndo" → [0.23, -0.41, 0.67, ...]
-"cão alegre andando"      → [0.25, -0.39, 0.65, ...]  # Próximo!
+"cêo alegre andando"      → [0.25, -0.39, 0.65, ...]  # Próximo!
 
 "física quântica"         → [-0.81, 0.53, -0.22, ...] # Distante!
 ```
@@ -53,7 +53,7 @@ def cosine_similarity(vec_a, vec_b):
     return dot(vec_a, vec_b) / (norm(vec_a) * norm(vec_b))
 
 # Resultado: -1 (opostos) a +1 (idênticos)
-# Tipicamente: > 0.8 = muito similar, < 0.3 = não relacionado
+# Tipicamente: > 0.8 = muito similar, < 0.3 = nêo relacionado
 ```
 
 **Euclidean Distance**:
@@ -82,7 +82,7 @@ def euclidean_distance(vec_a, vec_b):
 
 | Modelo | Modalidades | Uso |
 |--------|-------------|-----|
-| CLIP (OpenAI) | Text + Image | Buscar imagens por descrição textual |
+| CLIP (OpenAI) | Text + Image | Buscar imagens por descriçêo textual |
 | ImageBind (Meta) | 6 modalities | Text, Image, Audio, Video, Depth, IMU |
 
 ## Exemplos Práticos
@@ -104,7 +104,7 @@ def get_embedding(text):
 # Criar embeddings da base de conhecimento
 kb_texts = [
     "Como resetar senha do email",
-    "Configurar autenticação de dois fatores",
+    "Configurar autenticaçêo de dois fatores",
     "Recuperar conta bloqueada"
 ]
 kb_embeddings = [get_embedding(text) for text in kb_texts]
@@ -130,10 +130,10 @@ for sim, text in similarities[:3]:
 # Output:
 # 0.887 - Como resetar senha do email
 # 0.623 - Recuperar conta bloqueada
-# 0.401 - Configurar autenticação de dois fatores
+# 0.401 - Configurar autenticaçêo de dois fatores
 ```
 
-### Exemplo 2: Detecção de Duplicatas
+### Exemplo 2: Detecçêo de Duplicatas
 
 ```python
 def find_duplicates(documents, threshold=0.95):
@@ -154,8 +154,8 @@ def find_duplicates(documents, threshold=0.95):
     return duplicates
 
 docs = [
-    "Python é uma linguagem de programação",
-    "Python é uma language de programação",  # Quase idêntico
+    "Python é uma linguagem de programaçêo",
+    "Python é uma language de programaçêo",  # Quase idêntico
     "Java é usado para desenvolvimento web"
 ]
 
@@ -174,7 +174,7 @@ docs = [
     "Machine learning com Python",
     "Deep learning e redes neurais",
     "Receita de bolo de chocolate",
-    "Como fazer pão caseiro",
+    "Como fazer pêo caseiro",
     "Análise de dados com Pandas",
     "Culinária italiana tradicional"
 ]
@@ -206,11 +206,11 @@ for cluster_id, cluster_docs in clusters.items():
 
 # Cluster 1:
 #   - Receita de bolo de chocolate
-#   - Como fazer pão caseiro
+#   - Como fazer pêo caseiro
 #   - Culinária italiana tradicional
 ```
 
-### Exemplo 4: Recomendação de Conteúdo
+### Exemplo 4: Recomendaçêo de Conteúdo
 
 ```python
 def recommend_similar(target_doc, candidate_docs, top_k=3):
@@ -231,7 +231,7 @@ liked = "Tutorial de FastAPI para APIs REST"
 
 # Recomendar entre:
 candidates = [
-    "Introdução ao Flask web framework",
+    "Introduçêo ao Flask web framework",
     "Como fazer bolo de cenoura",
     "Django: construindo web apps Python",
     "React para iniciantes",
@@ -245,7 +245,7 @@ for sim, doc in recs:
 
 # Output:
 # 0.812 - Django: construindo web apps Python
-# 0.798 - Introdução ao Flask web framework
+# 0.798 - Introduçêo ao Flask web framework
 # 0.445 - React para iniciantes
 ```
 
@@ -291,7 +291,7 @@ print(f"Imagem mais similar: {similarities[0][1]} (score: {similarities[0][0]:.3
 ```python
 from sklearn.decomposition import PCA
 
-# Reduzir de 1536 dims → 128 dims para visualização/storage
+# Reduzir de 1536 dims → 128 dims para visualizaçêo/storage
 pca = PCA(n_components=128)
 reduced_embeddings = pca.fit_transform(embeddings)
 ```
@@ -331,7 +331,7 @@ emb2 = get_embedding("Vou ao banco sacar dinheiro")
    embedding = embedding / np.linalg.norm(embedding)
    ```
 
-2. **Cache**: Embeddings são caros de computar, cache quando possível
+2. **Cache**: Embeddings sêo caros de computar, cache quando possível
 
 3. **Batch Processing**: Generate múltiplos embeddings em batch
    ```python
@@ -352,11 +352,11 @@ emb2 = get_embedding("Vou ao banco sacar dinheiro")
 ```python
 emb1 = openai.embed("text")      # 1536 dims
 emb2 = cohere.embed("text")      # 1024 dims
-# NÃO DÁ PARA COMPARAR!
+# NêO DÁ PARA COMPARAR!
 ```
 
-### ✅ Solução
-Sempre use mesmo modelo para embeddings que serão comparados.
+### ✅ Soluçêo
+Sempre use mesmo modelo para embeddings que serêo comparados.
 
 ### ❌ Erro 2: Threshold Fixo para Todos os Domínios
 ```python
@@ -364,13 +364,13 @@ if similarity > 0.8:  # "Sempre use 0.8"
     # Threshold varia por domínio e modelo!
 ```
 
-### ✅ Solução
+### ✅ Soluçêo
 Test e calibre threshold para seu caso específico.
 
 ### ❌ Erro 3: Ignorar Preprocessing
 Texto sujo (HTML tags, caracteres especiais) afeta qualidade.
 
-### ✅ Solução
+### ✅ Soluçêo
 Clean text antes de embedir:
 ```python
 import re
@@ -388,4 +388,4 @@ text = text.strip().lower()
 
 ---
 
-**Resumo**: Embeddings são a representação fundamental que permite máquinas "entenderem" similaridade semântica. São o coração de RAG, search, recommendations, e incontáveis aplicações de ML moderna.
+**Resumo**: Embeddings sêo a representaçêo fundamental que permite máquinas "entenderem" similaridade semântica. Sêo o coraçêo de RAG, search, recommendations, e incontáveis aplicações de ML moderna.

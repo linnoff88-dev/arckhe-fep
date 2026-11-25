@@ -1,17 +1,17 @@
 ## Por que Clareza Importa?
 
-LLMs interpretam literalmente o que você escreve. Eles não "adivinham" o que você quer - seguem as palavras que você usa.
+LLMs interpretam literalmente o que você escreve. Eles nêo "adivinham" o que você quer - seguem as palavras que você usa.
 
 ### Princípios de Clareza
 
 1. **Seja Específico:** Detalhes > Generalidades
 2. **Seja Direto:** Vá direto ao ponto
-3. **Seja Explícito:** Não assuma conhecimento prévio
-4. **Seja Estruturado:** Use formatação para destacar partes importantes
+3. **Seja Explícito:** Nêo assuma conhecimento prévio
+4. **Seja Estruturado:** Use formataçêo para destacar partes importantes
 
 ## Técnicas para Aumentar Clareza
 
-### 1. Use Verbos de Ação Precisos
+### 1. Use Verbos de Açêo Precisos
 
 ❌ Vago: "Fale sobre SEO"
 ✅ Claro: "Liste 5 técnicas de SEO on-page com exemplos práticos"

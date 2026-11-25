@@ -7,7 +7,7 @@ Exemplo:
 "Você é um professor de física explicando para alunos do ensino médio."
 
 ### 2. Tarefa (Faça isso)
-A instrução clara do que você quer.
+A instruçêo clara do que você quer.
 
 Exemplo:
 "Explique o conceito de gravidade."
@@ -21,11 +21,11 @@ Exemplo:
 ### 4. Exemplos (Opcional)
 Mostre o tipo de resposta que você quer.
 
-### 5. Restrições (Não faça)
+### 5. Restrições (Nêo faça)
 O que evitar.
 
 Exemplo:
-"Não use equações matemáticas complexas."
+"Nêo use equações matemáticas complexas."
 
 ## Template Básico
 
@@ -34,7 +34,7 @@ Exemplo:
 Você é um [papel/especialista].
 
 [TAREFA]
-[Ação clara que você quer].
+[Açêo clara que você quer].
 
 [ESPECIFICAÇÕES]
 - Formato: [como apresentar]
@@ -42,7 +42,7 @@ Você é um [papel/especialista].
 - Tamanho: [curto/médio/longo]
 
 [RESTRIÇÕES]
-NÃO faça:
+NêO faça:
 - [coisa 1]
 - [coisa 2]
 \`\`\`

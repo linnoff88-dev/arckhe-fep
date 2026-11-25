@@ -20,14 +20,14 @@ def extract_modules_and_topics(filepath):
     result = []
 
     for module_num, module_title in modules:
-        # Encontrar a seção deste módulo
+        # Encontrar a seçêo deste módulo
         module_section_pattern = f'<span class="bg-[^"]*text-white[^>]*>Módulo {module_num}</span>.*?(?=<div class="module-card|<div class="bg-blue-50|<footer)'
         module_section_match = re.search(module_section_pattern, content, re.DOTALL)
 
         if module_section_match:
             module_section = module_section_match.group(0)
 
-            # Encontrar todos os tópicos nesta seção
+            # Encontrar todos os tópicos nesta seçêo
             topic_pattern = r'<li[^>]*data-topic="([^"]+)"[^>]*>.*?<span class="mr-2">([^<]*)</span>\s*([^<]+)</button>'
             topics = re.findall(topic_pattern, module_section, re.DOTALL)
 
@@ -78,7 +78,7 @@ def main():
                 print(f"\n⚠️  Nenhum módulo encontrado em {filepath}")
 
         except FileNotFoundError:
-            print(f"\n❌ Arquivo não encontrado: {filepath}")
+            print(f"\n❌ Arquivo nêo encontrado: {filepath}")
         except Exception as e:
             print(f"\n❌ Erro ao processar {filepath}: {e}")
 

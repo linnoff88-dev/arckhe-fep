@@ -1,25 +1,25 @@
-# Instruções Negativas - O Poder do "NÃO"
+# Instruções Negativas - O Poder do "NêO"
 
-## O que são Instruções Negativas?
+## O que sêo Instruções Negativas?
 
-**Instruções negativas** são diretrizes explícitas que especificam o que o modelo **NÃO deve fazer**. Esta técnica é crucial para evitar comportamentos indesejados, controlar o escopo da resposta e direcionar outputs com máxima precisão.
+**Instruções negativas** sêo diretrizes explícitas que especificam o que o modelo **NêO deve fazer**. Esta técnica é crucial para evitar comportamentos indesejados, controlar o escopo da resposta e direcionar outputs com máxima precisêo.
 
 Enquanto instruções positivas dizem "faça isso", instruções negativas estabelecem **limites e boundaries claros**.
 
 ---
 
-## Por que Instruções Negativas são Necessárias?
+## Por que Instruções Negativas sêo Necessárias?
 
 ### O Problema: Padrões Default do Modelo
 
 LLMs foram treinados em bilhões de textos e desenvolveram **padrões default** de como responder. Esses padrões nem sempre se alinham com o que você quer.
 
 **Exemplos de padrões comuns:**
-- Usar jargão técnico ao explicar conceitos
-- Fazer disclaimers longos ("Como modelo de linguagem, não posso...")
+- Usar jargêo técnico ao explicar conceitos
+- Fazer disclaimers longos ("Como modelo de linguagem, nêo posso...")
 - Incluir emojis em respostas
 - Estruturar em bullets quando você quer prosa
-- Assumir informações não fornecidas
+- Assumir informações nêo fornecidas
 - Especular sobre causas sem evidência
 
 **Instruções negativas quebram esses padrões explicitamente.**
@@ -29,23 +29,23 @@ LLMs foram treinados em bilhões de textos e desenvolveram **padrões default** 
 ### Os Benefícios
 
 1. **Previne comportamentos indesejados**
-   - Elimina outputs que não se encaixam na necessidade
+   - Elimina outputs que nêo se encaixam na necessidade
    - Evita que modelo siga padrões inadequados
 
-2. **Aumenta precisão**
+2. **Aumenta precisêo**
    - Define limites claros do que é aceitável
-   - Reduz margem de interpretação
+   - Reduz margem de interpretaçêo
 
 3. **Controla tom e estilo**
    - Remove elementos de linguagem indesejados
    - Força consistência estilística
 
 4. **Reduz alucinações**
-   - Instrui explicitamente a não inventar
-   - Força uso de apenas informação fornecida
+   - Instrui explicitamente a nêo inventar
+   - Força uso de apenas informaçêo fornecida
 
 5. **Melhora aderência a guidelines**
-   - Reforça o que NÃO fazer
+   - Reforça o que NêO fazer
    - Complementa instruções positivas
 
 ---
@@ -54,31 +54,31 @@ LLMs foram treinados em bilhões de textos e desenvolveram **padrões default** 
 
 ### 1. Restrições de Conteúdo
 
-Especifique **que tipo de informação evitar**:
+Especifique **que tipo de informaçêo evitar**:
 
 #### Exemplos:
 
 **Para explicações técnicas:**
 ```
-NÃO use:
-- Jargão técnico sem explicação
-- Termos em inglês sem tradução
+NêO use:
+- Jargêo técnico sem explicaçêo
+- Termos em inglês sem traduçêo
 - Equações matemáticas complexas
-- Referências a conceitos avançados não explicados
+- Referências a conceitos avançados nêo explicados
 ```
 
 **Para análise de dados:**
 ```
-NÃO faça:
+NêO faça:
 - Especular sobre causas sem evidência nos dados
-- Inventar estatísticas ou percentuais não presentes
+- Inventar estatísticas ou percentuais nêo presentes
 - Fazer previsões sem base nos números
 - Dar recomendações sem embasamento claro
 ```
 
 **Para conteúdo criativo:**
 ```
-NÃO inclua:
+NêO inclua:
 - Clichês ou frases feitas
 - Referências culturais muito específicas
 - Humor que possa ofender
@@ -89,10 +89,10 @@ NÃO inclua:
 
 ### 2. Restrições de Formato
 
-Controle **como a informação é apresentada**:
+Controle **como a informaçêo é apresentada**:
 
 ```
-NÃO use:
+NêO use:
 - Bullet points (use parágrafos corridos)
 - Títulos ou subtítulos (texto contínuo)
 - Tabelas (apenas texto descritivo)
@@ -100,7 +100,7 @@ NÃO use:
 
 OU inversamente:
 
-NÃO escreva:
+NêO escreva:
 - Parágrafos longos (use bullets)
 - Texto corrido (divida em seções)
 - Prosa narrativa (seja direto ao ponto)
@@ -113,16 +113,16 @@ NÃO escreva:
 Direcione **como o modelo deve agir**:
 
 ```
-NÃO faça:
-- Assumir informações não fornecidas explicitamente
+NêO faça:
+- Assumir informações nêo fornecidas explicitamente
 - Preencher gaps com "provavelmente" ou "possivelmente"
 - Dar disclaimers sobre suas limitações
 - Pedir desculpas ou ser excessivamente cauteloso
 - Fazer perguntas de volta (apenas responda)
 
 IMPORTANTE:
-- Se não souber, diga "informação insuficiente"
-- Não invente para completar a resposta
+- Se nêo souber, diga "informaçêo insuficiente"
+- Nêo invente para completar a resposta
 ```
 
 ---
@@ -132,16 +132,16 @@ IMPORTANTE:
 Controle **a voz da resposta**:
 
 ```
-NÃO seja:
+NêO seja:
 - Excessivamente formal ou corporativo
 - Casual demais ou coloquial
 - Condescendente ou paternalista
 - Robótico ou sem personalidade
 
-NÃO use:
+NêO use:
 - Emojis
 - Gírias ou expressões regionais
-- Jargão de marketing
+- Jargêo de marketing
 - Superlativos exagerados ("incrível", "revolucionário")
 ```
 
@@ -149,7 +149,7 @@ NÃO use:
 
 ## Exemplos Práticos Completos
 
-### Exemplo 1: Explicação Técnica para Público Leigo
+### Exemplo 1: Explicaçêo Técnica para Público Leigo
 
 #### ❌ Sem Instruções Negativas (Problema)
 
@@ -168,19 +168,19 @@ Proof of Stake, garante que nodes da network concordem sobre
 o estado da ledger...
 ```
 
-**Problema:** Cheio de jargão técnico incompreensível para leigos!
+**Problema:** Cheio de jargêo técnico incompreensível para leigos!
 
 ---
 
-#### ✅ Com Instruções Negativas (Solução)
+#### ✅ Com Instruções Negativas (Soluçêo)
 
 **Prompt melhorado:**
 ```
 Explique o que é blockchain para alguém sem background técnico.
 
-IMPORTANTE - NÃO use:
+IMPORTANTE - NêO use:
 ❌ Termos técnicos: hash, node, consensus, ledger, mining
-❌ Palavras em inglês sem tradução
+❌ Palavras em inglês sem traduçêo
 ❌ Analogias com tecnologia (bancos de dados, servidores, etc.)
 ❌ Linguagem acadêmica ou formal demais
 
@@ -188,31 +188,31 @@ FAÇA:
 ✅ Use analogias do cotidiano (caderno, contrato, registro)
 ✅ Explique com exemplos concretos
 ✅ Linguagem simples e conversacional
-✅ Foque no "o que faz" não "como funciona internamente"
+✅ Foque no "o que faz" nêo "como funciona internamente"
 ```
 
 **Output melhorado:**
 ```
 Imagine um caderno compartilhado por um grupo de pessoas, onde
-todos anotam transações (tipo "João pagou R$50 para Maria").
+todos anotam transações (tipo "Joêo pagou R$50 para Maria").
 
 A mágica é: ninguém consegue apagar ou mudar o que já foi
 escrito. Uma vez anotado, fica para sempre. E todos têm uma
 cópia idêntica desse caderno.
 
 Quando alguém quer adicionar algo novo, o grupo todo precisa
-concordar que a informação está correta. Só depois vai para o
+concordar que a informaçêo está correta. Só depois vai para o
 caderno.
 
 Isso é blockchain: um sistema de registro que todo mundo vê,
-ninguém controla sozinho, e não dá para fraudar.
+ninguém controla sozinho, e nêo dá para fraudar.
 ```
 
-**Resultado:** Explicação clara, acessível, sem jargão!
+**Resultado:** Explicaçêo clara, acessível, sem jargêo!
 
 ---
 
-### Exemplo 2: Relatório de Dados Sem Especulação
+### Exemplo 2: Relatório de Dados Sem Especulaçêo
 
 #### ❌ Sem Instruções Negativas (Problema)
 
@@ -234,14 +234,14 @@ crescimento...
 ```
 
 **Problemas:**
-- Especulação sobre causas ("provavelmente devido à campanha")
-- Invenção de contexto (não sabemos se teve campanha)
+- Especulaçêo sobre causas ("provavelmente devido à campanha")
+- Invençêo de contexto (nêo sabemos se teve campanha)
 - Previsões sem base ("estimo que...")
 - Suposições sobre problemas de qualidade
 
 ---
 
-#### ✅ Com Instruções Negativas (Solução)
+#### ✅ Com Instruções Negativas (Soluçêo)
 
 **Prompt melhorado:**
 ```
@@ -249,18 +249,18 @@ Analise estes dados de vendas de Q1 2024.
 
 [DADOS]
 
-CRÍTICO - NÃO faça:
+CRÍTICO - NêO faça:
 ❌ Especular sobre causas sem evidência nos dados
 ❌ Assumir contexto externo (campanhas, mudanças no produto, etc.)
 ❌ Fazer previsões ou projeções futuras
-❌ Inventar estatísticas ou percentuais não presentes
+❌ Inventar estatísticas ou percentuais nêo presentes
 ❌ Usar palavras como "provavelmente", "talvez", "possivelmente"
 
 FAÇA apenas:
 ✅ Descrever padrões observáveis nos dados fornecidos
 ✅ Citar números e percentuais exatos
 ✅ Apontar correlações claras entre colunas
-✅ Quando dados forem insuficientes para conclusão, indique:
+✅ Quando dados forem insuficientes para conclusêo, indique:
    "Dados insuficientes para determinar causa"
 ```
 
@@ -268,7 +268,7 @@ FAÇA apenas:
 ```
 Análise de Vendas - Q1 2024:
 
-1. Evolução Mensal:
+1. Evoluçêo Mensal:
    - Janeiro: R$450.000
    - Fevereiro: R$520.000 (+15,5% vs janeiro)
    - Março: R$680.000 (+30,8% vs fevereiro)
@@ -280,9 +280,9 @@ Análise de Vendas - Q1 2024:
    - Produto C: Pico em março (+80% vs fevereiro)
 
 3. Observações:
-   - Forte correlação entre vendas do Produto C e volume total
+   - Forte correlaçêo entre vendas do Produto C e volume total
    - Produto A representa parcela decrescente da receita
-   - Maior variação ocorreu em março
+   - Maior variaçêo ocorreu em março
 
 4. Limitações da análise:
    - Dados insuficientes para determinar causas das variações
@@ -290,7 +290,7 @@ Análise de Vendas - Q1 2024:
      sazonalidade, ações da concorrência para análise causal
 ```
 
-**Resultado:** Análise factual, precisa, sem especulação!
+**Resultado:** Análise factual, precisa, sem especulaçêo!
 
 ---
 
@@ -300,7 +300,7 @@ Análise de Vendas - Q1 2024:
 
 **Prompt:**
 ```
-Escreva copy para landing page de app de meditação.
+Escreva copy para landing page de app de meditaçêo.
 ```
 
 **Output típico:**
@@ -308,11 +308,11 @@ Escreva copy para landing page de app de meditação.
 Transforme sua vida com nosso app REVOLUCIONÁRIO! ✨
 
 No mundo agitado de hoje, encontrar paz interior é mais
-importante do que nunca. Nossa solução INOVADORA utiliza
+importante do que nunca. Nossa soluçêo INOVADORA utiliza
 tecnologia de ponta para levar mindfulness para o seu bolso.
 
 Junte-se a milhares de usuários satisfeitos e comece sua
-jornada de transformação hoje! 🚀
+jornada de transformaçêo hoje! 🚀
 ```
 
 **Problemas:**
@@ -327,16 +327,16 @@ jornada de transformação hoje! 🚀
 
 **Prompt melhorado:**
 ```
-Escreva copy para landing page de app de meditação.
+Escreva copy para landing page de app de meditaçêo.
 
-NÃO use:
+NêO use:
 ❌ Clichês: "transforme sua vida", "mundo agitado",
    "jornada", "revolucionário"
 ❌ Superlativos vazios: "incrível", "inovador", "único"
 ❌ Emojis
 ❌ Frases feitas do marketing: "junte-se a milhares",
    "comece hoje"
-❌ Palavras como "solução", "tecnologia de ponta"
+❌ Palavras como "soluçêo", "tecnologia de ponta"
 
 FAÇA:
 ✅ Seja específico e concreto
@@ -353,8 +353,8 @@ Nosso app tem 500 meditações guiadas, de 3 a 30 minutos.
 Escolha por objetivo: reduzir ansiedade, melhorar foco,
 ou apenas relaxar.
 
-Sem teoria complicada. Sem enrolação. Apenas instruções
-claras de respiração e atenção.
+Sem teoria complicada. Sem enrolaçêo. Apenas instruções
+claras de respiraçêo e atençêo.
 
 3.400 pessoas meditaram 30 dias seguidos usando o app.
 87% reportaram dormir melhor. 72% sentiram menos estresse
@@ -381,7 +381,7 @@ FAÇA:
 ✅ ...
 ✅ ...
 
-NÃO FAÇA:
+NêO FAÇA:
 ❌ [3-5 restrições negativas específicas]
 ❌ ...
 ❌ ...
@@ -392,7 +392,7 @@ NÃO FAÇA:
 ### Exemplo Real:
 
 ```
-Crie email de follow-up pós-reunião com cliente.
+Crie email de follow-up pós-reuniêo com cliente.
 
 FAÇA:
 ✅ Resuma os 3 principais pontos discutidos
@@ -401,14 +401,14 @@ FAÇA:
 ✅ Mantenha tom profissional mas amigável
 ✅ Máximo 150 palavras
 
-NÃO FAÇA:
+NêO FAÇA:
 ❌ Usar clichês corporativos ("conforme discutido", "sem mais")
 ❌ Ser excessivamente formal
 ❌ Incluir desculpas ou hedging ("acho que", "talvez")
 ❌ Fazer múltiplas perguntas
 ❌ Ultrapassar 150 palavras
 
-Contexto da reunião:
+Contexto da reuniêo:
 [DETALHES]
 ```
 
@@ -418,7 +418,7 @@ Contexto da reunião:
 
 ### Para Análise de Dados
 ```
-NÃO:
+NêO:
 ❌ Especular causas sem evidência
 ❌ Fazer previsões sem base estatística
 ❌ Inventar dados ou percentuais
@@ -428,7 +428,7 @@ NÃO:
 
 ### Para Código
 ```
-NÃO:
+NêO:
 ❌ Usar bibliotecas descontinuadas
 ❌ Incluir código desnecessariamente complexo
 ❌ Escrever sem comentários
@@ -438,9 +438,9 @@ NÃO:
 
 ### Para Conteúdo Educacional
 ```
-NÃO:
+NêO:
 ❌ Usar exemplos controversos ou sensíveis
-❌ Assumir conhecimento prévio não mencionado
+❌ Assumir conhecimento prévio nêo mencionado
 ❌ Pular etapas do raciocínio
 ❌ Usar linguagem condescendente
 ✅ Explique como se fosse primeira vez vendo o conceito
@@ -448,10 +448,10 @@ NÃO:
 
 ### Para Atendimento ao Cliente
 ```
-NÃO:
+NêO:
 ❌ Fazer promessas sobre prazos ou features futuras
 ❌ Culpar outros departamentos
-❌ Usar jargão técnico
+❌ Usar jargêo técnico
 ❌ Ser defensivo ou dar desculpas
 ✅ Seja empático mas honesto
 ```
@@ -464,18 +464,18 @@ NÃO:
 
 **Ruim:**
 ```
-NÃO seja chato.
-NÃO exagere.
-NÃO seja muito técnico.
+NêO seja chato.
+NêO exagere.
+NêO seja muito técnico.
 ```
 
-**Por quê é ruim:** "Chato", "exagerar", "muito técnico" são subjetivos e ambíguos.
+**Por quê é ruim:** "Chato", "exagerar", "muito técnico" sêo subjetivos e ambíguos.
 
 **Melhor:**
 ```
-NÃO use parágrafos com mais de 5 linhas.
-NÃO repita a mesma informação em mais de um lugar.
-NÃO use termos como: API, endpoint, payload, framework.
+NêO use parágrafos com mais de 5 linhas.
+NêO repita a mesma informaçêo em mais de um lugar.
+NêO use termos como: API, endpoint, payload, framework.
 ```
 
 ---
@@ -484,7 +484,7 @@ NÃO use termos como: API, endpoint, payload, framework.
 
 **Ruim:**
 ```
-NÃO faça isso... [15 restrições listadas]
+NêO faça isso... [15 restrições listadas]
 ```
 
 **Por quê é ruim:** Sobrecarga cognitiva, modelo pode perder foco.
@@ -498,7 +498,7 @@ NÃO faça isso... [15 restrições listadas]
 **Ruim:**
 ```
 Seja detalhado e completo.
-NÃO seja verboso ou escreva demais.
+NêO seja verboso ou escreva demais.
 ```
 
 **Por quê é ruim:** Instruções conflitantes confundem o modelo.
@@ -508,7 +508,7 @@ NÃO seja verboso ou escreva demais.
 Seja completo mas conciso: cubra todos os pontos importantes,
 mas use máximo 200 palavras.
 
-NÃO:
+NêO:
 - Divagar ou incluir informações tangenciais
 - Repetir pontos já mencionados
 ```
@@ -519,16 +519,16 @@ NÃO:
 
 **Ruim:**
 ```
-NÃO use jargão técnico.
+NêO use jargêo técnico.
 ```
 
-**Problema:** Modelo sabe o que evitar mas não o que usar no lugar.
+**Problema:** Modelo sabe o que evitar mas nêo o que usar no lugar.
 
 **Melhor:**
 ```
-NÃO use jargão técnico (API, endpoint, framework).
+NêO use jargêo técnico (API, endpoint, framework).
 Use termos simples: em vez de "API", diga "sistema de
-comunicação entre programas".
+comunicaçêo entre programas".
 ```
 
 ---
@@ -537,27 +537,27 @@ comunicação entre programas".
 
 ### ✅ Seja Específico
 
-**Vago:** "Não use linguagem complexa"
-**Específico:** "NÃO use palavras com mais de 3 sílabas quando houver alternativa simples"
+**Vago:** "Nêo use linguagem complexa"
+**Específico:** "NêO use palavras com mais de 3 sílabas quando houver alternativa simples"
 
 ### ✅ Dê Exemplos nas Negativas
 
 ```
-NÃO use clichês como:
+NêO use clichês como:
 - "pensar fora da caixa"
 - "sinergia"
-- "visão holística"
+- "visêo holística"
 - "paradigma"
 ```
 
 ### ✅ Priorize as Restrições
 
 ```
-CRÍTICO - NÃO faça:
-❌ [restrição mais importante]
+CRÍTICO - NêO faça:
+❌ [restriçêo mais importante]
 
 IMPORTANTE - Evite:
-⚠️ [restrição secundária]
+⚠️ [restriçêo secundária]
 ```
 
 ### ✅ Combine com Formato Estruturado
@@ -582,42 +582,42 @@ IMPORTANTE - Evite:
 
 Use instruções negativas quando:
 
-- [ ] O modelo tem padrão default que você quer quebrar
+- [ ] O modelo tem padrêo default que você quer quebrar
 - [ ] Você já testou e recebeu output indesejado específico
 - [ ] A tarefa tem requisitos rígidos de formato ou tom
-- [ ] Você precisa prevenir alucinações ou especulação
+- [ ] Você precisa prevenir alucinações ou especulaçêo
 - [ ] O público-alvo tem restrições (idade, nível técnico)
 - [ ] Há guidelines de marca ou estilo a seguir
-- [ ] A precisão é crítica (análise, código, dados)
+- [ ] A precisêo é crítica (análise, código, dados)
 
 ---
 
 ## Exercício Prático
 
-**Desafio:** Pegue um prompt seu que não está gerando output ideal.
+**Desafio:** Pegue um prompt seu que nêo está gerando output ideal.
 
 1. Identifique o que está indesejado no output
 2. Converta em instruções negativas específicas
 3. Adicione alternativas positivas quando relevante
 4. Teste e compare resultados
 
-**Exemplo de aplicação:**
+**Exemplo de aplicaçêo:**
 
 Antes:
 ```
-Escreva descrição de produto para e-commerce.
+Escreva descriçêo de produto para e-commerce.
 ```
 
 Depois:
 ```
-Escreva descrição de produto para e-commerce de roupas infantis.
+Escreva descriçêo de produto para e-commerce de roupas infantis.
 
 FAÇA:
 ✅ Liste 3 benefícios principais do produto
 ✅ Inclua dimensões e materiais
 ✅ Use linguagem acolhedora para pais
 
-NÃO FAÇA:
+NêO FAÇA:
 ❌ Usar superlativos exagerados ("incrível", "perfeito")
 ❌ Fazer promessas absolutas ("nunca rasga", "sempre confortável")
 ❌ Ultrapassar 100 palavras
@@ -639,14 +639,14 @@ Produto: [detalhes]
 ### Leituras
 
 - 📖 "Constraint-Based Prompting" research papers
-- 🎓 Documentação Claude sobre "preferências de estilo"
+- 🎓 Documentaçêo Claude sobre "preferências de estilo"
 - 🔗 OpenAI guidelines sobre "model behavior control"
 
 ---
 
-## Conclusão
+## Conclusêo
 
-Instruções negativas são uma ferramenta poderosa e frequentemente subestimada em prompt engineering. Elas permitem:
+Instruções negativas sêo uma ferramenta poderosa e frequentemente subestimada em prompt engineering. Elas permitem:
 
 - ✅ Quebrar padrões default do modelo
 - ✅ Controlar precisamente o output
@@ -654,7 +654,7 @@ Instruções negativas são uma ferramenta poderosa e frequentemente subestimada
 - ✅ Aumentar aderência a guidelines
 
 **Lembre-se:**
-- Seja específico, não vago
+- Seja específico, nêo vago
 - Combine com instruções positivas
 - Foque nas 3-5 restrições mais críticas
 - Dê exemplos do que evitar

@@ -8,7 +8,7 @@ Extended Thinking é uma capacidade avançada do Claude que permite que ele "pen
 - **Raciocínio prolongado**: Claude dedica mais tempo de processamento para analisar o problema
 - **Pensamento visível**: Você pode opcionalmente ver o processo de pensamento
 - **Maior profundidade**: Respostas mais elaboradas e bem fundamentadas
-- **Autoavaliação**: Claude revisa suas próprias conclusões antes de responder
+- **Autoavaliaçêo**: Claude revisa suas próprias conclusões antes de responder
 
 ## Por Que Usar
 
@@ -16,27 +16,27 @@ Extended Thinking é uma capacidade avançada do Claude que permite que ele "pen
 
 1. **Problemas Complexos**
    - Matemática avançada
-   - Lógica de programação intrincada
+   - Lógica de programaçêo intrincada
    - Análise de sistemas complexos
 
 2. **Qualidade Superior**
    - Respostas mais precisas
    - Menos erros de raciocínio
-   - Consideração de múltiplas perspectivas
+   - Consideraçêo de múltiplas perspectivas
 
 3. **Transparência**
-   - Você vê como Claude chegou à conclusão
+   - Você vê como Claude chegou à conclusêo
    - Facilita debug de raciocínio
    - Aumenta confiança nas respostas
 
 4. **Tarefas Criativas**
    - Planejamento estratégico
    - Design de arquiteturas
-   - Resolução de problemas ambíguos
+   - Resoluçêo de problemas ambíguos
 
 ## Como Funciona
 
-### 1. Ativação do Extended Thinking
+### 1. Ativaçêo do Extended Thinking
 
 **Via API:**
 ```python
@@ -53,7 +53,7 @@ response = client.messages.create(
     },
     messages=[{
         "role": "user",
-        "content": "Resolva este problema de otimização: ..."
+        "content": "Resolva este problema de otimizaçêo: ..."
     }]
 )
 ```
@@ -75,7 +75,7 @@ response = client.messages.create(
         },
         {
             "type": "text",
-            "text": "Baseado na análise, a solução é..."
+            "text": "Baseado na análise, a soluçêo é..."
         }
     ]
 }
@@ -89,8 +89,8 @@ response = client.messages.create(
 
 **Pensamento Estendido (com Extended Thinking):**
 - Análise passo a passo
-- Consideração de alternativas
-- Validação de conclusões
+- Consideraçêo de alternativas
+- Validaçêo de conclusões
 
 ## Exemplos Práticos
 
@@ -121,8 +121,8 @@ response = client.messages.create(
 # Thinking block (visível):
 # "Vou analisar cada cenário possível:
 #  Se Alice diz verdade → Bob sempre mente
-#  Se Bob mente → a afirmação sobre Carol é falsa
-#  Então Carol não sempre mente...
+#  Se Bob mente → a afirmaçêo sobre Carol é falsa
+#  Entêo Carol nêo sempre mente...
 #  [análise detalhada]"
 
 # Response:
@@ -158,9 +158,9 @@ response = client.messages.create(
 
 # O thinking block mostrará:
 # - Análise de trade-offs
-# - Comparação de padrões arquiteturais
+# - Comparaçêo de padrões arquiteturais
 # - Considerações de segurança
-# - Validação de decisões
+# - Validaçêo de decisões
 
 # A resposta final será muito mais fundamentada
 ```
@@ -189,7 +189,7 @@ response = client.messages.create(
 )
 
 # Extended Thinking permite:
-# - Rastrear fluxo de execução mentalmente
+# - Rastrear fluxo de execuçêo mentalmente
 # - Simular cenários edge case
 # - Identificar race conditions sutis
 ```
@@ -198,7 +198,7 @@ response = client.messages.create(
 
 ### 1. **Consultoria Técnica**
 ```python
-# Cliente pedindo recomendação de stack
+# Cliente pedindo recomendaçêo de stack
 client.messages.create(
     model="claude-opus-4-20250514",
     thinking={"type": "enabled", "budget_tokens": 3000},
@@ -219,7 +219,7 @@ client.messages.create(
 # - Ecossistema e suporte
 ```
 
-### 2. **Debugging de Produção**
+### 2. **Debugging de Produçêo**
 ```python
 # Investigando bug crítico
 client.messages.create(
@@ -230,7 +230,7 @@ client.messages.create(
         "content": f"""
         Logs de erro: {logs}
         Stack trace: {stack_trace}
-        Sistema afetado: autenticação
+        Sistema afetado: autenticaçêo
         O que está causando isso?
         """
     }]
@@ -239,12 +239,12 @@ client.messages.create(
 # Extended Thinking rastreará:
 # - Correlações entre logs
 # - Possíveis race conditions
-# - Problemas de configuração
+# - Problemas de configuraçêo
 ```
 
-### 3. **Planejamento de Migração**
+### 3. **Planejamento de Migraçêo**
 ```python
-# Planejando migração de monolito para microsserviços
+# Planejando migraçêo de monolito para microsserviços
 client.messages.create(
     model="claude-opus-4-20250514",
     thinking={"type": "enabled", "budget_tokens": 6000},
@@ -254,7 +254,7 @@ client.messages.create(
         Sistema atual: monolito Ruby on Rails
         Objetivo: microsserviços em Go/Python
         Zero downtime
-        Plano de migração?
+        Plano de migraçêo?
         """
     }]
 )
@@ -266,12 +266,12 @@ client.messages.create(
 
 **✅ Use quando:**
 - Problema tem múltiplas variáveis inter-relacionadas
-- Precisão é crítica (medicina, finanças, engenharia)
+- Precisêo é crítica (medicina, finanças, engenharia)
 - Você quer entender o raciocínio
-- Tarefa criativa requer exploração de opções
+- Tarefa criativa requer exploraçêo de opções
 
-**❌ Não use quando:**
-- Tarefa simples (tradução, formatação)
+**❌ Nêo use quando:**
+- Tarefa simples (traduçêo, formataçêo)
 - Velocidade é mais importante que profundidade
 - Resposta factual direta é suficiente
 
@@ -302,10 +302,10 @@ messages=[{
     1. Analise os requisitos
     2. Liste possíveis abordagens
     3. Avalie trade-offs
-    4. Escolha a melhor solução
-    5. Justifique sua decisão
+    4. Escolha a melhor soluçêo
+    5. Justifique sua decisêo
 
-    Problema: [descrição]
+    Problema: [descriçêo]
     """
 }]
 ```
@@ -334,7 +334,7 @@ response = client.messages.create(
 )
 ```
 
-### ✅ Solução: Seja Seletivo
+### ✅ Soluçêo: Seja Seletivo
 
 ```python
 def should_use_extended_thinking(task_complexity):
@@ -356,7 +356,7 @@ response = client.messages.create(thinking=thinking_config, ...)
 thinking={"type": "enabled", "budget_tokens": 500}
 ```
 
-### ✅ Solução: Calibre o Budget
+### ✅ Soluçêo: Calibre o Budget
 
 ```python
 def get_thinking_budget(problem_type):
@@ -384,7 +384,7 @@ response = client.messages.create(
 final_answer = response.content[-1].text  # Perdeu o raciocínio!
 ```
 
-### ✅ Solução: Capture o Pensamento
+### ✅ Soluçêo: Capture o Pensamento
 
 ```python
 thinking_blocks = []
@@ -403,8 +403,8 @@ logger.info(f"Resposta: {text_blocks}")
 
 ## Recursos Adicionais
 
-### Documentação Oficial
-- [Extended Thinking API](https://docs.anthropic.com/claude/docs/extended-thinking) - Documentação completa
+### Documentaçêo Oficial
+- [Extended Thinking API](https://docs.anthropic.com/claude/docs/extended-thinking) - Documentaçêo completa
 - [Prompt Engineering Guide](https://docs.anthropic.com/claude/docs/prompt-engineering) - Melhores práticas
 
 ### Artigos e Tutoriais
@@ -418,4 +418,4 @@ logger.info(f"Resposta: {text_blocks}")
 ### Comparações
 - **Extended Thinking vs Chain-of-Thought**: CoT é explícito no prompt, Extended é interno
 - **Extended Thinking vs o1 (OpenAI)**: Abordagens diferentes para raciocínio profundo
-- **Quando usar cada um**: Guia de decisão baseado em casos de uso
+- **Quando usar cada um**: Guia de decisêo baseado em casos de uso

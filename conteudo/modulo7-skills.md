@@ -10,11 +10,11 @@ Skills transformam Claude de assistente genérico em especialista focado em dom�
 
 **Benefícios:**
 - **Consistência**: Mesmo output quality across executions
-- **Reutilização**: Define once, use everywhere
-- **Especialização**: Expert-level performance em tarefas específicas
-- **Composição**: Combinar múltiplas skills para workflows complexos
+- **Reutilizaçêo**: Define once, use everywhere
+- **Especializaçêo**: Expert-level performance em tarefas específicas
+- **Composiçêo**: Combinar múltiplas skills para workflows complexos
 - **Manutenibilidade**: Update skill central em vez de N prompts
-- **Escalabilidade**: Build library de skills para organização inteira
+- **Escalabilidade**: Build library de skills para organizaçêo inteira
 
 **Quando usar:**
 - Tarefas repetitivas que requerem expertise consistente

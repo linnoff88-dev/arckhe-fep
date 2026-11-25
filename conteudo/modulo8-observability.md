@@ -2,16 +2,16 @@
 
 ## O Que É
 
-Observabilidade para sistemas LLM é a capacidade de entender o estado interno e comportamento da sua aplicação através de logs, métricas e traces - permitindo diagnosticar problemas, otimizar performance e garantir qualidade mesmo com a natureza não-determinística dos modelos.
+Observabilidade para sistemas LLM é a capacidade de entender o estado interno e comportamento da sua aplicaçêo através de logs, métricas e traces - permitindo diagnosticar problemas, otimizar performance e garantir qualidade mesmo com a natureza nêo-determinística dos modelos.
 
 **Os 3 Pilares da Observabilidade:**
 
 1. **Logs**: Eventos discretos (request, response, erros)
 2. **Métricas**: Medições agregadas (latência, taxa de erro, custo)
-3. **Traces**: Fluxo completo de uma requisição pelo sistema
+3. **Traces**: Fluxo completo de uma requisiçêo pelo sistema
 
-**Por que LLMs são diferentes:**
-- Respostas não-determinísticas (dificulta debugging)
+**Por que LLMs sêo diferentes:**
+- Respostas nêo-determinísticas (dificulta debugging)
 - Custos variáveis por request
 - Latência imprevisível
 - Qualidade subjetiva (como medir "boa resposta"?)
@@ -20,33 +20,33 @@ Observabilidade para sistemas LLM é a capacidade de entender o estado interno e
 
 ### Problemas Sem Observabilidade
 
-**Cenário 1: Bug em Produção**
+**Cenário 1: Bug em Produçêo**
 ```
 Cliente: "O chatbot deu resposta errada!"
 Você: "Qual foi a pergunta?"
-Cliente: "Não lembro exatamente..."
+Cliente: "Nêo lembro exatamente..."
 Você: 🤷 [Sem logs = impossível debugar]
 ```
 
 **Cenário 2: Custos Explosivos**
 ```
-Notificação: "Conta Anthropic: $15,000 este mês"
+Notificaçêo: "Conta Anthropic: $15,000 este mês"
 Você: "MAS POR QUÊ?!"
-[Sem métricas = não sabe quais prompts custaram caro]
+[Sem métricas = nêo sabe quais prompts custaram caro]
 ```
 
-**Cenário 3: Degradação Silenciosa**
+**Cenário 3: Degradaçêo Silenciosa**
 ```
-Usuários começam a reclamar de lentidão
+Usuários começam a reclamar de lentidêo
 Você: "Mas o servidor está OK..."
-[Sem tracing = não vê que LLM está com latência alta]
+[Sem tracing = nêo vê que LLM está com latência alta]
 ```
 
 ### Benefícios de Boa Observabilidade
 
-✅ **Debug Rápido**: Identifica problema em minutos, não dias
-✅ **Otimização de Custos**: Vê onde está gastando e otimiza
-✅ **Qualidade**: Detecta degradação de respostas
+✅ **Debug Rápido**: Identifica problema em minutos, nêo dias
+✅ **Otimizaçêo de Custos**: Vê onde está gastando e otimiza
+✅ **Qualidade**: Detecta degradaçêo de respostas
 ✅ **SLA**: Monitora latência, uptime, error rate
 ✅ **Compliance**: Audit trail para regulações
 
@@ -56,7 +56,7 @@ Você: "Mas o servidor está OK..."
 
 ```
 ┌──────────────────────────────────────────────┐
-│           Visualização & Alertas              │
+│           Visualizaçêo & Alertas              │
 │  ┌──────────┐  ┌──────────┐  ┌─────────────┐│
 │  │ Grafana  │  │ DataDog  │  │ LangSmith   ││
 │  └──────────┘  └──────────┘  └─────────────┘│
@@ -71,7 +71,7 @@ Você: "Mas o servidor está OK..."
 └────────────────────┬─────────────────────────┘
                      │
 ┌────────────────────▼─────────────────────────┐
-│              Instrumentação                   │
+│              Instrumentaçêo                   │
 │  ┌───────────────────────────────────────┐   │
 │  │ Seu código com logging/metrics        │   │
 │  └───────────────────────────────────────┘   │
@@ -101,7 +101,7 @@ class LLMLogger:
     def log_request(self, request_data):
         """Loga request completo de forma estruturada"""
 
-        # Calcula hash do prompt (não loga prompt completo por privacidade)
+        # Calcula hash do prompt (nêo loga prompt completo por privacidade)
         prompt_hash = hashlib.sha256(
             request_data["prompt"].encode()
         ).hexdigest()[:12]
@@ -332,7 +332,7 @@ class TracedLLMService:
         with tracer.start_as_current_span("process_user_request") as span:
             span.set_attribute("user_input_length", len(user_input))
 
-            # Sub-span: Validação
+            # Sub-span: Validaçêo
             with tracer.start_as_current_span("validate_input"):
                 if not self.validate(user_input):
                     span.set_attribute("validation_failed", True)
@@ -398,7 +398,7 @@ Resposta do sistema: {llm_response}
 
 Critérios:
 - Relevância: responde a pergunta?
-- Precisão: informação está correta?
+- Precisêo: informaçêo está correta?
 - Completude: resposta é completa?
 - Clareza: linguagem é clara?
 
@@ -430,7 +430,7 @@ Formato: SCORE: X/10 | REASON: ..."""
         return score
 
     def extract_score(self, eval_text):
-        """Extrai score numérico da avaliação"""
+        """Extrai score numérico da avaliaçêo"""
         match = re.search(r'SCORE:\s*(\d+)', eval_text)
         if match:
             return int(match.group(1))
@@ -456,7 +456,7 @@ def monitored_chat(user_query):
     response = client.messages.create(...)
     response_text = response.content[0].text
 
-    # Avalia qualidade (assíncrono para não bloquear resposta)
+    # Avalia qualidade (assíncrono para nêo bloquear resposta)
     background_task(
         quality_monitor.evaluate_response,
         user_query,
@@ -550,7 +550,7 @@ def costs_breakdown():
     )
     return jsonify(data.to_dict(orient='records'))
 
-# Visualização com Grafana:
+# Visualizaçêo com Grafana:
 # - Linha do tempo de custos diários
 # - Pizza de custos por modelo
 # - Tabela de top usuários/features
@@ -617,7 +617,7 @@ class AlertManager:
             if current_value is None:
                 continue
 
-            # Comparação
+            # Comparaçêo
             comparison = rule.get("comparison", "greater_than")
             threshold = rule["threshold"]
 
@@ -799,19 +799,19 @@ print(results)
 ### 1. **E-commerce Chatbot (100k requests/dia)**
 
 **Métricas rastreadas:**
-- Taxa de resolução (usuário conseguiu o que queria?)
+- Taxa de resoluçêo (usuário conseguiu o que queria?)
 - Escalações para humano
 - Tempo médio de conversa
-- Satisfação (thumbs up/down)
+- Satisfaçêo (thumbs up/down)
 
 **Alertas:**
-- Taxa de escalação > 30% → investigar
-- Satisfação < 70% → problematic prompts
+- Taxa de escalaçêo > 30% → investigar
+- Satisfaçêo < 70% → problematic prompts
 
-### 2. **Geração de Código**
+### 2. **Geraçêo de Código**
 
 **Métricas rastreadas:**
-- Taxa de aceitação de código gerado
+- Taxa de aceitaçêo de código gerado
 - Bugs encontrados em code review
 - Tempo economizado vs escrever manualmente
 
@@ -823,13 +823,13 @@ print(results)
 ### 3. **Análise de Documentos Legais**
 
 **Métricas rastreadas:**
-- Precisão (validada por advogado)
+- Precisêo (validada por advogado)
 - Recall (encontrou todas cláusulas relevantes?)
 - Custo por documento analisado
 
 **Compliance:**
 - Audit trail de quem acessou quais documentos
-- Todas análises logadas para revisão futura
+- Todas análises logadas para revisêo futura
 
 ## Dicas Práticas
 
@@ -850,12 +850,12 @@ with tracer.span("llm_call"):
 # Mês 3: Dashboards + Alertas + A/B testing
 ```
 
-Não tente implementar tudo de uma vez!
+Nêo tente implementar tudo de uma vez!
 
-### 2. **Sampled Logging para Produção**
+### 2. **Sampled Logging para Produçêo**
 
 ```python
-# Logga 100% em dev, 10% em produção (muito volume)
+# Logga 100% em dev, 10% em produçêo (muito volume)
 SAMPLE_RATE = 0.1 if ENV == "production" else 1.0
 
 def should_log():
@@ -868,7 +868,7 @@ if should_log():
 ### 3. **Retention Policies**
 
 ```sql
--- Não armazene logs para sempre - custa caro
+-- Nêo armazene logs para sempre - custa caro
 
 -- Logs detalhados: 30 dias
 DELETE FROM llm_requests WHERE created_at < NOW() - INTERVAL '30 days';
@@ -898,9 +898,9 @@ GROUP BY DATE(created_at), model;
 ### Ferramentas Open Source
 - **[Prometheus](https://prometheus.io/)** + **[Grafana](https://grafana.com/)** - Stack clássico
 - **[Jaeger](https://www.jaegertracing.io/)** - Distributed tracing
-- **[OpenTelemetry](https://opentelemetry.io/)** - Padrão de instrumentação
+- **[OpenTelemetry](https://opentelemetry.io/)** - Padrêo de instrumentaçêo
 
 ### Guias e Best Practices
-- [OpenAI Evals](https://github.com/openai/evals) - Framework de avaliação
+- [OpenAI Evals](https://github.com/openai/evals) - Framework de avaliaçêo
 - [LangChain Evaluation](https://python.langchain.com/docs/guides/evaluation/)
 - [Anthropic Responsible Scaling Policy](https://www.anthropic.com/index/anthropics-responsible-scaling-policy)

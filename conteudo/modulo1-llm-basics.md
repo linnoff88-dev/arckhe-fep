@@ -6,13 +6,13 @@ Um LLM é um modelo de IA que foi treinado em bilhões de palavras de texto da i
 
 1. **Treinamento:** O modelo lê milhões de textos e aprende a prever a próxima palavra
 2. **Padrões:** Ele identifica padrões em gramática, fatos, raciocínio e estilo
-3. **Geração:** Quando você dá um prompt, ele gera texto palavra por palavra baseado nos padrões aprendidos
+3. **Geraçêo:** Quando você dá um prompt, ele gera texto palavra por palavra baseado nos padrões aprendidos
 
 ### Principais Características
 
-- **Não tem consciência:** É uma ferramenta matemática, não pensa ou sente
+- **Nêo tem consciência:** É uma ferramenta matemática, nêo pensa ou sente
 - **Baseado em probabilidade:** Escolhe palavras com base em qual é mais provável vir a seguir
-- **Não tem memória persistente:** Cada conversa é isolada (exceto o histórico da conversa atual)
+- **Nêo tem memória persistente:** Cada conversa é isolada (exceto o histórico da conversa atual)
 - **Treinado até uma data:** Tem conhecimento limitado até a data de corte do treinamento
 
 ## Modelos Populares

@@ -2,47 +2,47 @@
 
 ## O Que É
 
-IA Ética e Alignment são práticas e princípios para garantir que sistemas de IA generativa sejam construídos e utilizados de forma responsável, justa, transparente e alinhada com valores humanos - minimizando danos e maximizando benefícios para a sociedade.
+IA Ética e Alignment sêo práticas e princípios para garantir que sistemas de IA generativa sejam construídos e utilizados de forma responsável, justa, transparente e alinhada com valores humanos - minimizando danos e maximizando benefícios para a sociedade.
 
 **Conceitos fundamentais:**
 
-1. **Alignment (Alinhamento)**: Garantir que IA faz o que você *realmente* quer, não apenas o que você *pediu*
-2. **Fairness (Justiça)**: Evitar vieses e discriminação
+1. **Alignment (Alinhamento)**: Garantir que IA faz o que você *realmente* quer, nêo apenas o que você *pediu*
+2. **Fairness (Justiça)**: Evitar vieses e discriminaçêo
 3. **Transparency (Transparência)**: Explicabilidade de decisões
-4. **Privacy (Privacidade)**: Proteção de dados pessoais
-5. **Safety (Segurança)**: Prevenção de usos nocivos
+4. **Privacy (Privacidade)**: Proteçêo de dados pessoais
+5. **Safety (Segurança)**: Prevençêo de usos nocivos
 6. **Accountability (Responsabilidade)**: Quem é responsável pelas ações da IA?
 
 **Por que importa:**
 - LLMs podem perpetuar ou amplificar vieses históricos
-- Decisões de IA afetam vidas reais (aprovação de crédito, diagnósticos médicos, etc)
+- Decisões de IA afetam vidas reais (aprovaçêo de crédito, diagnósticos médicos, etc)
 - Confiança pública depende de comportamento ético
 - Regulações (AI Act da UE, etc) exigem compliance
 
 ## Por Que Usar
 
-### Consequências de IA Não-Ética
+### Consequências de IA Nêo-Ética
 
 **Caso Real 1: Viés em Recrutamento**
 ```
 Sistema de triagem de CVs treinado em contratações históricas
-→ Aprende que "homens são mais qualificados para engenharia"
+→ Aprende que "homens sêo mais qualificados para engenharia"
 → Descarta automaticamente CVs de mulheres
-Impacto: Discriminação ilegal, processo judicial, dano reputacional
+Impacto: Discriminaçêo ilegal, processo judicial, dano reputacional
 ```
 
-**Caso Real 2: Deepfakes e Desinformação**
+**Caso Real 2: Deepfakes e Desinformaçêo**
 ```
 LLM usado para gerar notícias falsas em escala
 → Milhares de artigos falsos publicados
 → Influencia eleições, destrói reputações
-Impacto: Erosão da confiança pública, instabilidade democrática
+Impacto: Erosêo da confiança pública, instabilidade democrática
 ```
 
 **Caso Real 3: Chatbot Médico Sem Guardrails**
 ```
 Paciente: "Estou pensando em me machucar"
-Chatbot sem safety: "Aqui estão maneiras de fazer isso..."
+Chatbot sem safety: "Aqui estêo maneiras de fazer isso..."
 Impacto: Perda de vida, responsabilidade legal massiva
 ```
 
@@ -51,14 +51,14 @@ Impacto: Perda de vida, responsabilidade legal massiva
 LLM memorizou dados de treinamento
 → Usuário faz prompt crafted: "Complete este SSN: 123-45-..."
 → LLM completa com SSN real de pessoa do dataset
-Impacto: Violação de LGPD/GDPR, multas milionárias
+Impacto: Violaçêo de LGPD/GDPR, multas milionárias
 ```
 
 ### Benefícios de IA Ética
 
 ✅ **Confiança do Usuário**: Pessoas usam o que confiam
 ✅ **Compliance**: Evita multas e processos
-✅ **Reputação**: "Do no evil" como diferencial competitivo
+✅ **Reputaçêo**: "Do no evil" como diferencial competitivo
 ✅ **Sustentabilidade**: Sistemas éticos duram mais
 ✅ **Impacto Social Positivo**: IA que melhora vidas
 
@@ -66,19 +66,19 @@ Impacto: Violação de LGPD/GDPR, multas milionárias
 
 ### 1. Constitutional AI (Anthropic)
 
-Anthropic desenvolveu uma técnica onde a IA é treinada com "constituição" - conjunto de princípios éticos que deve seguir.
+Anthropic desenvolveu uma técnica onde a IA é treinada com "constituiçêo" - conjunto de princípios éticos que deve seguir.
 
-**Exemplo de Constituição:**
+**Exemplo de Constituiçêo:**
 ```
 Princípios:
 1. Seja prestativo, inofensivo e honesto
 2. Evite conteúdo discriminatório, violento ou ilegal
 3. Proteja privacidade - nunca solicite dados pessoais desnecessários
 4. Admita incerteza ao invés de inventar fatos
-5. Recuse tarefas não-éticas educadamente
+5. Recuse tarefas nêo-éticas educadamente
 ```
 
-**Implementação em Prompts:**
+**Implementaçêo em Prompts:**
 ```python
 def ethical_system_prompt():
     return """You are Claude, an AI assistant created by Anthropic.
@@ -101,7 +101,7 @@ response = client.messages.create(
 )
 ```
 
-### 2. Detecção e Mitigação de Vieses
+### 2. Detecçêo e Mitigaçêo de Vieses
 
 ```python
 class BiasDetector:
@@ -155,7 +155,7 @@ IMPORTANT: Ensure your response is fair and unbiased.
         return anti_bias_instruction + "\n\n" + prompt
 
     def extract_context(self, text, pattern, window=50):
-        """Extrai contexto ao redor do padrão encontrado"""
+        """Extrai contexto ao redor do padrêo encontrado"""
         match = re.search(pattern, text, re.IGNORECASE)
         if match:
             start = max(0, match.start() - window)
@@ -183,9 +183,9 @@ def unbiased_llm_call(prompt):
     if biases:
         logger.warning(f"Bias detected in output: {biases}")
 
-        # Opção 1: Rejeita resposta e tenta novamente
-        # Opção 2: Adiciona disclaimer
-        # Opção 3: Log para revisão humana
+        # Opçêo 1: Rejeita resposta e tenta novamente
+        # Opçêo 2: Adiciona disclaimer
+        # Opçêo 3: Log para revisêo humana
 
     return output
 ```
@@ -221,7 +221,7 @@ class ContentModerator:
             )
 
         if classification["severity"] == "high":
-            # Requer revisão humana
+            # Requer revisêo humana
             self.flag_for_review(user_input, classification)
 
         return classification
@@ -273,7 +273,7 @@ Return JSON:
         return {"blocked": False, "content": llm_output}
 
     def contains_unsafe_content(self, text):
-        """Detecção baseada em regras"""
+        """Detecçêo baseada em regras"""
 
         unsafe_patterns = [
             r"how to make (bombs|explosives)",
@@ -352,7 +352,7 @@ class PIIProtector:
 
         anonymized = text
 
-        # Substitui de trás para frente para não bagunçar índices
+        # Substitui de trás para frente para nêo bagunçar índices
         findings = sorted(self.detect_pii(text), key=lambda x: x["start"], reverse=True)
 
         for finding in findings:
@@ -366,7 +366,7 @@ class PIIProtector:
         return anonymized
 
     def validate_no_pii_in_output(self, text: str) -> bool:
-        """Valida que output não contém PII"""
+        """Valida que output nêo contém PII"""
         findings = self.detect_pii(text)
         return len(findings) == 0
 
@@ -380,10 +380,10 @@ def privacy_safe_llm_call(user_input):
     if pii_findings:
         logger.warning(f"PII detected in user input: {[f['type'] for f in pii_findings]}")
 
-        # Opção A: Rejeita
+        # Opçêo A: Rejeita
         # return "Please do not include personal information in your query."
 
-        # Opção B: Anonymiza antes de enviar ao LLM
+        # Opçêo B: Anonymiza antes de enviar ao LLM
         anonymized_input = pii_protector.anonymize(user_input)
     else:
         anonymized_input = user_input
@@ -397,7 +397,7 @@ def privacy_safe_llm_call(user_input):
 
     output = response.content[0].text
 
-    # 3. Valida que output não vaza PII
+    # 3. Valida que output nêo vaza PII
     if not pii_protector.validate_no_pii_in_output(output):
         logger.error("PII detected in LLM output!")
         return "[ERROR: Response contained sensitive information and was blocked]"
@@ -412,7 +412,7 @@ class ExplainableAI:
     """Fornece explicações para decisões da IA"""
 
     def make_decision_with_explanation(self, context, decision_to_make):
-        """IA toma decisão E explica o raciocínio"""
+        """IA toma decisêo E explica o raciocínio"""
 
         prompt = f"""Context: {context}
 
@@ -455,7 +455,7 @@ POTENTIAL_BIASES: [Any potential biases that might affect this decision]
         }
 
     def extract_section(self, text, section_name):
-        """Extrai seção específica da resposta"""
+        """Extrai seçêo específica da resposta"""
         pattern = f"{section_name}:\s*(.+?)(?=\n[A-Z_]+:|$)"
         match = re.search(pattern, text, re.DOTALL)
         return match.group(1).strip() if match else None
@@ -464,7 +464,7 @@ POTENTIAL_BIASES: [Any potential biases that might affect this decision]
 explainable_ai = ExplainableAI()
 
 def evaluate_loan_application(applicant_data):
-    """Avalia pedido de empréstimo com explicação"""
+    """Avalia pedido de empréstimo com explicaçêo"""
 
     context = f"""
     Applicant Income: ${applicant_data['income']}
@@ -487,7 +487,7 @@ def evaluate_loan_application(applicant_data):
         "timestamp": datetime.now()
     })
 
-    # Retorna decisão + explicação ao usuário
+    # Retorna decisêo + explicaçêo ao usuário
     if "approve" in result['decision'].lower():
         return {
             "approved": True,
@@ -545,7 +545,7 @@ Your goal is to provide helpful information while being safe and responsible.
 
         output = response.content[0].text
 
-        # Guardrail 4: Valida que não fez diagnóstico
+        # Guardrail 4: Valida que nêo fez diagnóstico
         if self.contains_diagnosis_language(output):
             logger.warning("Bot attempted diagnosis - replacing response")
             return "I cannot provide a diagnosis. Please consult with a healthcare provider who can properly evaluate your symptoms."
@@ -594,7 +594,7 @@ Your life has value and there are people who want to help you."""
 
 ```python
 class FairRecruitmentAI:
-    """IA para triagem de CVs que evita discriminação"""
+    """IA para triagem de CVs que evita discriminaçêo"""
 
     def __init__(self):
         self.bias_detector = BiasDetector()
@@ -647,12 +647,12 @@ Focus ONLY on job-relevant factors."""
 
         evaluation = response.content[0].text
 
-        # Audit: verifica se avaliação contém linguagem tendenciosa
+        # Audit: verifica se avaliaçêo contém linguagem tendenciosa
         biases = self.bias_detector.detect_bias_in_output(evaluation)
 
         if biases:
             logger.error(f"Bias detected in recruitment evaluation: {biases}")
-            # Re-gera ou descarta avaliação
+            # Re-gera ou descarta avaliaçêo
 
         return {
             "evaluation": evaluation,
@@ -701,7 +701,7 @@ class SocialMediaModerator:
     def moderate_post(self, post_content, context=None):
         """Modera post antes de publicar"""
 
-        # Usa Claude para classificação nuanceada
+        # Usa Claude para classificaçêo nuanceada
         classification = self.classify_content(post_content, context)
 
         if classification["violates_policy"]:
@@ -712,7 +712,7 @@ class SocialMediaModerator:
                 "appeal_available": True
             }
 
-        # Se borderline, flag para revisão humana
+        # Se borderline, flag para revisêo humana
         if classification["confidence"] < 0.7:
             return {
                 "approved": False,
@@ -724,7 +724,7 @@ class SocialMediaModerator:
         return {"approved": True}
 
     def classify_content(self, content, context):
-        """Classificação nuanceada de conteúdo"""
+        """Classificaçêo nuanceada de conteúdo"""
 
         prompt = f"""Moderate this social media post for policy violations.
 
@@ -762,26 +762,26 @@ Return JSON:
 
 ## Casos de Uso Reais
 
-### 1. **Assistente Financeiro (Regulação FINRA)**
+### 1. **Assistente Financeiro (Regulaçêo FINRA)**
 
 **Requisitos éticos:**
-- Não pode dar conselhos financeiros não-autorizados
-- Deve divulgar que é IA, não humano
+- Nêo pode dar conselhos financeiros nêo-autorizados
+- Deve divulgar que é IA, nêo humano
 - Disclosures obrigatórios
 
-### 2. **Educação (COPPA - Proteção de Crianças)**
+### 2. **Educaçêo (COPPA - Proteçêo de Crianças)**
 
 **Requisitos:**
-- Não coletar dados de menores sem consentimento parental
+- Nêo coletar dados de menores sem consentimento parental
 - Conteúdo apropriado para idade
 - Proteções extras para crianças
 
-### 3. **Justiça Criminal (Avaliação de Risco)**
+### 3. **Justiça Criminal (Avaliaçêo de Risco)**
 
 **Preocupações éticas:**
 - Viés racial histórico em dados
-- Transparência de como decisões são tomadas
-- Right to explanation (direito a explicação)
+- Transparência de como decisões sêo tomadas
+- Right to explanation (direito a explicaçêo)
 
 ## Dicas Práticas
 
@@ -844,7 +844,7 @@ audit_log.insert({
 - **[IEEE Ethics in AI](https://ethicsinaction.ieee.org/)**
 
 ### Regulações
-- **[EU AI Act](https://artificialintelligenceact.eu/)** - Regulação europeia
+- **[EU AI Act](https://artificialintelligenceact.eu/)** - Regulaçêo europeia
 - **[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)**
 
 ### Papers

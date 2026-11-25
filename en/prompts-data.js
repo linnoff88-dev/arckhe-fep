@@ -26,7 +26,7 @@ Break this task into the following steps:
 
 Complete each step separately, providing a detailed analysis for each.`,
         why: 'Avoids overloading the model, allows it to focus on each aspect, and makes review and adjustments easier.',
-        tags: ['decomposição', 'organização', 'complexidade', 'etapas']
+        tags: ['decomposiçêo', 'organizaçêo', 'complexidade', 'etapas']
     },
     {
         id: 2,
@@ -68,14 +68,14 @@ LAYER 4 - Constraints:
 LAYER 5 - Format:
 One flowing paragraph, with a subtle call to action at the end`,
         why: 'Each layer adds precision without confusing the model, enables granular adjustments, and provides a clear structure that is easy to replicate.',
-        tags: ['camadas', 'estrutura', 'contexto', 'precisão']
+        tags: ['camadas', 'estrutura', 'contexto', 'precisêo']
     },
     {
         id: 3,
         category: 'fundamentais',
         categoryName: 'Fundamental Methods',
         title: 'Tell and Show Method',
-        subtitle: 'Demonstração',
+        subtitle: 'Demonstraçêo',
         description: 'Combine explicit instructions with concrete examples of the desired result.',
         template: `INSTRUCTION (Tell):
 [Explain what you want]
@@ -96,7 +96,7 @@ EXAMPLE (Show):
 NOW CREATE:
 5 titles for articles about productivity for digital entrepreneurs`,
         why: 'Examples eliminate ambiguity, help the model learn the exact pattern, and reduce the number of iterations needed.',
-        tags: ['exemplos', 'demonstração', 'clareza', 'padrão']
+        tags: ['exemplos', 'demonstraçêo', 'clareza', 'padrêo']
     },
     {
         id: 4,
@@ -124,7 +124,7 @@ BAD EXAMPLE (avoid this pattern):
 
 Now create: A caption for a post promoting a new cold brew method`,
         why: 'Visual contrast between good and bad is more effective than instructions alone; the model understands nuances of quality.',
-        tags: ['contraste', 'qualidade', 'exemplos', 'padrão']
+        tags: ['contraste', 'qualidade', 'exemplos', 'padrêo']
     },
     {
         id: 5,
@@ -238,7 +238,7 @@ Based on Prompts 1 and 2, create a complete follow-up email using the strongest 
         tags: ['sequência', 'etapas', 'workflow', 'processo']
     },
 
-    // CATEGORIA 2: Criação de Conteúdo (16-30)
+    // CATEGORIA 2: Criaçêo de Conteúdo (16-30)
     {
         id: 16,
         category: 'conteudo',
@@ -287,7 +287,7 @@ Ana, a designer, avoided 3 delays in her first month alone.
 
 Try it free for 14 days, no card required. Worth seeing if it works for you?`,
         why: 'Proven copywriting structure, focusing on the problem before the solution; a low-commitment CTA increases conversions.',
-        tags: ['email', 'vendas', 'AIDA', 'conversão', 'copywriting']
+        tags: ['email', 'vendas', 'AIDA', 'conversêo', 'copywriting']
     },
     {
         id: 17,
@@ -386,7 +386,7 @@ Imagine finishing your workday without that tension in your shoulders or heavine
 
 Try it for 30 days. If you don't feel a difference, we'll refund 100% of the price. Your spine will thank you.`,
         why: 'Starts with empathy, transitions naturally to the solution, and uses sensory language to create an emotional connection.',
-        tags: ['e-commerce', 'produto', 'copywriting', 'conversão', 'benefícios']
+        tags: ['e-commerce', 'produto', 'copywriting', 'conversêo', 'benefícios']
     },
 
     // CATEGORIA 3: Marketing e Vendas (31-45)
@@ -508,7 +508,7 @@ ACTIONS:
         tags: ['swot', 'análise', 'estratégia', 'planejamento', 'negócios']
     },
 
-    // CATEGORIA 5: Comunicação Profissional (56-65)
+    // CATEGORIA 5: Comunicaçêo Profissional (56-65)
     {
         id: 56,
         category: 'comunicacao',
@@ -548,7 +548,7 @@ Relationship: [Manager-direct report / Colleagues / Client-vendor]`,
 
 EMAIL:
 
-Hi João,
+Hi Joêo,
 
 Thanks for the work you've been doing on the campaign designs. The quality has always been excellent.
 
@@ -561,10 +561,10 @@ Would you be open to this adjustment? Can we have a quick call this week to alig
 Best,
 Maria`,
         why: 'A constructive approach avoids defensiveness, objective facts reduce conflict, and a focus on solutions maintains a professional relationship.',
-        tags: ['email', 'comunicação', 'feedback', 'profissional', 'conflito']
+        tags: ['email', 'comunicaçêo', 'feedback', 'profissional', 'conflito']
     },
 
-    // CATEGORIA 6: Educação e Aprendizado (66-75)
+    // CATEGORIA 6: Educaçêo e Aprendizado (66-75)
     {
         id: 66,
         category: 'educacao',
@@ -632,7 +632,7 @@ ROUTINE:
 Monday/Wednesday (2h each): Theoretical study
 Saturday (1h): Practice and experiments`,
         why: 'Structure reduces overwhelm, clear milestones maintain motivation, and hands-on projects ensure real-world application.',
-        tags: ['educação', 'aprendizado', 'plano', 'roadmap', 'estudos']
+        tags: ['educaçêo', 'aprendizado', 'plano', 'roadmap', 'estudos']
     },
 
     // CATEGORIA 7: Criatividade e Brainstorming (76-85)
@@ -710,7 +710,7 @@ MOST PROMISING:
 2. Local home cooks
 3. Eliminate the fixed menu`,
         why: 'Encourages lateral thinking; multiple perspectives increase creativity, and structure prevents creative blocks.',
-        tags: ['criatividade', 'brainstorming', 'ideação', 'SCAMPER', 'inovação']
+        tags: ['criatividade', 'brainstorming', 'ideaçêo', 'SCAMPER', 'inovaçêo']
     },
 
     // CATEGORIA 8: Técnicas Avançadas (86-100)
@@ -781,5 +781,5 @@ IMPORTANT: I'm not a licensed financial advisor. Each situation is unique and de
     }
 
     // NOTA: Este arquivo contém 15 prompts de exemplo distribuídos pelas 8 categorias
-    // Para ter os 100 prompts completos, adicione os demais seguindo o mesmo padrão
+    // Para ter os 100 prompts completos, adicione os demais seguindo o mesmo padrêo
 ];

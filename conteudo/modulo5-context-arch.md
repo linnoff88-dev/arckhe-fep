@@ -2,16 +2,16 @@
 
 ## O Que É
 
-Arquitetura de Contexto é a prática deliberada de organizar, estruturar e priorizar informações dentro da janela de contexto de um LLM para maximizar compreensão, recall e qualidade de resposta. É como design de informação, mas especificamente otimizado para como modelos de linguagem processam e acessam dados.
+Arquitetura de Contexto é a prática deliberada de organizar, estruturar e priorizar informações dentro da janela de contexto de um LLM para maximizar compreensêo, recall e qualidade de resposta. É como design de informaçêo, mas especificamente otimizado para como modelos de linguagem processam e acessam dados.
 
 ## Por Que Usar
 
 **Benefícios:**
-- **Melhor Recall**: Informação relevante é encontrada e utilizada
-- **Redução de Alucinações**: Contexto claro reduz invenção de fatos
+- **Melhor Recall**: Informaçêo relevante é encontrada e utilizada
+- **Reduçêo de Alucinações**: Contexto claro reduz invençêo de fatos
 - **Eficiência de Tokens**: Aproveitar melhor o espaço disponível
 - **Raciocínio Mais Preciso**: Modelo tem o que precisa quando precisa
-- **Escalabilidade**: Suportar contextos cada vez maiores sem degradação
+- **Escalabilidade**: Suportar contextos cada vez maiores sem degradaçêo
 
 ## Como Funciona
 
@@ -19,11 +19,11 @@ Arquitetura de Contexto é a prática deliberada de organizar, estruturar e prio
 
 **1. Princípio da Recência e Primazia**
 ```
-[INÍCIO DO CONTEXTO - alta atenção]
-    Informação crítica e instruções principais
-[MEIO DO CONTEXTO - atenção variável]
+[INÍCIO DO CONTEXTO - alta atençêo]
+    Informaçêo crítica e instruções principais
+[MEIO DO CONTEXTO - atençêo variável]
     Dados de suporte, exemplos, background
-[FIM DO CONTEXTO - alta atenção]
+[FIM DO CONTEXTO - alta atençêo]
     Task específica, pergunta atual, refresh de info crítica
 ```
 
@@ -45,7 +45,7 @@ Agrupe informações relacionadas logicamente:
 
 **3. Hierarquia Clara**
 ```
-# Nível 1: Missão do Sistema
+# Nível 1: Missêo do Sistema
 Você é um assistente técnico...
 
 ## Nível 2: Regras Globais
@@ -63,7 +63,7 @@ Qual o prazo de entrega?
 </user_query>
 
 <relevant_context>
-Informação de shipping: [...]
+Informaçêo de shipping: [...]
 </relevant_context>
 
 <instructions>
@@ -83,7 +83,7 @@ Tom: Profissional, empático, solutivo
 </system_identity>
 
 <critical_rules priority="highest">
-1. NUNCA prometa reembolsos sem aprovação
+1. NUNCA prometa reembolsos sem aprovaçêo
 2. SEMPRE verifique ID do cliente antes de compartilhar dados
 3. Escalar para humano se incerteza > 30%
 </critical_rules>
@@ -91,8 +91,8 @@ Tom: Profissional, empático, solutivo
 <knowledge_base>
   <policies>
     <return_policy>
-      Devolução: até 30 dias
-      Condição: produto sem uso
+      Devoluçêo: até 30 dias
+      Condiçêo: produto sem uso
       Processo: [...]
     </return_policy>
 
@@ -115,14 +115,14 @@ Tom: Profissional, empático, solutivo
   <assistant>Lamento muito! Vamos resolver...</assistant>
 </turn>
 <turn n="2">
-  <user>Quero devolução</user>
+  <user>Quero devoluçêo</user>
   <assistant>[GERANDO AGORA...]</assistant>
 </turn>
 </current_conversation>
 
 <task>
 Responda à última mensagem do usuário considerando:
-- Políticas de devolução acima
+- Políticas de devoluçêo acima
 - Histórico da conversa
 - Tom empático
 </task>
@@ -151,10 +151,10 @@ def build_rag_context(query, retrieved_docs):
 
 <instructions>
 1. Analise TODOS os documentos acima
-2. Sintetize informação relevante para responder a pergunta
+2. Sintetize informaçêo relevante para responder a pergunta
 3. Cite fontes: [Document ID]
-4. Se informação for insuficiente, diga explicitamente
-5. NÃO invente informações além dos documentos
+4. Se informaçêo for insuficiente, diga explicitamente
+5. NêO invente informações além dos documentos
 </instructions>
 
 Responda à pergunta agora:
@@ -200,7 +200,7 @@ context_step3 = f"""
 Crie relatório executivo (200 palavras) que sintetize:
 - Principais descobertas
 - Lacunas identificadas
-- Recomendações de ação
+- Recomendações de açêo
 </task>
 """
 ```
@@ -242,13 +242,13 @@ context = f"""
 <info priority="critical">SEMPRE verifique este ponto</info>
 <info priority="high">Importante considerar</info>
 <info priority="normal">Contexto adicional</info>
-<info priority="low">Informação opcional</info>
+<info priority="low">Informaçêo opcional</info>
 ```
 
 ## Casos de Uso Reais
 
 - **Legal Document Analysis**: Estruturar cláusulas, artigos, referências claramente
-- **Code Review**: Organizar código, testes, documentação em seções navegáveis
+- **Code Review**: Organizar código, testes, documentaçêo em seções navegáveis
 - **Medical Diagnosis Support**: Priorizar sintomas, histórico, exames hierarquicamente
 - **Financial Analysis**: Agrupar dados por timeframe, categoria, fonte
 - **Educational Tutoring**: Separar conceitos base, exemplos, exercícios, hints
@@ -258,36 +258,36 @@ context = f"""
 1. **Use Delimitadores Consistentes**: XML, Markdown headers, ou custom tags
 2. **Meta-Information Helps**: Timestamps, IDs, source tags melhoram tracking
 3. **Test Information Recall**: Esconda info crítica no meio e teste se modelo a encontra
-4. **Minimize Redundância**: Não repita informação unless para ênfase deliberada
+4. **Minimize Redundância**: Nêo repita informaçêo unless para ênfase deliberada
 5. **Versione Estruturas**: Track mudanças na arquitetura de contexto
 
 ## Erros Comuns
 
-### ❌ Erro 1: Dumping de Informação
+### ❌ Erro 1: Dumping de Informaçêo
 Jogar tudo no contexto sem estrutura.
 
-### ✅ Solução
+### ✅ Soluçêo
 Organize em seções lógicas com headers claros.
 
 ### ❌ Erro 2: Info Crítica no Meio
-Informação mais importante enterrada no meio do contexto.
+Informaçêo mais importante enterrada no meio do contexto.
 
-### ✅ Solução
+### ✅ Soluçêo
 Repita info crítica no início E fim, ou use marcadores de prioridade.
 
-### ❌ Erro 3: Falta de Separação
-Misturar instruções, dados, exemplos sem delimitação.
+### ❌ Erro 3: Falta de Separaçêo
+Misturar instruções, dados, exemplos sem delimitaçêo.
 
-### ✅ Solução
-Use tags/marcadores para separar tipos de informação.
+### ✅ Soluçêo
+Use tags/marcadores para separar tipos de informaçêo.
 
 ## Recursos Adicionais
 
 - **Anthropic Context Window Guide**: Best practices oficiais
 - **LangChain Document Loaders**: Tools para estruturar docs
 - **"Lost in the Middle" Paper**: Research sobre context positioning
-- **Prompt Engineering Guide**: Seção sobre context management
+- **Prompt Engineering Guide**: Seçêo sobre context management
 
 ---
 
-**Resumo**: Arquitetura de Contexto bem planejada é fundamental para aproveitar janelas de contexto grandes efetivamente. Organize, priorize e estruture informação pensando em como o modelo vai acessá-la.
+**Resumo**: Arquitetura de Contexto bem planejada é fundamental para aproveitar janelas de contexto grandes efetivamente. Organize, priorize e estruture informaçêo pensando em como o modelo vai acessá-la.

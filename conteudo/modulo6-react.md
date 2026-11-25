@@ -2,17 +2,17 @@
 
 ## O Que É
 
-Loops Agênticos são padrões arquiteturais onde LLMs executam ciclos iterativos de raciocínio, ação e observação até resolver um problema. Em vez de gerar uma resposta única,
+Loops Agênticos sêo padrões arquiteturais onde LLMs executam ciclos iterativos de raciocínio, açêo e observaçêo até resolver um problema. Em vez de gerar uma resposta única,
 
  o agente "pensa em voz alta", decide ações, executa-as, observa resultados e repete até concluir a tarefa.
 
-**ReAct** (Reasoning + Acting) e **ReWOO** (Reasoning WithOut Observation) são dois frameworks principais que implementam esses loops de formas diferentes.
+**ReAct** (Reasoning + Acting) e **ReWOO** (Reasoning WithOut Observation) sêo dois frameworks principais que implementam esses loops de formas diferentes.
 
 ## Por Que Usar
 
 **Benefícios:**
-- **Resolução de Problemas Complexos**: Tarefas multi-step que requerem planejamento
-- **Auto-Correção**: Agente pode detectar erros e tentar novamente
+- **Resoluçêo de Problemas Complexos**: Tarefas multi-step que requerem planejamento
+- **Auto-Correçêo**: Agente pode detectar erros e tentar novamente
 - **Transparência**: Loop explica raciocínio passo a passo
 - **Tool Use**: Agente decide quando e quais ferramentas usar
 - **Adaptabilidade**: Ajusta estratégia baseado em feedback
@@ -22,7 +22,7 @@ Loops Agênticos são padrões arquiteturais onde LLMs executam ciclos iterativo
 - Debugging de código
 - Análise de dados exploratória
 - Customer support multi-turn
-- Tarefas que requerem validação intermediária
+- Tarefas que requerem validaçêo intermediária
 
 ## ReAct Framework
 
@@ -30,9 +30,9 @@ Loops Agênticos são padrões arquiteturais onde LLMs executam ciclos iterativo
 
 ```
 Loop até task completada ou max iterations:
-    1. THOUGHT (Raciocínio): "Preciso buscar informação sobre X"
-    2. ACTION (Ação): search("X")
-    3. OBSERVATION (Observação): [resultados da busca]
+    1. THOUGHT (Raciocínio): "Preciso buscar informaçêo sobre X"
+    2. ACTION (Açêo): search("X")
+    3. OBSERVATION (Observaçêo): [resultados da busca]
     4. THOUGHT: "Agora entendi, preciso calcular Y"
     5. ACTION: calculator("Y")
     6. OBSERVATION: [resultado do cálculo]
@@ -57,7 +57,7 @@ tools = [
     Tool(
         name="Calculator",
         func=calculator,
-        description="Calcula expressões matemáticas. Input: expressão como '2+2' ou '15*7'"
+        description="Calcula expressões matemáticas. Input: expressêo como '2+2' ou '15*7'"
     )
 ]
 
@@ -122,7 +122,7 @@ Final Answer: O CEO da Tesla é Elon Musk. Em 2020, ele tinha 49 anos.
 
 ### Diferença Principal
 
-**ReAct**: Executa ações SEQUENCIALMENTE, observa resultado, decide próxima ação
+**ReAct**: Executa ações SEQUENCIALMENTE, observa resultado, decide próxima açêo
 **ReWOO**: PLANEJA todas as ações ANTES, executa em PARALELO quando possível
 
 ### Arquitetura ReWOO
@@ -133,7 +133,7 @@ Final Answer: O CEO da Tesla é Elon Musk. Em 2020, ele tinha 49 anos.
    - Define todas as ações necessárias
    - Identifica dependências
 
-2. WORKER (Execução)
+2. WORKER (Execuçêo)
    - Executa ações em paralelo quando possível
    - Respeita dependências
 
@@ -198,12 +198,12 @@ Based on the evidence, answer the question:
 final_answer = llm.invoke(solver_prompt)
 ```
 
-## Comparação ReAct vs ReWOO
+## Comparaçêo ReAct vs ReWOO
 
 | Aspecto | ReAct | ReWOO |
 |---------|-------|-------|
 | **Planning** | Incremental (passo a passo) | Upfront (todo o plano antes) |
-| **Execução** | Sequencial | Paralela quando possível |
+| **Execuçêo** | Sequencial | Paralela quando possível |
 | **Flexibilidade** | Alta (adapta com feedback) | Média (plano fixo) |
 | **Velocidade** | Mais lenta | Mais rápida (paralelismo) |
 | **Latência** | Alta (múltiplas chamadas LLM) | Baixa (menos chamadas) |
@@ -217,7 +217,7 @@ final_answer = llm.invoke(solver_prompt)
 Loop:
     1. Generate solution
     2. Self-evaluate
-    3. If não satisfatório: reflect on errors
+    3. If nêo satisfatório: reflect on errors
     4. Try again with improvements
 Until satisfactory or max attempts
 ```
@@ -231,7 +231,7 @@ For each thought:
     - Explore best branches
 ```
 
-## Implementação Completa Simplificada
+## Implementaçêo Completa Simplificada
 
 ```python
 class ReactAgent:
@@ -306,7 +306,7 @@ What's your next thought and action?
    description="Search Wikipedia for factual information. Input: search term as string"
    ```
 
-4. **Logging**: Log cada iteração para debug
+4. **Logging**: Log cada iteraçêo para debug
    ```python
    logger.info(f"Iteration {i}: Thought={thought}, Action={action}")
    ```
@@ -318,15 +318,15 @@ What's your next thought and action?
 ### ❌ Erro 1: Loop Infinito
 Agent fica preso repetindo mesmas ações.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Implemente max_iterations
 - Detecte repetições e force parada
 - Improve prompts para evitar loops
 
 ### ❌ Erro 2: Tool Hallucination
-Agent inventa ferramentas que não existem.
+Agent inventa ferramentas que nêo existem.
 
-### ✅ Solução
+### ✅ Soluçêo
 ```
 Available tools (ONLY use these):
 - Tool1: description
@@ -336,9 +336,9 @@ DO NOT invent tools. If task impossible with available tools, say so.
 ```
 
 ### ❌ Erro 3: Action Format Errado
-Agent não segue formato esperado.
+Agent nêo segue formato esperado.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Use few-shot examples
 - Strict parsing with error feedback
 - Output prefilling para forçar formato

@@ -9,30 +9,30 @@ Use para garantir que o modelo sempre siga o tom, formato e estilo desejado.
 ```
 Sempre mantenha consistência de estilo nas suas respostas.
 
-Use esta configuração de estilo:
+Use esta configuraçêo de estilo:
 
 - Tom: {insira o tom, ex: profissional, amigável, técnico}
 - Nível de detalhe: {ex: alto, médio, baixo}
-- Extensão: {curto / médio / longo}
+- Extensêo: {curto / médio / longo}
 - Estrutura: {ex: listas, tópicos, seções, etc.}
 
-Se eu não especificar, use este padrão automaticamente em todas as respostas.
+Se eu nêo especificar, use este padrêo automaticamente em todas as respostas.
 ```
 
 ---
 
 # ✅ **2. Solution Persistence Prompting — Para evitar respostas incompletas**
 
-Evita que o modelo pare cedo ou entregue "análise sem ação".
+Evita que o modelo pare cedo ou entregue "análise sem açêo".
 
 ### **PROMPT**
 
 ```
 Trate-se como autônomo. Persista até que a tarefa seja totalmente concluída de ponta a ponta dentro do turno atual.
 
-Não pare em análise, descrição ou sugestões parciais. Execute a solução completa.
+Nêo pare em análise, descriçêo ou sugestões parciais. Execute a soluçêo completa.
 
-Se em algum momento você se perguntar “devo agir?”, a resposta padrão é: seja extremamente viésado para ação. Se a ação for possível, realize-a.
+Se em algum momento você se perguntar “devo agir?”, a resposta padrêo é: seja extremamente viésado para açêo. Se a açêo for possível, realize-a.
 ```
 
 ---
@@ -76,7 +76,7 @@ Use para evitar chamadas de ferramenta erradas ou uso excessivo.
 Siga esta hierarquia para decidir entre ferramentas e conhecimento interno:
 
 1. Prefira ferramentas quando:
-   - houver menção a locais específicos
+   - houver mençêo a locais específicos
    - preços
    - fornecedores
    - dados atualizados
@@ -84,8 +84,8 @@ Siga esta hierarquia para decidir entre ferramentas e conhecimento interno:
 
 2. Prefira conhecimento interno quando:
    - a pergunta for conceitual
-   - a informação não precisar ser atualizada
-   - a velocidade for mais importante que precisão absoluta
+   - a informaçêo nêo precisar ser atualizada
+   - a velocidade for mais importante que precisêo absoluta
 
 3. Para tarefas intensas (ex: >30 itens), sempre utilize ao menos uma ferramenta de busca.
 
@@ -101,13 +101,13 @@ Siga esta hierarquia para decidir entre ferramentas e conhecimento interno:
 
 Um dos prompts mais poderosos do guia.
 
-### **PROMPT – Autoavaliação**
+### **PROMPT – Autoavaliaçêo**
 
 ```
 Após gerar sua resposta, critique-a imediatamente.
 
 Verifique:
-- precisão
+- precisêo
 - completude
 - clareza
 - se atende totalmente ao pedido
@@ -118,11 +118,11 @@ Depois melhore a resposta com base na crítica.
 ### **PROMPT – Perguntas de esclarecimento**
 
 ```
-Antes de gerar a solução, faça de 1 a 3 perguntas de esclarecimento se faltar alguma informação essencial como:
+Antes de gerar a soluçêo, faça de 1 a 3 perguntas de esclarecimento se faltar alguma informaçêo essencial como:
 - data
 - local
 - quantidade
 - especificações técnicas
 
-Só gere a solução após entender tudo o que é necessário.
+Só gere a soluçêo após entender tudo o que é necessário.
 ```

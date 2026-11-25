@@ -1,7 +1,7 @@
-# Formatting e Estruturação de Prompts
+# Formatting e Estruturaçêo de Prompts
 
 ## Resumo
-Usar delimitadores claros e hierarquia para melhorar compreensão do modelo e separar instruções de dados.
+Usar delimitadores claros e hierarquia para melhorar compreensêo do modelo e separar instruções de dados.
 
 ## Por que Estruturar?
 
@@ -9,9 +9,9 @@ Usar delimitadores claros e hierarquia para melhorar compreensão do modelo e se
 - ✅ Modelo entende melhor diferentes partes do prompt
 - ✅ Separa claramente instruções vs dados vs contexto
 - ✅ Reduz ambiguidade
-- ✅ Facilita manutenção e reutilização
+- ✅ Facilita manutençêo e reutilizaçêo
 
-## Métodos de Estruturação
+## Métodos de Estruturaçêo
 
 ### 1. XML Tags (Preferência Claude)
 ```xml
@@ -41,7 +41,7 @@ Artigo técnico sobre IA para público executivo
 
 ## Formato Desejado
 - Bullet 1: Principal descoberta
-- Bullet 2: Implicação para negócio
+- Bullet 2: Implicaçêo para negócio
 - Bullet 3: Próximos passos
 ```
 
@@ -75,7 +75,7 @@ Escolha um estilo (XML, Markdown, etc.) e mantenha em todo prompt.
 ```xml
 <task>
   <primary>Analisar dados</primary>
-  <secondary>Criar visualização</secondary>
+  <secondary>Criar visualizaçêo</secondary>
 </task>
 ```
 
@@ -136,29 +136,29 @@ Usuário pede: "Quero exportar relatórios para Excel com gráficos"
 </evaluation_criteria>
 
 <output_format>
-JSON com: viabilidade (alta/média/baixa), esforço_estimado, riscos[], recomendação
+JSON com: viabilidade (alta/média/baixa), esforço_estimado, riscos[], recomendaçêo
 </output_format>
 ```
 
 ### Prompt Multi-Etapa
 ```markdown
-# Etapa 1: Extração
+# Etapa 1: Extraçêo
 Extraia todas as datas mencionadas neste email:
 <email>
 [conteúdo]
 </email>
 
-# Etapa 2: Formatação
+# Etapa 2: Formataçêo
 Converta datas para formato ISO 8601
 
-# Etapa 3: Validação
-Verifique se datas são futuras (após 2024-01-01)
+# Etapa 3: Validaçêo
+Verifique se datas sêo futuras (após 2024-01-01)
 
 # Output Final
 Lista JSON: [{"data_original": "...", "data_iso": "...", "valida": true/false}]
 ```
 
-## Estruturação Específica por Modelo
+## Estruturaçêo Específica por Modelo
 
 ### Claude (Anthropic)
 **Preferência:** XML tags
@@ -191,7 +191,7 @@ Lista JSON: [{"data_original": "...", "data_iso": "...", "valida": true/false}]
 <output_format>...</output_format>
 ```
 
-### Template: Geração com Restrições
+### Template: Geraçêo com Restrições
 ```markdown
 # Tarefa
 Gerar [o que]
@@ -201,12 +201,12 @@ Gerar [o que]
 - [req 2]
 
 # Restrições
-NÃO fazer:
+NêO fazer:
 - [rest 1]
 - [rest 2]
 
 # Formato
-[especificação]
+[especificaçêo]
 ```
 
 ## Quando Estruturar é Crítico
@@ -215,14 +215,14 @@ NÃO fazer:
 2. **Múltiplas seções** distintas
 3. **Dados + instruções** misturados
 4. **Contexto complexo**
-5. **Quando reutilização** é importante
-6. **APIs e automação** (parsing mais fácil)
+5. **Quando reutilizaçêo** é importante
+6. **APIs e automaçêo** (parsing mais fácil)
 
-## Checklist de Estruturação
+## Checklist de Estruturaçêo
 
 Antes de enviar prompt complexo:
 
-- [ ] Diferentes partes estão claramente separadas?
+- [ ] Diferentes partes estêo claramente separadas?
 - [ ] Tags/seções têm nomes descritivos?
 - [ ] Hierarquia é lógica e intuitiva?
 - [ ] Estilo é consistente em todo prompt?
@@ -232,7 +232,7 @@ Antes de enviar prompt complexo:
 
 ## 📋 Biblioteca de Formatos de Saída Prontos
 
-Além de estruturar o **prompt**, é crucial especificar o **formato da resposta**. Aqui estão 15 formatos prontos para copiar e adaptar:
+Além de estruturar o **prompt**, é crucial especificar o **formato da resposta**. Aqui estêo 15 formatos prontos para copiar e adaptar:
 
 ### 1. Lista Simples
 
@@ -273,7 +273,7 @@ Organize em categorias com sub-itens:
 ```
 Categorize estas tarefas por urgência:
 - Responder email do cliente
-- Ler documentação
+- Ler documentaçêo
 - Fix bug crítico
 - Atualizar README
 
@@ -304,7 +304,7 @@ Retorne em formato JSON:
 **Exemplo de uso:**
 ```
 Extraia informações deste texto em JSON:
-"João Silva, 35 anos, mora em São Paulo, trabalha como engenheiro"
+"Joêo Silva, 35 anos, mora em Sêo Paulo, trabalha como engenheiro"
 
 Formato:
 {
@@ -331,7 +331,7 @@ Retorne array JSON com objetos:
 ```
 Converta estas tarefas para JSON:
 - Revisar PR #123 (pendente)
-- Deploy em produção (concluído)
+- Deploy em produçêo (concluído)
 - Escrever testes (em progresso)
 
 Formato:
@@ -362,7 +362,7 @@ Retorne JSON com estrutura aninhada:
 **Exemplo de uso:**
 ```
 Extraia dados do perfil:
-"Maria Santos (maria@email.com, tel: 11-99999-9999) prefere receber emails e não ligações"
+"Maria Santos (maria@email.com, tel: 11-99999-9999) prefere receber emails e nêo ligações"
 
 Formato JSON aninhado com: usuario{nome, contato{email, telefone}}, preferencias[]
 ```
@@ -394,7 +394,7 @@ Formato de tabela markdown:
 
 ---
 
-### 7. Tabela com Pontuação
+### 7. Tabela com Pontuaçêo
 
 ```
 | Item | Critério 1 (1-5) | Critério 2 (1-5) | Total |
@@ -418,9 +418,9 @@ Formato: Tabela com pontuações + coluna Total
 ### 8. Checklist Interativo
 
 ```
-- [ ] Tarefa 1 (não iniciada)
+- [ ] Tarefa 1 (nêo iniciada)
 - [x] Tarefa 2 (concluída)
-- [ ] Tarefa 3 (não iniciada)
+- [ ] Tarefa 3 (nêo iniciada)
 ```
 
 **Exemplo de uso:**
@@ -428,8 +428,8 @@ Formato: Tabela com pontuações + coluna Total
 Crie checklist para onboarding de desenvolvedor:
 
 Formato:
-- [ ] [Ação]
-- [ ] [Ação]
+- [ ] [Açêo]
+- [ ] [Açêo]
 ...
 ```
 
@@ -453,7 +453,7 @@ Formato:
 **Exemplo de uso:**
 ```
 Converta estes bugs para XML:
-- Bug #45: Botão não clica (crítico)
+- Bug #45: Botêo nêo clica (crítico)
 - Bug #46: Texto cortado (médio)
 
 Formato XML com: id, titulo, severidade
@@ -464,17 +464,17 @@ Formato XML com: id, titulo, severidade
 ### 10. CSV (Valores Separados por Vírgula)
 
 ```
-Nome,Idade,Cidade,Profissão
-João Silva,35,São Paulo,Engenheiro
+Nome,Idade,Cidade,Profissêo
+Joêo Silva,35,Sêo Paulo,Engenheiro
 Maria Santos,28,Rio de Janeiro,Designer
 ```
 
 **Exemplo de uso:**
 ```
 Extraia dados deste texto para CSV:
-"João (35 anos, SP, engenheiro) e Maria (28 anos, RJ, designer)"
+"Joêo (35 anos, SP, engenheiro) e Maria (28 anos, RJ, designer)"
 
-Formato: CSV com header Nome,Idade,Cidade,Profissão
+Formato: CSV com header Nome,Idade,Cidade,Profissêo
 ```
 
 ---
@@ -493,35 +493,35 @@ configuracao:
 **Exemplo de uso:**
 ```
 Converta estas configurações para YAML:
-- Ambiente: produção
-- Versão: 2.1.0
+- Ambiente: produçêo
+- Versêo: 2.1.0
 - Features ativas: A, C
 - Features desativadas: B
 ```
 
 ---
 
-### 12. Comparação Lado a Lado
+### 12. Comparaçêo Lado a Lado
 
 ```
-**Opção A:**
+**Opçêo A:**
 ✅ Vantagem 1
 ✅ Vantagem 2
 ❌ Desvantagem 1
 
-**Opção B:**
+**Opçêo B:**
 ✅ Vantagem 1
 ❌ Desvantagem 1
 ❌ Desvantagem 2
 
-**Recomendação:** [Escolha com justificativa]
+**Recomendaçêo:** [Escolha com justificativa]
 ```
 
 **Exemplo de uso:**
 ```
 Compare banco SQL vs NoSQL para app de e-commerce.
 
-Formato: Vantagens/Desvantagens + Recomendação fundamentada
+Formato: Vantagens/Desvantagens + Recomendaçêo fundamentada
 ```
 
 ---
@@ -529,10 +529,10 @@ Formato: Vantagens/Desvantagens + Recomendação fundamentada
 ### 13. Resposta com Código
 
 ```
-**Explicação:**
+**Explicaçêo:**
 [Texto explicativo]
 
-**Implementação:**
+**Implementaçêo:**
 \`\`\`python
 def exemplo():
     return "código aqui"
@@ -547,11 +547,11 @@ print(resultado)
 
 **Exemplo de uso:**
 ```
-Explique e implemente função para validar CPF em Python.
+Explique e implemente funçêo para validar CPF em Python.
 
 Formato:
-- Explicação breve
-- Código da função
+- Explicaçêo breve
+- Código da funçêo
 - Exemplo de uso
 ```
 
@@ -581,26 +581,26 @@ Formato: Timeline por trimestre com marcos
 
 ---
 
-### 15. Decisão com Pros/Cons/Impacto
+### 15. Decisêo com Pros/Cons/Impacto
 
 ```
-**Decisão:** [Título]
+**Decisêo:** [Título]
 
 **Contexto:**
 [Background em 2-3 frases]
 
 **Opções Consideradas:**
-1. Opção A
-2. Opção B
+1. Opçêo A
+2. Opçêo B
 
 **Análise:**
 
-| Critério | Opção A | Opção B |
+| Critério | Opçêo A | Opçêo B |
 |----------|---------|---------|
 | Custo    | Alto    | Baixo   |
 | Tempo    | Rápido  | Lento   |
 
-**Recomendação:**
+**Recomendaçêo:**
 [Escolha] porque [justificativa]
 
 **Impacto:**
@@ -615,7 +615,7 @@ Precisamos escolher framework frontend: React vs Vue.
 
 Analise por: Curva de aprendizado, Ecossistema, Performance, Comunidade
 
-Formate como Decision Record com contexto, análise tabular, recomendação e impacto.
+Formate como Decision Record com contexto, análise tabular, recomendaçêo e impacto.
 ```
 
 ---
@@ -624,20 +624,20 @@ Formate como Decision Record com contexto, análise tabular, recomendação e im
 
 | Caso de Uso | Formato Recomendado |
 |-------------|---------------------|
-| Extração de dados estruturados | JSON, CSV |
-| Comparação de opções | Tabela Markdown, Pros/Cons |
+| Extraçêo de dados estruturados | JSON, CSV |
+| Comparaçêo de opções | Tabela Markdown, Pros/Cons |
 | Lista de tarefas | Checklist, Lista numerada |
-| Documentação técnica | Markdown com código |
-| Configuração de sistema | YAML, JSON |
-| Análise de decisão | Decision Record |
+| Documentaçêo técnica | Markdown com código |
+| Configuraçêo de sistema | YAML, JSON |
+| Análise de decisêo | Decision Record |
 | Dados relacionais | Tabela Markdown |
 | Hierarquia de dados | JSON aninhado, XML |
 | Timeline de projeto | Roadmap, Checklist temporal |
-| Priorização | Tabela com pontuação |
+| Priorizaçêo | Tabela com pontuaçêo |
 
 ---
 
-## 💡 Dicas Avançadas de Formatação
+## 💡 Dicas Avançadas de Formataçêo
 
 ### Dica 1: Combine Formatos
 
@@ -651,8 +651,8 @@ Formate como Decision Record com contexto, análise tabular, recomendação e im
 | ...     | ...   | ...       |
 
 **Ações Recomendadas:**
-- [ ] Ação 1
-- [ ] Ação 2
+- [ ] Açêo 1
+- [ ] Açêo 2
 
 **JSON para API:**
 {"resumo": "...", "metricas": [...], "acoes": [...]}
@@ -683,7 +683,7 @@ Extraia dados deste email para JSON.
 Exemplo de output esperado:
 {
   "remetente": "joao@empresa.com",
-  "assunto": "Reunião Q1",
+  "assunto": "Reuniêo Q1",
   "data": "2024-03-15",
   "prioridade": "alta"
 }
@@ -694,7 +694,7 @@ Agora extraia de:
 
 ---
 
-## ✅ Checklist de Formatação de Output
+## ✅ Checklist de Formataçêo de Output
 
 Antes de enviar seu prompt:
 
@@ -709,17 +709,17 @@ Antes de enviar seu prompt:
 
 ## 🚀 Exercícios Práticos
 
-### Exercício 1: Transformação de Formato
+### Exercício 1: Transformaçêo de Formato
 
 **Texto de entrada:**
-"Nosso app tem 3 bugs: Login falha (crítico, atribuído para João), botão lento (médio, sem dono), texto cortado (baixo, atribuído para Maria)"
+"Nosso app tem 3 bugs: Login falha (crítico, atribuído para Joêo), botêo lento (médio, sem dono), texto cortado (baixo, atribuído para Maria)"
 
 **Desafio:** Peça este mesmo dado em 3 formatos diferentes:
 1. Tabela Markdown
 2. JSON Array
 3. Checklist categorizado por severidade
 
-Compare qual formato é melhor para cada situação (apresentação, API, gerenciamento de tarefas).
+Compare qual formato é melhor para cada situaçêo (apresentaçêo, API, gerenciamento de tarefas).
 
 ---
 
@@ -733,9 +733,9 @@ Crie um prompt template para sua tarefa mais frequente que:
 
 ---
 
-## Conclusão
+## Conclusêo
 
-Estruturação clara não é apenas "cosmética" - ela fundamentalmente melhora a compreensão do modelo e a qualidade das respostas.
+Estruturaçêo clara nêo é apenas "cosmética" - ela fundamentalmente melhora a compreensêo do modelo e a qualidade das respostas.
 
 **Regra de ouro:** Se SEU prompt é difícil de ler, imagine para o modelo!
 

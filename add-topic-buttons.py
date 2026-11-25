@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Script para adicionar botões de 'Ver Modal' e 'Abrir Página'
-aos tópicos que ainda não os têm nos arquivos HTML
+aos tópicos que ainda nêo os têm nos arquivos HTML
 """
 
 import re
@@ -9,9 +9,9 @@ import os
 
 def add_buttons_to_topic(content):
     """
-    Adiciona os botões aos tópicos que não os possuem
+    Adiciona os botões aos tópicos que nêo os possuem
     """
-    # Padrão para encontrar tópicos sem botões
+    # Padrêo para encontrar tópicos sem botões
     # Procura por topic-explanation que termina sem os botões
     pattern = r'(<div class="topic-explanation[^>]*>.*?<p class="text-sm mt-2"><strong>(?:Exemplo|Por que usar):</strong>.*?</p>)\s*(</div>\s*</li>)'
 
@@ -35,7 +35,7 @@ def add_buttons_to_topic(content):
 
         # Verifica se já tem botões
         if 'ver-detalhes-btn' in before or 'grid grid-cols-2 gap-2' in before:
-            return match.group(0)  # Já tem botões, não altera
+            return match.group(0)  # Já tem botões, nêo altera
 
         # Extrai o data-topic do li pai
         # Procura para trás no conteúdo para achar o data-topic
@@ -49,16 +49,16 @@ def add_buttons_to_topic(content):
             if li_match:
                 topic_id = li_match.group(1)
             else:
-                return match.group(0)  # Não conseguiu encontrar, não altera
+                return match.group(0)  # Nêo conseguiu encontrar, nêo altera
         else:
-            # O match está invertido, então precisamos reverter
+            # O match está invertido, entêo precisamos reverter
             topic_id = topic_match.group(1)[::-1]
 
         # Adiciona os botões
         buttons = buttons_template.format(topic_id=topic_id)
         return before + buttons + '\n' + closing
 
-    # Aplica a substituição
+    # Aplica a substituiçêo
     modified = re.sub(pattern, replace_func, content, flags=re.DOTALL)
     return modified
 
@@ -100,7 +100,7 @@ def process_html_file(filepath):
 
 def main():
     """
-    Função principal
+    Funçêo principal
     """
     html_files = [
         'nivel-iniciante.html',
@@ -115,7 +115,7 @@ def main():
             if process_html_file(html_file):
                 modified_files.append(html_file)
         else:
-            print(f"Arquivo não encontrado: {html_file}")
+            print(f"Arquivo nêo encontrado: {html_file}")
 
     print("\n" + "="*60)
     if modified_files:
@@ -123,7 +123,7 @@ def main():
         for f in modified_files:
             print(f"  - {f}")
     else:
-        print("✓ Nenhuma modificação necessária. Todos os arquivos já estão atualizados!")
+        print("✓ Nenhuma modificaçêo necessária. Todos os arquivos já estêo atualizados!")
 
 if __name__ == '__main__':
     main()

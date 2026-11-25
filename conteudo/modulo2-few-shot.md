@@ -1,11 +1,11 @@
 ## O que é Few-Shot?
 
-Few-shot significa "poucos exemplos". Você mostra 2-5 exemplos do input→output desejado, então dá o input real.
+Few-shot significa "poucos exemplos". Você mostra 2-5 exemplos do input→output desejado, entêo dá o input real.
 
 ### Estrutura
 
 \`\`\`
-[Instrução da tarefa]
+[Instruçêo da tarefa]
 
 Exemplo 1:
 Input: [exemplo 1]
@@ -22,8 +22,8 @@ Output:
 
 ### Por que Few-Shot Funciona?
 
-- **Aprendizado por padrão:** LLMs são excelentes em reconhecer padrões
-- **Clareza por demonstração:** Exemplo vale mais que explicação
+- **Aprendizado por padrêo:** LLMs sêo excelentes em reconhecer padrões
+- **Clareza por demonstraçêo:** Exemplo vale mais que explicaçêo
 - **Controle de formato:** Você define exatamente como quer a resposta
 - **Reduz ambiguidade:** Exemplos resolvem dúvidas
 
@@ -46,7 +46,7 @@ Mostre o processo de pensamento
 
 ---
 
-## One-Shot: A Variação de 1 Exemplo
+## One-Shot: A Variaçêo de 1 Exemplo
 
 **One-shot** é tecnicamente few-shot com apenas **1 exemplo**. Mas merece destaque por ser extremamente comum e eficiente.
 
@@ -57,7 +57,7 @@ Você fornece **exatamente 1 exemplo** antes da tarefa real. É o meio termo ent
 ### Estrutura One-Shot
 
 \`\`\`
-[Instrução da tarefa]
+[Instruçêo da tarefa]
 
 Exemplo:
 Input: [exemplo único]
@@ -73,11 +73,11 @@ Output:
 ### Quando One-Shot é Suficiente?
 
 ✅ **Formato simples e direto**
-- Extração de dados básicos
+- Extraçêo de dados básicos
 - Conversões simples
 - Classificações binárias
 
-✅ **Padrão facilmente reconhecível**
+✅ **Padrêo facilmente reconhecível**
 - O formato é óbvio após 1 exemplo
 - A tarefa tem regras claras
 
@@ -90,20 +90,20 @@ Output:
 
 ---
 
-### Quando NÃO usar One-Shot?
+### Quando NêO usar One-Shot?
 
-❌ **Padrão complexo ou sutil**
+❌ **Padrêo complexo ou sutil**
 → Use 3-5 exemplos (few-shot) para mostrar variações
 
 ❌ **Tarefa com múltiplas regras**
-→ Um exemplo não cobre todos os casos
+→ Um exemplo nêo cobre todos os casos
 
 ❌ **Formato incomum ou específico**
 → Mais exemplos mostram edge cases
 
 ---
 
-## 📊 Comparação: Zero-Shot vs. One-Shot vs. Few-Shot
+## 📊 Comparaçêo: Zero-Shot vs. One-Shot vs. Few-Shot
 
 ### Exemplo: Extrair Nome e Email de Texto
 
@@ -112,13 +112,13 @@ Output:
 \`\`\`
 Extraia nome e email deste texto em formato JSON:
 
-Texto: "João Silva - joao@email.com"
+Texto: "Joêo Silva - joao@email.com"
 \`\`\`
 
 **Resultado provável:**
 \`\`\`json
 {
-  "nome": "João Silva",
+  "nome": "Joêo Silva",
   "email": "joao@email.com"
 }
 \`\`\`
@@ -137,12 +137,12 @@ Texto: "Maria Santos - maria@empresa.com"
 Output: {"nome": "Maria Santos", "email": "maria@empresa.com"}
 
 Agora extraia:
-Texto: "João Silva - joao@email.com"
+Texto: "Joêo Silva - joao@email.com"
 \`\`\`
 
 **Resultado:**
 \`\`\`json
-{"nome": "João Silva", "email": "joao@email.com"}
+{"nome": "Joêo Silva", "email": "joao@email.com"}
 \`\`\`
 
 **Análise:** Formato agora é **exatamente** como você quer. Sem ambiguidade.
@@ -167,21 +167,21 @@ Texto: "Ana (ana.costa@startup.io)"
 Output: {"nome": "Ana", "email": "ana.costa@startup.io"}
 
 Agora extraia:
-Texto: "João Silva - joao@email.com"
+Texto: "Joêo Silva - joao@email.com"
 \`\`\`
 
 **Resultado:**
 \`\`\`json
-{"nome": "João Silva", "email": "joao@email.com"}
+{"nome": "Joêo Silva", "email": "joao@email.com"}
 \`\`\`
 
 **Análise:** Modelo agora sabe lidar com **variações** de formato (|, parênteses, títulos).
 
 ---
 
-## 🎯 Progressão de Aprendizado
+## 🎯 Progressêo de Aprendizado
 
-Use esta progressão conforme a complexidade aumenta:
+Use esta progressêo conforme a complexidade aumenta:
 
 \`\`\`
 Zero-Shot → One-Shot → Few-Shot
@@ -202,7 +202,7 @@ Sempre comece com o mínimo necessário!
 
 ## 💡 Casos de Uso Ideais para One-Shot
 
-### 1. Formatação Simples
+### 1. Formataçêo Simples
 
 \`\`\`
 Converta números para formato brasileiro.
@@ -217,7 +217,7 @@ Input: 9876.43
 
 ---
 
-### 2. Classificação Binária
+### 2. Classificaçêo Binária
 
 \`\`\`
 Classifique o sentimento como positivo ou negativo.
@@ -227,12 +227,12 @@ Review: "Produto excelente, recomendo!"
 Sentimento: positivo
 
 Agora classifique:
-Review: "Pior compra que já fiz, não funciona."
+Review: "Pior compra que já fiz, nêo funciona."
 \`\`\`
 
 ---
 
-### 3. Extração de Campo Único
+### 3. Extraçêo de Campo Único
 
 \`\`\`
 Extraia apenas o valor numérico.
@@ -247,13 +247,13 @@ Texto: "Preço promocional: R$ 89,50"
 
 ---
 
-### 4. Tradução com Estilo Específico
+### 4. Traduçêo com Estilo Específico
 
 \`\`\`
 Traduza para inglês em tom formal corporativo.
 
 Exemplo:
-PT: "Gostaria de marcar uma reunião"
+PT: "Gostaria de marcar uma reuniêo"
 EN: "I would like to schedule a meeting"
 
 Agora traduza:
@@ -264,14 +264,14 @@ PT: "Preciso falar com o gerente"
 
 ## 🔄 One-Shot vs. Few-Shot: Quando Escalar?
 
-### Sinais que One-Shot NÃO está funcionando:
+### Sinais que One-Shot NêO está funcionando:
 
 1. **Inconsistência:** Resultados variam muito entre tentativas
 2. **Edge cases:** Modelo falha em casos atípicos
 3. **Ambiguidade:** Ainda há dúvidas sobre formato/estilo
 4. **Complexidade:** Tarefa tem múltiplas regras
 
-**Solução:** Adicione mais 1-2 exemplos (vire few-shot)
+**Soluçêo:** Adicione mais 1-2 exemplos (vire few-shot)
 
 ---
 
@@ -320,9 +320,9 @@ Use para decidir quantos exemplos fornecer:
 **Use ONE-SHOT se:**
 - [ ] A tarefa é relativamente simples
 - [ ] O formato é direto e óbvio
-- [ ] Zero-shot quase funciona (mas não perfeitamente)
+- [ ] Zero-shot quase funciona (mas nêo perfeitamente)
 - [ ] Você quer economizar tokens
-- [ ] Não há edge cases significativos
+- [ ] Nêo há edge cases significativos
 
 **Escale para FEW-SHOT se:**
 - [ ] One-shot produz resultados inconsistentes
@@ -342,27 +342,27 @@ Use para decidir quantos exemplos fornecer:
 **Passo 1:** Tente zero-shot
 \`\`\`
 Classifique este ticket de suporte:
-"Não consigo fazer login na minha conta"
+"Nêo consigo fazer login na minha conta"
 \`\`\`
 
 **Passo 2:** Adicione 1 exemplo (one-shot)
 \`\`\`
 Exemplo:
 Ticket: "Esqueci minha senha"
-Categoria: Autenticação
+Categoria: Autenticaçêo
 
 Agora classifique:
-"Não consigo fazer login na minha conta"
+"Nêo consigo fazer login na minha conta"
 \`\`\`
 
 **Passo 3:** Adicione mais exemplos (few-shot) se necessário
 \`\`\`
-Exemplo 1: "Esqueci minha senha" → Autenticação
+Exemplo 1: "Esqueci minha senha" → Autenticaçêo
 Exemplo 2: "O app está muito lento" → Performance
 Exemplo 3: "Como exportar relatórios?" → Funcionalidade
 
 Agora classifique:
-"Não consigo fazer login na minha conta"
+"Nêo consigo fazer login na minha conta"
 \`\`\`
 
 **Insight:** Identifique em qual etapa o resultado ficou bom o suficiente. Pare aí!
@@ -375,7 +375,7 @@ Escolha uma tarefa sua e crie 1 exemplo que:
 1. Mostra o formato EXATO que você quer
 2. É representativo da tarefa típica
 3. Elimina ambiguidade sobre estilo/tom
-4. Não é nem trivial demais nem complexo demais
+4. Nêo é nem trivial demais nem complexo demais
 
 **Teste:** O modelo acerta em 8 de 10 tentativas? Se sim, seu one-shot está ótimo!
 

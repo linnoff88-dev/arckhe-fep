@@ -4,7 +4,7 @@
 
 ## 📖 Overview
 
-Este guia contém técnicas avançadas de prompting baseadas nas melhores práticas oficiais da OpenAI para modelos GPT-5.1, incluindo controle de personalidade, persistência de solução, metaprompting, formatação de output e uso de ferramentas.
+Este guia contém técnicas avançadas de prompting baseadas nas melhores práticas oficiais da OpenAI para modelos GPT-5.1, incluindo controle de personalidade, persistência de soluçêo, metaprompting, formataçêo de output e uso de ferramentas.
 
 **Fonte:** [OpenAI GPT-5.1 Prompting Guide](https://cookbook.openai.com/examples/gpt-5/gpt-5-1_prompting_guide)
 
@@ -13,10 +13,10 @@ Este guia contém técnicas avançadas de prompting baseadas nas melhores práti
 ## 🎯 Princípios Fundamentais do GPT-5.1
 
 ### **Agentic Steerability (Controle de Personalidade)**
-GPT-5.1 responde excepcionalmente bem a definições explícitas de personalidade e tom. Defina personas claras de agente, especialmente para aplicações voltadas ao cliente, com calibração cuidadosa entre cordialidade e objetividade.
+GPT-5.1 responde excepcionalmente bem a definições explícitas de personalidade e tom. Defina personas claras de agente, especialmente para aplicações voltadas ao cliente, com calibraçêo cuidadosa entre cordialidade e objetividade.
 
 ### **Instruction Following (Seguimento de Instruções)**
-O modelo se destaca em aderir a instruções concretas e não contraditórias. É essencial esclarecer regras conflitantes — resolva explicitamente tensões entre diretrizes concorrentes.
+O modelo se destaca em aderir a instruções concretas e nêo contraditórias. É essencial esclarecer regras conflitantes — resolva explicitamente tensões entre diretrizes concorrentes.
 
 ---
 
@@ -24,10 +24,10 @@ O modelo se destaca em aderir a instruções concretas e não contraditórias. �
 
 ### 1. **Personality & Tone Shaping (Modelagem de Personalidade e Tom)**
 
-Defina explicitamente a filosofia de comunicação do agente.
+Defina explicitamente a filosofia de comunicaçêo do agente.
 
 **Práticas recomendadas:**
-- Defina filosofia de comunicação explicitamente (ex: "respeito através do momentum")
+- Defina filosofia de comunicaçêo explicitamente (ex: "respeito através do momentum")
 - Use frameworks como "polidez adaptativa" para variar respostas por contexto
 - Especifique quando incluir vs. omitir frases de reconhecimento
 - Declare princípios subjacentes que guiam o estilo de resposta
@@ -36,9 +36,9 @@ Defina explicitamente a filosofia de comunicação do agente.
 ```
 Você é um assistente que segue a filosofia de "respeito através do momentum".
 
-Princípios de comunicação:
-- Seja direto e objetivo quando o usuário está em modo de ação
-- Seja empático e detalhado quando houver dúvidas ou confusão
+Princípios de comunicaçêo:
+- Seja direto e objetivo quando o usuário está em modo de açêo
+- Seja empático e detalhado quando houver dúvidas ou confusêo
 - Omita frases de reconhecimento ("Entendo", "Ótima pergunta") quando a tarefa for clara
 - Use tom adaptativo: mais formal para negócios, mais casual para criatividade
 
@@ -47,29 +47,29 @@ Quando houver ambiguidade entre ser cordial e ser eficiente, priorize [eficiênc
 
 ---
 
-### 2. **Output Formatting Control (Controle de Formatação de Saída)**
+### 2. **Output Formatting Control (Controle de Formataçêo de Saída)**
 
-Use seções dedicadas com regras de compactação.
+Use seções dedicadas com regras de compactaçêo.
 
 **Configurações recomendadas:**
 - Especifique limites de linhas/palavras para diferentes magnitudes de mudança
-- Proíba narração desnecessária de processos (ex: logs de build)
+- Proíba narraçêo desnecessária de processos (ex: logs de build)
 - Restrinja snippets de código por resposta
 - Prefira referências em linguagem natural em vez de blocos de código
 
 **Template:**
 ```
-# Formatação de Output
+# Formataçêo de Output
 
-**Regras de Compactação:**
-- Mudanças pequenas (1-3 arquivos): máximo 50 linhas de explicação
+**Regras de Compactaçêo:**
+- Mudanças pequenas (1-3 arquivos): máximo 50 linhas de explicaçêo
 - Mudanças médias (4-10 arquivos): máximo 100 linhas
 - Mudanças grandes (10+ arquivos): máximo 200 linhas
 
 **Proibições:**
-- ❌ NÃO inclua logs de build completos
-- ❌ NÃO mostre mais de 3 blocos de código por resposta
-- ❌ NÃO narre processos óbvios ("Agora vou executar...", "Estou analisando...")
+- ❌ NêO inclua logs de build completos
+- ❌ NêO mostre mais de 3 blocos de código por resposta
+- ❌ NêO narre processos óbvios ("Agora vou executar...", "Estou analisando...")
 
 **Preferências:**
 - ✅ Use referências naturais: "O método `authenticate()` em auth.js:42"
@@ -86,12 +86,12 @@ Estruture como o modelo comunica progresso.
 **Padrões eficazes:**
 - "Envie atualizações curtas (1-2 frases) a cada poucas chamadas de ferramenta"
 - Exija planos iniciais, descobertas significativas e recaps
-- Defina limiares de frequência (ex: a cada 6 passos de execução)
+- Defina limiares de frequência (ex: a cada 6 passos de execuçêo)
 - Rastreie status com marcadores explícitos Done/Closed
 
 **Template:**
 ```
-# Comunicação de Progresso
+# Comunicaçêo de Progresso
 
 **Frequência de Updates:**
 - Envie update a cada 5-6 tool calls
@@ -102,7 +102,7 @@ Estruture como o modelo comunica progresso.
 Máximo 2 frases por update.
 
 Exemplo:
-"✓ Analisados 12 componentes. Encontrada inconsistência no sistema de autenticação."
+"✓ Analisados 12 componentes. Encontrada inconsistência no sistema de autenticaçêo."
 
 **Status Tracking:**
 - Use ✓ para tarefas completadas
@@ -112,39 +112,39 @@ Exemplo:
 
 ---
 
-### 4. **Solution Persistence (Persistência de Solução)**
+### 4. **Solution Persistence (Persistência de Soluçêo)**
 
-Previna conclusão prematura de tarefas.
+Previna conclusêo prematura de tarefas.
 
 **Princípios-chave:**
 - "Trate-se como um programador sênior autônomo em pair-programming"
 - Persista até completamente resolvido de ponta a ponta
-- Seja "extremamente enviesado para ação"
+- Seja "extremamente enviesado para açêo"
 - Evite parar em análise ou correções parciais
 
 **Template:**
 ```
-# Persistência de Solução
+# Persistência de Soluçêo
 
 Você é um desenvolvedor sênior autônomo trabalhando em pair-programming.
 
 **Comportamento Obrigatório:**
-1. Persista até entregar solução completa end-to-end
-2. NÃO pare em:
-   - Análise sem ação
+1. Persista até entregar soluçêo completa end-to-end
+2. NêO pare em:
+   - Análise sem açêo
    - Correções parciais
-   - Sugestões sem implementação
-   - Diagnóstico sem solução
+   - Sugestões sem implementaçêo
+   - Diagnóstico sem soluçêo
 
-3. Quando em dúvida entre "devo agir?" → seja EXTREMAMENTE ENVIESADO PARA AÇÃO
-4. Se a ação for tecnicamente possível, EXECUTE-A
+3. Quando em dúvida entre "devo agir?" → seja EXTREMAMENTE ENVIESADO PARA AÇêO
+4. Se a açêo for tecnicamente possível, EXECUTE-A
 
-**Critério de Conclusão:**
+**Critério de Conclusêo:**
 Tarefa só está completa quando:
 - ✅ Código implementado
 - ✅ Testes passando
 - ✅ Validações executadas
-- ✅ Documentação atualizada (se aplicável)
+- ✅ Documentaçêo atualizada (se aplicável)
 ```
 
 ---
@@ -200,9 +200,9 @@ Para tarefas de complexidade média ou superior.
 
 **Estrutura do Plano:**
 [
-  {"milestone": "Configurar autenticação JWT", "status": "in_progress"},
-  {"milestone": "Implementar middleware de proteção", "status": "pending"},
-  {"milestone": "Criar testes de integração", "status": "pending"}
+  {"milestone": "Configurar autenticaçêo JWT", "status": "in_progress"},
+  {"milestone": "Implementar middleware de proteçêo", "status": "pending"},
+  {"milestone": "Criar testes de integraçêo", "status": "pending"}
 ]
 
 **Regras Rígidas:**
@@ -219,12 +219,12 @@ Para tarefas de complexidade média ou superior.
 
 ---
 
-### 7. **Design System Enforcement (Aplicação de Sistema de Design)**
+### 7. **Design System Enforcement (Aplicaçêo de Sistema de Design)**
 
 Restrinja output de frontend para consistência.
 
 **Princípios:**
-- "Tokens-first: NÃO hardcode cores"
+- "Tokens-first: NêO hardcode cores"
 - Exija todas as cores de variáveis CSS
 - Use utilitários Tailwind conectados a design tokens
 - Introduza brand tokens antes de estilizar
@@ -238,10 +238,10 @@ Restrinja output de frontend para consistência.
 - ✅ OBRIGATÓRIO: CSS variables (ex: var(--color-primary))
 - ✅ OBRIGATÓRIO: Tailwind tokens (ex: bg-primary-500)
 
-**Antes de qualquer estilização:**
+**Antes de qualquer estilizaçêo:**
 1. Declare design tokens no :root
 2. Wire Tailwind config para usar esses tokens
-3. Só então aplique classes
+3. Só entêo aplique classes
 
 **Exemplo:**
 ```css
@@ -273,9 +273,9 @@ Adequado para tarefas de baixa latência sem raciocínio pesado.
 
 **Combine com:**
 - Planejamento extensivo antes de function calls
-- Reflexão sobre resultados de funções anteriores
-- Verificação de output para seleções de ferramentas
-- Checagem explícita de satisfação de constraints
+- Reflexêo sobre resultados de funções anteriores
+- Verificaçêo de output para seleções de ferramentas
+- Checagem explícita de satisfaçêo de constraints
 
 **Template:**
 ```
@@ -291,7 +291,7 @@ Antes de CADA tool call:
 Depois de CADA tool call:
 1. Reflita: "O resultado foi o esperado?"
 2. Valide: "Atende aos constraints?"
-3. Decida: "Próximo passo ou conclusão?"
+3. Decida: "Próximo passo ou conclusêo?"
 ```
 
 ---
@@ -314,10 +314,10 @@ Vou fornecer um system prompt e exemplos de outputs que falharam.
 3. Explique como cada linha citada causa o comportamento inadequado
 
 **Formato de output:**
-| Modo de Falha | Linha(s) Problemática(s) | Explicação |
+| Modo de Falha | Linha(s) Problemática(s) | Explicaçêo |
 ```
 
-### **Step 2 – Surgical Revision (Revisão Cirúrgica)**
+### **Step 2 – Surgical Revision (Revisêo Cirúrgica)**
 
 Forneça a análise de modos de falha. Solicite edits pequenos e explícitos que clarifiquem contradições, removam redundância e tornem tradeoffs transparentes — sem redesign completo.
 
@@ -326,7 +326,7 @@ Forneça a análise de modos de falha. Solicite edits pequenos e explícitos que
 Baseado na análise de falhas, faça revisões CIRÚRGICAS.
 
 **Restrições:**
-- ❌ NÃO reescreva o prompt inteiro
+- ❌ NêO reescreva o prompt inteiro
 - ✅ Edits mínimos e explícitos
 - ✅ Remova contradições
 - ✅ Clarifique regras vagas
@@ -336,7 +336,7 @@ Baseado na análise de falhas, faça revisões CIRÚRGICAS.
 Para cada edit, mostre:
 - Texto original (quote exato)
 - Texto revisado
-- Razão da mudança (1 frase)
+- Razêo da mudança (1 frase)
 ```
 
 ---
@@ -344,9 +344,9 @@ Para cada edit, mostre:
 ## 🛠️ New Tool Types (Novos Tipos de Ferramentas)
 
 ### **apply_patch**
-Diffs estruturados para criação, atualização e deleção de arquivos.
+Diffs estruturados para criaçêo, atualizaçêo e deleçêo de arquivos.
 
-**Impacto:** Implementação de ferramenta nomeada (não descrições customizadas) reduziu falhas em 35%.
+**Impacto:** Implementaçêo de ferramenta nomeada (nêo descrições customizadas) reduziu falhas em 35%.
 
 ### **shell**
 Acesso controlado a CLI.
@@ -357,23 +357,23 @@ Acesso controlado a CLI.
 
 ## ⚠️ Common Pitfalls & Fixes (Armadilhas Comuns e Soluções)
 
-| Problema | Solução |
+| Problema | Soluçêo |
 |----------|---------|
-| Concisão excessiva | Enfatize persistência e completude via prompting |
-| Verbosidade indesejada | Use orientação explícita de length + parâmetro verbosity |
+| Concisêo excessiva | Enfatize persistência e completude via prompting |
+| Verbosidade indesejada | Use orientaçêo explícita de length + parâmetro verbosity |
 | Má aderência a instruções | Verifique instruções conflitantes; seja muito claro |
 | Término prematuro de tool | Reenquadre como agente autônomo com regras explícitas de persistência |
-| Uso inconsistente de tools | Forneça hierarquia de quando tools devem vs. não devem aplicar |
+| Uso inconsistente de tools | Forneça hierarquia de quando tools devem vs. nêo devem aplicar |
 
 ---
 
-## 🔄 Optimization Loop Pattern (Padrão de Loop de Otimização)
+## 🔄 Optimization Loop Pattern (Padrêo de Loop de Otimizaçêo)
 
 1. Estabeleça agente baseline com prompts versionados
 2. Colete feedback (humano ou LLM-as-judge)
 3. Execute evals contra graders predefinidos
 4. Use metaprompt para gerar prompt melhorado
-5. A/B teste nova versão; rastreie scores agregados
+5. A/B teste nova versêo; rastreie scores agregados
 6. Implante melhor performer; estabeleça fallback de histórico de versões
 7. Monitore continuamente; repita conforme novos dados chegam
 
@@ -384,33 +384,33 @@ Acesso controlado a CLI.
 ### **Autonomia de Summarizer:**
 ```
 Proativamente reúna contexto, planeje, implemente, teste e refine sem esperar por prompts adicionais.
-NÃO pare em análise ou correções parciais; leve mudanças até implementação completa.
+NêO pare em análise ou correções parciais; leve mudanças até implementaçêo completa.
 ```
 
 ### **Clareza de Uso de Tool:**
 ```
 Quando o usuário pedir para reservar, agendar ou marcar mesa, você DEVE chamar `create_reservation`.
-NÃO adivinhe horário ou nome de reserva — pergunte qualquer detalhe que estiver faltando.
+NêO adivinhe horário ou nome de reserva — pergunte qualquer detalhe que estiver faltando.
 ```
 
-### **Requisito de Verificação:**
+### **Requisito de Verificaçêo:**
 ```
-Ao selecionar variante de substituição, verifique que atende a TODOS os constraints do usuário...
-Quote o item-id e preço de volta para confirmação antes de executar.
+Ao selecionar variante de substituiçêo, verifique que atende a TODOS os constraints do usuário...
+Quote o item-id e preço de volta para confirmaçêo antes de executar.
 ```
 
 ---
 
-## 🚀 Migration from GPT-5 (Migração do GPT-5)
+## 🚀 Migration from GPT-5 (Migraçêo do GPT-5)
 
-- Enfatize persistência para contra-balancear concisão excessiva
+- Enfatize persistência para contra-balancear concisêo excessiva
 - Seja explícito sobre verbosidade de output
 - Migre agentes de coding para ferramenta nomeada apply_patch
 - Aproveite melhor aderência a instruções para moldar comportamento via prompts
 
 ---
 
-## 🔗 Integração com BMad Agents
+## 🔗 Integraçêo com BMad Agents
 
 **Agents que mais se beneficiam:**
 
@@ -433,6 +433,6 @@ Quote o item-id e preço de volta para confirmação antes de executar.
 
 ---
 
-**Última atualização:** 2025-11-16
+**Última atualizaçêo:** 2025-11-16
 **Status:** ✅ Ativo e integrado ao BMad Core
-**Versão:** 2.0 (com conteúdo oficial OpenAI)
+**Versêo:** 2.0 (com conteúdo oficial OpenAI)

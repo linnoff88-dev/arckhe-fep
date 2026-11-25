@@ -2,7 +2,7 @@
 
 ## O Que É
 
-Tool Design e Function Calling é a técnica de permitir que LLMs chamem funções externas ou ferramentas programáticas para executar ações além de geração de texto. O modelo identifica quando precisa usar uma ferramenta, escolhe qual usar, gera os parâmetros corretos e interpreta os resultados.
+Tool Design e Function Calling é a técnica de permitir que LLMs chamem funções externas ou ferramentas programáticas para executar ações além de geraçêo de texto. O modelo identifica quando precisa usar uma ferramenta, escolhe qual usar, gera os parâmetros corretos e interpreta os resultados.
 
 Essencialmente, transforma LLMs de text-only em agentes capazes de interagir com APIs, databases, calculadoras, search engines e qualquer sistema programático.
 
@@ -10,9 +10,9 @@ Essencialmente, transforma LLMs de text-only em agentes capazes de interagir com
 
 **Benefícios:**
 - **Ações no Mundo Real**: Enviar emails, criar tickets, fazer reservas
-- **Dados Atualizados**: Buscar informação em tempo real via APIs
-- **Computação Precisa**: Cálculos matemáticos, processamento de dados
-- **Integração de Sistemas**: Conectar LLM a software existente
+- **Dados Atualizados**: Buscar informaçêo em tempo real via APIs
+- **Computaçêo Precisa**: Cálculos matemáticos, processamento de dados
+- **Integraçêo de Sistemas**: Conectar LLM a software existente
 - **Extensibilidade**: Adicionar novas capacidades sem retreinar modelo
 
 **Quando usar:**
@@ -27,18 +27,18 @@ Essencialmente, transforma LLMs de text-only em agentes capazes de interagir com
 ### Function Calling Flow
 
 ```
-User: "Qual a previsão do tempo em São Paulo amanhã?"
+User: "Qual a previsêo do tempo em Sêo Paulo amanhê?"
     ↓
 LLM Reasoning: "Preciso de dados em tempo real, vou usar weather_api"
     ↓
-Function Call: get_weather(location="São Paulo", date="tomorrow")
+Function Call: get_weather(location="Sêo Paulo", date="tomorrow")
     ↓
 Execute Function → Return: {"temp": 25, "condition": "sunny"}
     ↓
-LLM: "Amanhã em São Paulo estará ensolarado com 25°C"
+LLM: "Amanhê em Sêo Paulo estará ensolarado com 25°C"
 ```
 
-## Implementação - OpenAI Function Calling
+## Implementaçêo - OpenAI Function Calling
 
 ```python
 from openai import OpenAI
@@ -108,7 +108,7 @@ if message.tool_calls:
     print(final_response.choices[0].message.content)
 ```
 
-## Implementação - Anthropic Tool Use
+## Implementaçêo - Anthropic Tool Use
 
 ```python
 from anthropic import Anthropic
@@ -418,4 +418,4 @@ def delete_draft_order(order_id: int):
 
 ---
 
-**Resumo**: Tool Design transforma LLMs em agentes acionáveis. Designs de tool claros, seguros e bem documentados são cruciais para agents confiáveis em produção.
+**Resumo**: Tool Design transforma LLMs em agentes acionáveis. Designs de tool claros, seguros e bem documentados sêo cruciais para agents confiáveis em produçêo.

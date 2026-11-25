@@ -9,20 +9,20 @@ Isso permite que você faça perguntas sobre imagens, analise gráficos, extraia
 ## Por Que Usar
 
 **Benefícios:**
-- **Análise Visual Automatizada**: OCR, descrição de imagens, análise de gráficos
+- **Análise Visual Automatizada**: OCR, descriçêo de imagens, análise de gráficos
 - **Experiências Ricas**: Combinar contexto visual + textual para melhor entendimento
-- **Automação de Processos**: Processar documentos escaneados, faturas, formulários
+- **Automaçêo de Processos**: Processar documentos escaneados, faturas, formulários
 - **Acessibilidade**: Gerar descrições de imagens para deficientes visuais
-- **Quality Control**: Análise visual de produtos, inspeção de defeitos
-- **Education**: Resolver problemas matemáticos escritos à mão, explicar diagramas
+- **Quality Control**: Análise visual de produtos, inspeçêo de defeitos
+- **Education**: Resolver problemas matemáticos escritos à mêo, explicar diagramas
 
 **Quando usar:**
-- Processar documentos não-digitais (PDFs escaneados, fotos de docs)
+- Processar documentos nêo-digitais (PDFs escaneados, fotos de docs)
 - Análise de imagens (médicas, satélite, produtos)
 - Extrair dados de gráficos, charts, infográficos
 - Content moderation visual
 - UI/UX review e feedback
-- Verificação de identidade (KYC)
+- Verificaçêo de identidade (KYC)
 
 ## Como Funciona
 
@@ -56,7 +56,7 @@ prompt = [
 
 ## Exemplos Práticos
 
-### Exemplo 1: OCR de Documento com Estruturação
+### Exemplo 1: OCR de Documento com Estruturaçêo
 
 ```python
 import base64
@@ -115,7 +115,7 @@ Analise este gráfico e responda:
 1. Qual foi a tendência geral de vendas ao longo do ano?
 2. Em qual trimestre houve o maior crescimento percentual?
 3. Identifique qualquer anomalia ou outlier
-4. Qual a projeção para o próximo trimestre baseado na tendência?
+4. Qual a projeçêo para o próximo trimestre baseado na tendência?
 
 Seja específico com números que conseguir extrair do gráfico.
 """
@@ -130,7 +130,7 @@ Seja específico com números que conseguir extrair do gráfico.
 Avalie esta interface sob perspectiva de UX:
 
 1. **Hierarquia Visual**:
-   - Elementos principais estão em destaque?
+   - Elementos principais estêo em destaque?
    - Contraste é adequado?
 
 2. **Acessibilidade**:
@@ -150,19 +150,19 @@ Para cada ponto, cite especificamente onde na interface você vê o problema.
 """
 ```
 
-### Exemplo 4: Análise Médica (Disclaimer: não substitui profissional)
+### Exemplo 4: Análise Médica (Disclaimer: nêo substitui profissional)
 
 ```python
 """
 [Imagem de raio-X]
 
 IMPORTANTE: Esta é uma análise preliminar para fins educacionais.
-NÃO substitui avaliação médica profissional.
+NêO substitui avaliaçêo médica profissional.
 
 Com essa ressalva, analise esta imagem e:
 1. Identifique estruturas anatômicas visíveis
 2. Aponte qualquer anormalidade óbvia
-3. Sugira próximos passos de investigação se houver achados
+3. Sugira próximos passos de investigaçêo se houver achados
 4. Indique nível de urgência aparente (baixo/médio/alto)
 
 Sempre qualifique sua resposta com nível de confiança.
@@ -191,7 +191,7 @@ Qual você recomendaria para:
 - Usuário focado em durabilidade?
 - Usuário com budget limitado?
 
-Justifique cada recomendação com observações visuais específicas.
+Justifique cada recomendaçêo com observações visuais específicas.
 """
 ```
 
@@ -199,23 +199,23 @@ Justifique cada recomendação com observações visuais específicas.
 
 - **Finance**: Processar cheques, faturas, extratos bancários escaneados
 - **Healthcare**: Análise preliminar de imagens médicas, OCR de prescrições
-- **E-commerce**: Análise de qualidade de fotos de produtos, detecção de defeitos
-- **Real Estate**: Avaliação de imóveis a partir de fotos, identificação de problemas
+- **E-commerce**: Análise de qualidade de fotos de produtos, detecçêo de defeitos
+- **Real Estate**: Avaliaçêo de imóveis a partir de fotos, identificaçêo de problemas
 - **Education**: Resolver problemas matemáticos escritos, corrigir redações
 - **Legal**: Análise de documentos assinados, contratos escaneados
 - **Retail**: Planogram compliance, shelf auditing via foto
 
 ## Dicas Práticas
 
-1. **Qualidade da Imagem**: Alta resolução melhora resultados, mas cuidado com limites de tamanho
+1. **Qualidade da Imagem**: Alta resoluçêo melhora resultados, mas cuidado com limites de tamanho
 
 2. **Instruções Específicas**: Diga exatamente o que procurar na imagem
    ```
    ❌ "Descreva a imagem"
-   ✅ "Identifique todos os números visíveis na imagem e sua localização"
+   ✅ "Identifique todos os números visíveis na imagem e sua localizaçêo"
    ```
 
-3. **Região de Interesse**: Se a imagem é grande, indique onde focar
+3. **Regiêo de Interesse**: Se a imagem é grande, indique onde focar
    ```
    "Foque no canto superior direito do documento, onde está o carimbo"
    ```
@@ -225,7 +225,7 @@ Justifique cada recomendação com observações visuais específicas.
    "Retorne os dados extraídos em formato JSON válido"
    ```
 
-5. **Validação**: Cross-check outputs multimodais quando possível
+5. **Validaçêo**: Cross-check outputs multimodais quando possível
    ```python
    # Processar mesma imagem 2x e comparar resultados
    result1 = analyze_image(img)
@@ -248,28 +248,28 @@ Justifique cada recomendação com observações visuais específicas.
 ### ❌ Erro 1: Imagem Muito Pequena/Pixelada
 OCR e análise detalhada falham.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Mínimo 1000x1000px para OCR
-- Se imagem é pequena, avise o modelo: "Imagem de baixa resolução, faça seu melhor"
+- Se imagem é pequena, avise o modelo: "Imagem de baixa resoluçêo, faça seu melhor"
 
 ### ❌ Erro 2: Perguntas Ambíguas
-"O que você vê?" retorna descrição genérica inútil.
+"O que você vê?" retorna descriçêo genérica inútil.
 
-### ✅ Solução
-Seja específico: "Quantas pessoas estão na sala? Liste cor da roupa de cada uma."
+### ✅ Soluçêo
+Seja específico: "Quantas pessoas estêo na sala? Liste cor da roupa de cada uma."
 
 ### ❌ Erro 3: Confiar Cegamente em OCR
 Texto extraído pode ter erros, especialmente com handwriting.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Peça ao modelo indicar nível de confiança
 - Valide campos críticos manualmente
 - Use checksums quando disponível (ex: dígito verificador de CPF)
 
-### ❌ Erro 4: Não Considerar Privacidade
+### ❌ Erro 4: Nêo Considerar Privacidade
 Enviar imagens sensíveis sem cuidado.
 
-### ✅ Solução
+### ✅ Soluçêo
 - Redact informações sensíveis antes de enviar
 - Use models on-premises para dados críticos
 - Verifique data retention policies do provider
@@ -277,11 +277,11 @@ Enviar imagens sensíveis sem cuidado.
 ## Recursos Adicionais
 
 - **Claude Vision Examples**: Cookbook oficial da Anthropic
-- **OpenAI Vision Guide**: Documentação GPT-4V
+- **OpenAI Vision Guide**: Documentaçêo GPT-4V
 - **Roboflow**: Dataset e tools para computer vision + LLM
-- **LlamaIndex Multimodal**: Integração de imagens em RAG
+- **LlamaIndex Multimodal**: Integraçêo de imagens em RAG
 - **LangChain ImageLoader**: Utilities para processar imagens
 
 ---
 
-**Resumo**: Multimodal Prompting expande capacidades de LLMs além de texto, permitindo análise visual, OCR, e compreensão integrada de múltiplas fontes de dados. É essencial para automação de processos que envolvem documentos, imagens ou mídia rica.
+**Resumo**: Multimodal Prompting expande capacidades de LLMs além de texto, permitindo análise visual, OCR, e compreensêo integrada de múltiplas fontes de dados. É essencial para automaçêo de processos que envolvem documentos, imagens ou mídia rica.

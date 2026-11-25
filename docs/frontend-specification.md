@@ -1,12 +1,12 @@
 # ⚙️ FEP - Front-End Specification
 
-> **Especificação Técnica de Front-End do projeto FEP (Fundamentos e Engenharia de Prompt)**
+> **Especificaçêo Técnica de Front-End do projeto FEP (Fundamentos e Engenharia de Prompt)**
 
 ---
 
 ## 📋 Índice
 
-1. [Visão Geral](#visão-geral)
+1. [Visêo Geral](#visêo-geral)
 2. [Arquitetura](#arquitetura)
 3. [Stack Tecnológica](#stack-tecnológica)
 4. [Estrutura de Arquivos](#estrutura-de-arquivos)
@@ -22,18 +22,18 @@
 
 ---
 
-## 🎯 Visão Geral
+## 🎯 Visêo Geral
 
 ### Propósito
 
 O FEP (Fundamentos e Engenharia de Prompt) é uma plataforma educacional estática que oferece um curso completo e gratuito de Engenharia de Prompt, estruturado em três níveis de aprendizado.
 
-### Tipo de Aplicação
+### Tipo de Aplicaçêo
 
 **Static Website / SPA Hybrid**
 - Páginas HTML estáticas com conteúdo dinâmico carregado via JavaScript
 - Sem backend (conteúdo em arquivos Markdown e JavaScript)
-- Renderização client-side
+- Renderizaçêo client-side
 
 ### Tecnologia Principal
 
@@ -58,12 +58,12 @@ O FEP (Fundamentos e Engenharia de Prompt) é uma plataforma educacional estáti
 ```
 [Markdown Files] → [Parser (remark/unified)] → [JavaScript Data Objects]
                                                         ↓
-                                            [Renderização Dinâmica]
+                                            [Renderizaçêo Dinâmica]
                                                         ↓
                                                    [DOM/HTML]
 ```
 
-### Padrão de Renderização
+### Padrêo de Renderizaçêo
 
 1. **Páginas Estáticas**: `index.html`, `nivel-*.html`, `exercicios.html`, etc.
 2. **Conteúdo Dinâmico**: Módulos carregados de arquivos `.md` via JavaScript
@@ -76,7 +76,7 @@ O FEP (Fundamentos e Engenharia de Prompt) é uma plataforma educacional estáti
 
 ### Core Technologies
 
-| Tecnologia | Versão | Uso |
+| Tecnologia | Versêo | Uso |
 |------------|--------|-----|
 | **HTML5** | - | Estrutura semântica |
 | **CSS3** | - | Estilos customizados |
@@ -90,7 +90,7 @@ O FEP (Fundamentos e Engenharia de Prompt) é uma plataforma educacional estáti
 
 1. **Tailwind CSS**
    - **Source**: CDN (`https://cdn.tailwindcss.com`)
-   - **Purpose**: Utility classes para estilização rápida
+   - **Purpose**: Utility classes para estilizaçêo rápida
    - **Configuration**: Via `tailwind.config` inline (se necessário)
 
 2. **Google Fonts - Inter**
@@ -159,16 +159,16 @@ FEP/
 │   ├── ...
 │   └── modulo8-etica-seguranca.md
 │
-├── docs/                       # Documentação do projeto
+├── docs/                       # Documentaçêo do projeto
 │   ├── prd.md
 │   ├── architecture.md
 │   ├── style-guide.md
 │   └── frontend-specification.md
 │
-├── .bmad-core/                 # Configuração BMad
+├── .bmad-core/                 # Configuraçêo BMad
 ├── node_modules/               # Dependências npm
-├── package.json                # Configuração npm
-└── README.md                   # Documentação principal
+├── package.json                # Configuraçêo npm
+└── README.md                   # Documentaçêo principal
 ```
 
 ### Arquivos HTML Principais
@@ -266,7 +266,7 @@ FEP/
   <div class="text-6xl">[Emoji]</div>
   <h3>[Título]</h3>
   <div class="badge-[nivel]">[Horas]</div>
-  <p>[Descrição]</p>
+  <p>[Descriçêo]</p>
   <ul>[Tópicos]</ul>
   <a href="nivel-[nome].html" class="btn-[nivel]">CTA</a>
 </div>
@@ -274,7 +274,7 @@ FEP/
 
 **Estados**:
 - Default
-- Hover (elevação + sombra)
+- Hover (elevaçêo + sombra)
 - Focus (outline)
 
 ---
@@ -283,14 +283,14 @@ FEP/
 
 **Arquivo**: `nivel-*.html`
 
-**Renderização**: Dinâmica via JavaScript
+**Renderizaçêo**: Dinâmica via JavaScript
 
 **Estrutura**:
 ```html
 <div class="module-card border-2 border-[nivel]-200">
   <span class="badge-[nivel]">[Nível]</span>
   <h3>[Título do Módulo]</h3>
-  <p>[Descrição breve]</p>
+  <p>[Descriçêo breve]</p>
 
   <!-- Lista de tópicos -->
   <ul id="modulo-N-topicos">
@@ -300,20 +300,20 @@ FEP/
         <button class="btn-modal">📖 Ver em Modal</button>
         <a href="topico-detalhes.html?id=X" class="btn-page">📄 Abrir Página</a>
       </div>
-      <div class="topic-explanation hidden">[Explicação]</div>
+      <div class="topic-explanation hidden">[Explicaçêo]</div>
     </li>
   </ul>
 
-  <!-- Botão expandir (se > 5 tópicos) -->
+  <!-- Botêo expandir (se > 5 tópicos) -->
   <button class="expand-topics">Ver todos os tópicos (N) ▼</button>
 </div>
 ```
 
 **Funcionalidades**:
-1. **Botão Modal**: Abre conteúdo em modal overlay
-2. **Botão Página**: Navega para página dedicada
+1. **Botêo Modal**: Abre conteúdo em modal overlay
+2. **Botêo Página**: Navega para página dedicada
 3. **Expand/Collapse**: Mostra/oculta tópicos extras
-4. **Explicação Toggle**: Toggle inline de explicação breve
+4. **Explicaçêo Toggle**: Toggle inline de explicaçêo breve
 
 ---
 
@@ -337,13 +337,13 @@ FEP/
 ```
 
 **Funcionalidades**:
-- Abrir modal via botão "📖 Ver em Modal"
+- Abrir modal via botêo "📖 Ver em Modal"
 - Fechar via:
-  - Botão × (close)
+  - Botêo × (close)
   - Clique fora do modal (overlay)
   - Tecla ESC
 - Scroll interno
-- Renderização de Markdown → HTML
+- Renderizaçêo de Markdown → HTML
 
 **JavaScript**:
 ```javascript
@@ -366,8 +366,8 @@ function abrirModalTopico(topicoId) {
 - Query param `id` identifica o tópico
 - JavaScript carrega dados de `topicos-data.js`
 - Breadcrumb dinâmico
-- Renderização de Markdown
-- Botões de navegação (anterior/próximo)
+- Renderizaçêo de Markdown
+- Botões de navegaçêo (anterior/próximo)
 
 ---
 
@@ -433,7 +433,7 @@ const promptsData = [
 </nav>
 ```
 
-**Geração Dinâmica**: Via JavaScript baseado na página atual
+**Geraçêo Dinâmica**: Via JavaScript baseado na página atual
 
 ---
 
@@ -503,13 +503,13 @@ const topicosData = {
     titulo: "Fundamentos de LLMs",
     nivel: "iniciante",
     modulo: 1,
-    descricao: "Descrição breve do módulo",
+    descricao: "Descriçêo breve do módulo",
     duracao: "4-5 horas",
     topicos: [
       {
-        nome: "O que são LLMs",
-        explicacao: "Breve explicação inline",
-        conteudo: "# O que são LLMs\n\n[Conteúdo Markdown completo]"
+        nome: "O que sêo LLMs",
+        explicacao: "Breve explicaçêo inline",
+        conteudo: "# O que sêo LLMs\n\n[Conteúdo Markdown completo]"
       },
       // ...
     ]
@@ -610,7 +610,7 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
 
 5. **Keyboard Navigation**
    - ESC: Fecha menu mobile e modais
-   - Tab: Navegação por foco
+   - Tab: Navegaçêo por foco
 
 6. **External Links**
    - Adiciona `target="_blank"` e `rel="noopener"`
@@ -637,13 +637,13 @@ localStorage.setItem('visitedModules', JSON.stringify(['modulo1', 'modulo2']));
    ```
 
 2. **Fechar Modal**
-   - Botão ×
+   - Botêo ×
    - Clique no overlay
    - Tecla ESC
 
 3. **Renderizar Markdown**
-   - Opção 1: Library (marked.js, remarkable.js)
-   - Opção 2: Pré-processado em HTML
+   - Opçêo 1: Library (marked.js, remarkable.js)
+   - Opçêo 2: Pré-processado em HTML
 
 4. **Toggle Explicações**
    ```javascript
@@ -783,7 +783,7 @@ document.addEventListener('click', (e) => {
 ### Otimizações Implementadas
 
 1. **CSS**
-   - Tailwind via CDN (produção deve usar build)
+   - Tailwind via CDN (produçêo deve usar build)
    - Custom CSS minificado
    - Critical CSS inline (futuro)
 
@@ -806,7 +806,7 @@ document.addEventListener('click', (e) => {
    - Respeita `prefers-reduced-motion`
 
 6. **LocalStorage**
-   - Dados pequenos (IDs, não conteúdo completo)
+   - Dados pequenos (IDs, nêo conteúdo completo)
    - Evita re-fetch desnecessário
 
 ### Métricas Alvo
@@ -823,14 +823,14 @@ document.addEventListener('click', (e) => {
 - [ ] Build do Tailwind (apenas classes usadas)
 - [ ] Service Worker para cache
 - [ ] Code splitting (lazy load de módulos)
-- [ ] Pré-renderização de páginas críticas
+- [ ] Pré-renderizaçêo de páginas críticas
 - [ ] Bundler (Webpack, Vite, Parcel)
 
 ---
 
 ## 🔍 SEO e Meta Tags
 
-### Meta Tags Padrão
+### Meta Tags Padrêo
 
 ```html
 <head>
@@ -913,7 +913,7 @@ Sitemap: https://[dominio].com/sitemap.xml
 
 ## ♿ Acessibilidade
 
-### Padrão
+### Padrêo
 
 **WCAG 2.1 Level AA**
 
@@ -930,7 +930,7 @@ Sitemap: https://[dominio].com/sitemap.xml
    ```
 
 3. **Keyboard Navigation**
-   - Tab: Navegação sequencial
+   - Tab: Navegaçêo sequencial
    - Enter/Space: Ativar botões
    - ESC: Fechar modais/menu
 
@@ -979,16 +979,16 @@ Sitemap: https://[dominio].com/sitemap.xml
 
 **Local Server**:
 ```bash
-# Opção 1: Python
+# Opçêo 1: Python
 python -m http.server 8000
 
-# Opção 2: Node.js (http-server)
+# Opçêo 2: Node.js (http-server)
 npx http-server
 
-# Opção 3: VS Code Live Server
+# Opçêo 3: VS Code Live Server
 ```
 
-### Build Process (Recomendado para Produção)
+### Build Process (Recomendado para Produçêo)
 
 **Etapas sugeridas**:
 
@@ -1085,14 +1085,14 @@ jobs:
 ### Médio Prazo
 
 - [ ] **Search**: Busca global por módulos/tópicos
-- [ ] **Certificates**: Gerar certificados de conclusão
+- [ ] **Certificates**: Gerar certificados de conclusêo
 - [ ] **Progress Dashboard**: Página dedicada ao progresso do usuário
-- [ ] **Exercises**: Sistema interativo de exercícios com validação
+- [ ] **Exercises**: Sistema interativo de exercícios com validaçêo
 - [ ] **Comments**: Sistema de comentários (Disqus ou similar)
 
 ### Longo Prazo
 
-- [ ] **Backend**: API para autenticação, progresso, certificados
+- [ ] **Backend**: API para autenticaçêo, progresso, certificados
 - [ ] **CMS**: Painel admin para editar conteúdo sem tocar código
 - [ ] **Mobile App**: PWA ou React Native
 - [ ] **AI Tutor**: Chatbot integrado para tirar dúvidas
@@ -1102,7 +1102,7 @@ jobs:
 
 ## 📚 Referências Técnicas
 
-### Documentação
+### Documentaçêo
 
 - **Tailwind CSS**: https://tailwindcss.com/docs
 - **MDN Web Docs**: https://developer.mozilla.org
@@ -1119,13 +1119,13 @@ jobs:
 
 ## 📝 Changelog
 
-| Versão | Data | Alterações |
+| Versêo | Data | Alterações |
 |--------|------|------------|
-| 1.0 | 2025-11-04 | Versão inicial da especificação |
+| 1.0 | 2025-11-04 | Versêo inicial da especificaçêo |
 
 ---
 
-**Última atualização**: 2025-11-04
-**Versão**: 1.0
+**Última atualizaçêo**: 2025-11-04
+**Versêo**: 1.0
 **Autor**: FEP Team
 **Revisores**: Sally (UX Expert)

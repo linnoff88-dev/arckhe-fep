@@ -2,12 +2,12 @@
 
 ## O Que É
 
-Sistemas Multi-Agente são arquiteturas onde múltiplos agentes de IA (cada um potencialmente com Claude ou outros LLMs) trabalham juntos para resolver problemas complexos. Cada agente tem responsabilidades específicas, habilidades especializadas e pode se comunicar com outros agentes para completar tarefas maiores.
+Sistemas Multi-Agente sêo arquiteturas onde múltiplos agentes de IA (cada um potencialmente com Claude ou outros LLMs) trabalham juntos para resolver problemas complexos. Cada agente tem responsabilidades específicas, habilidades especializadas e pode se comunicar com outros agentes para completar tarefas maiores.
 
 **Componentes principais:**
 - **Agentes especializados**: Cada um focado em um domínio ou tarefa
-- **Orquestração**: Sistema que coordena os agentes
-- **Comunicação inter-agentes**: Protocolo de troca de mensagens
+- **Orquestraçêo**: Sistema que coordena os agentes
+- **Comunicaçêo inter-agentes**: Protocolo de troca de mensagens
 - **Estado compartilhado**: Memória ou contexto compartilhado entre agentes
 
 **Analogia:** É como uma equipe de desenvolvimento onde há front-end devs, back-end devs, QA, DevOps - cada um especializado, mas colaborando no mesmo projeto.
@@ -16,23 +16,23 @@ Sistemas Multi-Agente são arquiteturas onde múltiplos agentes de IA (cada um p
 
 ### Vantagens sobre Agente Único
 
-1. **Especialização**
+1. **Especializaçêo**
    - Cada agente é expert em seu domínio
-   - Prompts otimizados por função
+   - Prompts otimizados por funçêo
    - Menos ambiguidade no role
 
 2. **Escalabilidade**
    - Processamento paralelo de tarefas
-   - Adição modular de capacidades
+   - Adiçêo modular de capacidades
    - Isolamento de falhas
 
 3. **Manutenibilidade**
-   - Agentes independentes são mais fáceis de testar
+   - Agentes independentes sêo mais fáceis de testar
    - Updates isolados sem afetar o sistema todo
    - Debug mais simples
 
 4. **Complexidade Gerenciável**
-   - Decomposição natural de problemas grandes
+   - Decomposiçêo natural de problemas grandes
    - Cada agente tem contexto menor e focado
    - Reduz hallucinations por over-loading
 
@@ -40,13 +40,13 @@ Sistemas Multi-Agente são arquiteturas onde múltiplos agentes de IA (cada um p
 
 **✅ Use Multi-Agente quando:**
 - Tarefa envolve múltiplos domínios de expertise
-- Processamento paralelo pode acelerar execução
-- Subtarefas são naturalmente independentes
-- Precisão requer validação cruzada
+- Processamento paralelo pode acelerar execuçêo
+- Subtarefas sêo naturalmente independentes
+- Precisêo requer validaçêo cruzada
 
 **❌ Use Agente Único quando:**
 - Tarefa é simples e unidimensional
-- Overhead de coordenação não vale a pena
+- Overhead de coordenaçêo nêo vale a pena
 - Latência total é crítica
 - Budget de custos é muito limitado
 
@@ -66,7 +66,7 @@ Sistemas Multi-Agente são arquiteturas onde múltiplos agentes de IA (cada um p
 Research   Code      QA/Test
 ```
 
-**Implementação:**
+**Implementaçêo:**
 ```python
 class SupervisorAgent:
     def __init__(self):
@@ -99,7 +99,7 @@ class SupervisorAgent:
             model="claude-opus-4-20250514",
             max_tokens=2000,
             system="""Você é o supervisor de uma equipe de agentes.
-            Analise a tarefa do usuário e crie um plano de execução.
+            Analise a tarefa do usuário e crie um plano de execuçêo.
             Retorne JSON com subtarefas para cada agente.""",
             messages=[{
                 "role": "user",
@@ -144,7 +144,7 @@ class ExtractorAgent:
         )
 ```
 
-#### 3. **Arquitetura de Debate/Validação**
+#### 3. **Arquitetura de Debate/Validaçêo**
 
 ```
     [User Input]
@@ -255,7 +255,7 @@ class CodeReviewSystem:
             performance_report = performance_future.result()
             style_report = style_future.result()
 
-        # Consolidação
+        # Consolidaçêo
         final_report = self.consolidator.consolidate({
             "security": security_report,
             "performance": performance_report,
@@ -283,7 +283,7 @@ class CustomerSupportSystem:
         self.technical_agent = TechnicalAgent()
         self.sales_agent = SalesAgent()
 
-        # Agente de escalação
+        # Agente de escalaçêo
         self.escalation_agent = EscalationAgent()
 
     def handle_ticket(self, customer_message):
@@ -300,7 +300,7 @@ class CustomerSupportSystem:
         else:
             response = self.escalation_agent.handle(customer_message)
 
-        # 3. Validação de qualidade
+        # 3. Validaçêo de qualidade
         if not self.quality_check(response):
             response = self.escalation_agent.handle(
                 customer_message,
@@ -338,7 +338,7 @@ class ResearchSystem:
         # 1. Busca em múltiplas fontes
         results = self.searcher.search_multiple_sources(question)
 
-        # 2. Validação cruzada (3 agentes validam independentemente)
+        # 2. Validaçêo cruzada (3 agentes validam independentemente)
         validations = []
         for validator in self.validators:
             validation = validator.validate(results)
@@ -357,7 +357,7 @@ class ResearchSystem:
 
     def get_consensus(self, validations):
         """Retorna apenas dados validados por maioria (2 de 3)"""
-        # Implementação de voting/consenso
+        # Implementaçêo de voting/consenso
         ...
 ```
 
@@ -373,7 +373,7 @@ class ResearchSystem:
 
 **Fluxo:**
 ```
-User: "Criar feature de autenticação OAuth"
+User: "Criar feature de autenticaçêo OAuth"
   ↓
 Supervisor analisa e delega:
   → Backend Agent: cria endpoints /auth/login, /auth/callback
@@ -381,7 +381,7 @@ Supervisor analisa e delega:
   → DevOps Agent: configura secrets no ambiente
   → QA Agent: testa fluxo completo
   ↓
-Supervisor valida integração e retorna resultado
+Supervisor valida integraçêo e retorna resultado
 ```
 
 ### 2. **Sistema de Due Diligence Financeira**
@@ -434,7 +434,7 @@ class BaseAgent:
 
 class SpecializedAgent(BaseAgent):
     def process(self, input):
-        # Especialização específica
+        # Especializaçêo específica
         ...
 
 # L - Liskov Substitution
@@ -452,7 +452,7 @@ class AnalysisInterface:
 # D - Dependency Inversion
 class Orchestrator:
     def __init__(self, agents: List[AgentInterface]):
-        self.agents = agents  # Depende de abstração, não implementação
+        self.agents = agents  # Depende de abstraçêo, nêo implementaçêo
 ```
 
 ### 2. **Gerenciamento de Estado Compartilhado**
@@ -510,7 +510,7 @@ class RobustOrchestrator:
         return context.final_output
 ```
 
-### 4. **Otimização de Custos**
+### 4. **Otimizaçêo de Custos**
 
 ```python
 # Use modelos diferentes por agente conforme necessidade
@@ -549,7 +549,7 @@ class OverComplexSystem:
         ...
 ```
 
-### ✅ Solução: Start Simple
+### ✅ Soluçêo: Start Simple
 
 ```python
 # Comece com 1 agente
@@ -557,12 +557,12 @@ def format_text(text):
     return single_agent.format(text)
 
 # Adicione agentes apenas quando:
-# 1. Há claro benefício (especialização, paralelismo)
+# 1. Há claro benefício (especializaçêo, paralelismo)
 # 2. Complexidade justifica overhead
 # 3. Métricas provam melhoria
 ```
 
-### ❌ Erro 2: Comunicação Ineficiente
+### ❌ Erro 2: Comunicaçêo Ineficiente
 
 **Problema:**
 ```python
@@ -576,7 +576,7 @@ def agent_b(full_context):  # 10k tokens de novo
 # Total: 20k tokens quando podia ser 12k
 ```
 
-### ✅ Solução: Contexto Incremental
+### ✅ Soluçêo: Contexto Incremental
 
 ```python
 # Passe apenas o necessário
@@ -584,7 +584,7 @@ def agent_a(task):
     response = client.messages.create(
         messages=[{"role": "user", "content": task}]
     )
-    return response.summary  # Apenas resultado, não todo contexto
+    return response.summary  # Apenas resultado, nêo todo contexto
 
 def agent_b(task, agent_a_result):
     response = client.messages.create(
@@ -595,22 +595,22 @@ def agent_b(task, agent_a_result):
     )
 ```
 
-### ❌ Erro 3: Falta de Orquestração
+### ❌ Erro 3: Falta de Orquestraçêo
 
 **Problema:**
 ```python
-# Agentes não sabem quando parar ou quem falar
+# Agentes nêo sabem quando parar ou quem falar
 agent_a.run()
 agent_b.run()  # Pode rodar desnecessariamente
 agent_c.run()  # Pode duplicar trabalho de agent_a
 ```
 
-### ✅ Solução: Orquestrador Explícito
+### ✅ Soluçêo: Orquestrador Explícito
 
 ```python
 class Orchestrator:
     def run(self, task):
-        # Decisão centralizada
+        # Decisêo centralizada
         if self.requires_research(task):
             research = self.research_agent.run(task)
         else:
@@ -630,7 +630,7 @@ class Orchestrator:
 ### Frameworks e Bibliotecas
 - **[LangGraph](https://github.com/langchain-ai/langgraph)** - Framework para multi-agent systems
 - **[AutoGen](https://microsoft.github.io/autogen/)** - Microsoft's multi-agent framework
-- **[CrewAI](https://www.crewai.io/)** - Framework focado em colaboração de agentes
+- **[CrewAI](https://www.crewai.io/)** - Framework focado em colaboraçêo de agentes
 
 ### Artigos e Papers
 - [Multi-Agent Systems in LLMs](https://arxiv.org/abs/2308.00352) - Survey acadêmico

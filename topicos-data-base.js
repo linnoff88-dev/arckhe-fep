@@ -2,11 +2,11 @@
 const topicosData = {
     // NÍVEL TÉCNICO - MÓDULO 3
     'decomposicao': {
-        titulo: 'Decomposição de Tarefas',
+        titulo: 'Decomposiçêo de Tarefas',
         nivel: 'Técnico',
         modulo: 3,
         icon: '📋',
-        introducao: `A decomposição de tarefas é uma técnica fundamental de prompt engineering que consiste em quebrar problemas complexos em subtarefas menores, mais específicas e gerenciáveis. Esta abordagem permite que modelos de linguagem processem cada parte com máximo foco e precisão.`,
+        introducao: `A decomposiçêo de tarefas é uma técnica fundamental de prompt engineering que consiste em quebrar problemas complexos em subtarefas menores, mais específicas e gerenciáveis. Esta abordagem permite que modelos de linguagem processem cada parte com máximo foco e precisêo.`,
 
         conteudoCompleto: `
 ## Por que Decompor é Importante?
@@ -15,10 +15,10 @@ Modelos de linguagem, mesmo os mais avançados, têm melhor desempenho quando li
 
 - **Sobrecarga cognitiva do modelo:** Tentando processar muitas informações simultaneamente
 - **Perda de foco:** Aspectos importantes podem ser negligenciados
-- **Resultados superficiais:** Cada parte recebe atenção inadequada
-- **Dificuldade de revisão:** Fica mais difícil identificar onde melhorar
+- **Resultados superficiais:** Cada parte recebe atençêo inadequada
+- **Dificuldade de revisêo:** Fica mais difícil identificar onde melhorar
 
-### Quando Usar Decomposição?
+### Quando Usar Decomposiçêo?
 
 Use esta técnica quando:
 - A tarefa tem múltiplos componentes distintos
@@ -27,24 +27,24 @@ Use esta técnica quando:
 - Você quer poder revisar e ajustar partes específicas
 - A tarefa requer diferentes tipos de raciocínio
 
-## Estratégias de Decomposição
+## Estratégias de Decomposiçêo
 
-### 1. Decomposição Sequencial
+### 1. Decomposiçêo Sequencial
 Divida em etapas que seguem uma ordem lógica:
 \`\`\`
 1. Pesquisar → 2. Analisar → 3. Sintetizar → 4. Apresentar
 \`\`\`
 
-### 2. Decomposição por Aspectos
+### 2. Decomposiçêo por Aspectos
 Separe por dimensões diferentes do problema:
 \`\`\`
 - Aspecto técnico
 - Aspecto financeiro
 - Aspecto de mercado
-- Aspecto de implementação
+- Aspecto de implementaçêo
 \`\`\`
 
-### 3. Decomposição Hierárquica
+### 3. Decomposiçêo Hierárquica
 Divida em níveis de granularidade:
 \`\`\`
 Nível 1: Grande objetivo
@@ -57,18 +57,18 @@ Nível 1: Grande objetivo
 
         exemplos: [
             {
-                titulo: 'Exemplo 1: Criação de Estratégia de Marketing',
+                titulo: 'Exemplo 1: Criaçêo de Estratégia de Marketing',
                 contexto: 'Você precisa criar uma estratégia completa de marketing digital',
-                semDecomposicao: `Prompt ruim (sem decomposição):
-"Crie uma estratégia de marketing digital completa para minha startup de SaaS B2B que vende software de gestão de projetos."
+                semDecomposicao: `Prompt ruim (sem decomposiçêo):
+"Crie uma estratégia de marketing digital completa para minha startup de SaaS B2B que vende software de gestêo de projetos."
 
 Problema: Muito amplo, resultado será superficial em todas as áreas.`,
-                comDecomposicao: `Prompt bom (com decomposição):
+                comDecomposicao: `Prompt bom (com decomposiçêo):
 
 **PROMPT 1 - Análise de Público:**
-Analise o público-alvo para uma startup SaaS B2B de gestão de projetos:
+Analise o público-alvo para uma startup SaaS B2B de gestêo de projetos:
 1. Identifique 3 personas principais (cargo, dores, objetivos)
-2. Para cada persona, liste 5 canais digitais onde estão ativos
+2. Para cada persona, liste 5 canais digitais onde estêo ativos
 3. Identifique padrões de comportamento de compra
 
 **PROMPT 2 - Posicionamento:**
@@ -95,8 +95,8 @@ Estabeleça:
             },
             {
                 titulo: 'Exemplo 2: Análise de Dados',
-                contexto: 'Analisar resultados de pesquisa de satisfação com 500 respostas',
-                semDecomposicao: `"Analise esta pesquisa de satisfação e me dê insights"
+                contexto: 'Analisar resultados de pesquisa de satisfaçêo com 500 respostas',
+                semDecomposicao: `"Analise esta pesquisa de satisfaçêo e me dê insights"
 Resultado: Análise genérica e superficial`,
                 comDecomposicao: `**ETAPA 1 - Limpeza:**
 Identifique e liste:
@@ -104,10 +104,10 @@ Identifique e liste:
 - Padrões suspeitos
 - Dados faltantes significativos
 
-**ETAPA 2 - Segmentação:**
+**ETAPA 2 - Segmentaçêo:**
 Agrupe respondentes por:
 - Perfil demográfico
-- Nível de satisfação (promotores/neutros/detratores)
+- Nível de satisfaçêo (promotores/neutros/detratores)
 - Frequência de uso do produto
 
 **ETAPA 3 - Análise Qualitativa:**
@@ -118,9 +118,9 @@ Para comentários abertos:
 
 **ETAPA 4 - Correlações:**
 Cruze dados para identificar:
-- Quais fatores mais impactam satisfação
-- Perfis com maior/menor satisfação
-- Padrões não óbvios
+- Quais fatores mais impactam satisfaçêo
+- Perfis com maior/menor satisfaçêo
+- Padrões nêo óbvios
 
 **ETAPA 5 - Recomendações:**
 Com base em tudo acima:
@@ -135,17 +135,17 @@ Com base em tudo acima:
             {
                 area: 'Desenvolvimento de Software',
                 aplicacao: 'Planejamento de features complexas',
-                detalhes: 'Decompor em: arquitetura → backend → frontend → testes → documentação'
+                detalhes: 'Decompor em: arquitetura → backend → frontend → testes → documentaçêo'
             },
             {
-                area: 'Criação de Conteúdo',
+                area: 'Criaçêo de Conteúdo',
                 aplicacao: 'Escrever artigo técnico longo',
-                detalhes: 'Decompor em: outline → pesquisa → rascunho de cada seção → revisão → SEO'
+                detalhes: 'Decompor em: outline → pesquisa → rascunho de cada seçêo → revisêo → SEO'
             },
             {
                 area: 'Business Analysis',
                 aplicacao: 'Análise de viabilidade de novo produto',
-                detalhes: 'Decompor em: mercado → técnico → financeiro → riscos → recomendação'
+                detalhes: 'Decompor em: mercado → técnico → financeiro → riscos → recomendaçêo'
             }
         ],
 
@@ -153,9 +153,9 @@ Com base em tudo acima:
             '✓ Comece identificando os "blocos principais" do problema',
             '✓ Cada subtarefa deve ter um objetivo claro e mensurável',
             '✓ Mantenha contexto entre etapas (cole resultados anteriores)',
-            '✓ Não exagere: 3-5 etapas é geralmente ideal',
+            '✓ Nêo exagere: 3-5 etapas é geralmente ideal',
             '✓ Documente o output de cada etapa para referência futura',
-            '✓ Permita iteração: você pode voltar e refinar uma etapa específica'
+            '✓ Permita iteraçêo: você pode voltar e refinar uma etapa específica'
         ],
 
         errosComuns: [
@@ -166,11 +166,11 @@ Com base em tudo acima:
             },
             {
                 erro: 'Perder o fio da meada',
-                exemplo: 'Etapas desconexas que não se integram',
-                solucao: 'Sempre tenha clara a visão do todo e como as partes se conectam'
+                exemplo: 'Etapas desconexas que nêo se integram',
+                solucao: 'Sempre tenha clara a visêo do todo e como as partes se conectam'
             },
             {
-                erro: 'Não transferir contexto',
+                erro: 'Nêo transferir contexto',
                 exemplo: 'Cada prompt começa do zero',
                 solucao: 'Cole resultados relevantes de etapas anteriores'
             }
@@ -179,11 +179,11 @@ Com base em tudo acima:
         recursosAdicionais: [
             '📖 Leia sobre "Divide and Conquer" em algoritmos',
             '🎓 Estude metodologias ágeis (quebrar em sprints/stories)',
-            '🔗 Explore "prompt chaining" para automação da decomposição'
+            '🔗 Explore "prompt chaining" para automaçêo da decomposiçêo'
         ]
     },
 
-    // Adicione mais tópicos aqui seguindo o mesmo padrão
+    // Adicione mais tópicos aqui seguindo o mesmo padrêo
     'chaining': {
         titulo: 'Prompt Chaining',
         nivel: 'Técnico',
@@ -194,17 +194,17 @@ Com base em tudo acima:
         conteudoCompleto: `
 ## O que é Prompt Chaining?
 
-Imagine uma linha de montagem: cada estação realiza uma tarefa específica e passa o produto para a próxima. Prompt chaining funciona da mesma forma com LLMs.
+Imagine uma linha de montagem: cada estaçêo realiza uma tarefa específica e passa o produto para a próxima. Prompt chaining funciona da mesma forma com LLMs.
 
 ### Componentes do Chain
 
-1. **Prompt Inicial:** Coleta ou gera informação base
+1. **Prompt Inicial:** Coleta ou gera informaçêo base
 2. **Prompts Intermediários:** Processam, refinam, expandem
 3. **Prompt Final:** Sintetiza em formato desejado
 
-### Diferença vs Decomposição Simples
+### Diferença vs Decomposiçêo Simples
 
-**Decomposição:** Você executa cada etapa manualmente
+**Decomposiçêo:** Você executa cada etapa manualmente
 **Chaining:** Pode ser automatizado (via API) - o sistema passa outputs automaticamente
 
 ## Tipos de Chains
@@ -225,16 +225,16 @@ A →      → D → Resultado
 
 ### 3. Chain com Loops
 \`\`\`
-A → B → C → [Validação] → Se OK: D, Se não: volta para B
+A → B → C → [Validaçêo] → Se OK: D, Se nêo: volta para B
 \`\`\`
 `,
 
         exemplos: [
             {
-                titulo: 'Chain para Criação de Conteúdo',
+                titulo: 'Chain para Criaçêo de Conteúdo',
                 contexto: 'Criar post de blog otimizado para SEO',
                 chainCompleto: `**PROMPT 1 - Pesquisa de Keywords:**
-Input: Tópico "automação de marketing"
+Input: Tópico "automaçêo de marketing"
 Output: Lista de 10 keywords + volume de busca + dificuldade
 
 **PROMPT 2 - Outline:**
@@ -245,14 +245,14 @@ Output: Outline com H1, H2s, H3s incluindo keywords estrategicamente
 Input: Outline do Prompt 2
 Output: Texto completo seguindo outline
 
-**PROMPT 4 - Otimização SEO:**
+**PROMPT 4 - Otimizaçêo SEO:**
 Input: Texto do Prompt 3
 Output: Texto otimizado (densidade de keywords, meta description, alt texts)
 
-**PROMPT 5 - Edição Final:**
+**PROMPT 5 - Ediçêo Final:**
 Input: Texto otimizado do Prompt 4
-Output: Versão polida, corrigida, com CTAs`,
-                beneficio: 'Cada etapa foca em um aspecto. O resultado final é muito superior a um prompt único "escreva um post sobre automação de marketing".'
+Output: Versêo polida, corrigida, com CTAs`,
+                beneficio: 'Cada etapa foca em um aspecto. O resultado final é muito superior a um prompt único "escreva um post sobre automaçêo de marketing".'
             }
         ],
 
@@ -280,7 +280,7 @@ Output: Versão polida, corrigida, com CTAs`,
         errosComuns: [
             {
                 erro: 'Chain muito longo',
-                exemplo: '10+ etapas com muita informação',
+                exemplo: '10+ etapas com muita informaçêo',
                 solucao: 'Mantenha chains com 3-5 etapas. Se precisar mais, crie sub-chains'
             }
         ],
@@ -288,7 +288,7 @@ Output: Versão polida, corrigida, com CTAs`,
         recursosAdicionais: [
             '🔗 LangChain: Framework para chains complexos',
             '📖 Explore "Sequential Chains" vs "Map-Reduce Chains"',
-            '🎓 Estude "Prompt Pipelines" em produção'
+            '🎓 Estude "Prompt Pipelines" em produçêo'
         ]
     },
 
@@ -297,7 +297,7 @@ Output: Versão polida, corrigida, com CTAs`,
         nivel: 'Técnico',
         modulo: 3,
         icon: '🚫',
-        introducao: `Instruções negativas são diretrizes explícitas que especificam o que o modelo NÃO deve fazer. Esta técnica é crucial para evitar comportamentos indesejados e direcionar respostas com maior precisão.`,
+        introducao: `Instruções negativas sêo diretrizes explícitas que especificam o que o modelo NêO deve fazer. Esta técnica é crucial para evitar comportamentos indesejados e direcionar respostas com maior precisêo.`,
 
         conteudoCompleto: `
 ## Por que Usar Instruções Negativas?
@@ -307,45 +307,45 @@ LLMs tendem a seguir padrões comuns de seus dados de treinamento. Às vezes, vo
 ### Benefícios Principais
 
 - **Previne comportamentos indesejados:** Evita que o modelo faça suposições incorretas
-- **Aumenta precisão:** Define limites claros do que é aceitável
-- **Controla tom e estilo:** Elimina elementos que não se encaixam na sua necessidade
-- **Reduz alucinações:** Instrui o modelo a não inventar informações
+- **Aumenta precisêo:** Define limites claros do que é aceitável
+- **Controla tom e estilo:** Elimina elementos que nêo se encaixam na sua necessidade
+- **Reduz alucinações:** Instrui o modelo a nêo inventar informações
 
 ## Tipos de Instruções Negativas
 
 ### 1. Restrições de Conteúdo
 Especifique que tipo de conteúdo evitar:
-- NÃO use jargão técnico
-- NÃO inclua opiniões pessoais
-- NÃO invente estatísticas ou dados
+- NêO use jargêo técnico
+- NêO inclua opiniões pessoais
+- NêO invente estatísticas ou dados
 
 ### 2. Restrições de Formato
-Controle como a informação é apresentada:
-- NÃO use bullet points
-- NÃO crie múltiplas seções
-- NÃO inclua código
+Controle como a informaçêo é apresentada:
+- NêO use bullet points
+- NêO crie múltiplas seções
+- NêO inclua código
 
 ### 3. Restrições de Comportamento
 Direcione como o modelo deve agir:
-- NÃO assuma informações não fornecidas
-- NÃO seja excessivamente formal
-- NÃO repita informações
+- NêO assuma informações nêo fornecidas
+- NêO seja excessivamente formal
+- NêO repita informações
 `,
 
         exemplos: [
             {
-                titulo: 'Exemplo 1: Explicação Técnica Acessível',
+                titulo: 'Exemplo 1: Explicaçêo Técnica Acessível',
                 contexto: 'Explicar conceito técnico para público leigo',
                 semDecomposicao: `Sem negativas:
 "Explique o que é blockchain."
 
-Resultado: Texto cheio de jargão técnico (hash, node, consensus, etc.)`,
+Resultado: Texto cheio de jargêo técnico (hash, node, consensus, etc.)`,
                 comDecomposicao: `Com negativas:
 "Explique o que é blockchain para alguém sem background técnico.
 
-NÃO use:
-- Jargão técnico (hash, node, consensus, etc.)
-- Termos em inglês sem tradução
+NêO use:
+- Jargêo técnico (hash, node, consensus, etc.)
+- Termos em inglês sem traduçêo
 - Analogias muito complexas
 
 FAÇA:
@@ -353,30 +353,30 @@ FAÇA:
 - Explique com exemplos concretos
 - Mantenha linguagem simples"
 
-Resultado: Explicação clara e acessível usando analogias como "caderno compartilhado" em vez de termos técnicos.`,
+Resultado: Explicaçêo clara e acessível usando analogias como "caderno compartilhado" em vez de termos técnicos.`,
                 resultado: 'Texto muito mais acessível e compreensível para o público-alvo.'
             },
             {
                 titulo: 'Exemplo 2: Relatório Factual',
-                contexto: 'Análise de dados sem especulação',
+                contexto: 'Análise de dados sem especulaçêo',
                 semDecomposicao: `"Analise estes dados de vendas e dê insights"
 
 Problema: Modelo pode especular sobre causas sem evidência`,
                 comDecomposicao: `"Analise estes dados de vendas [dados aqui].
 
-IMPORTANTE - NÃO faça:
+IMPORTANTE - NêO faça:
 ❌ Especular sobre causas sem evidência nos dados
 ❌ Fazer previsões sem base estatística
-❌ Inventar dados ou percentuais não presentes
+❌ Inventar dados ou percentuais nêo presentes
 ❌ Dar recomendações sem embasamento
 
 FAÇA apenas:
 ✅ Descrever padrões observáveis nos dados
 ✅ Citar números e percentuais exatos
 ✅ Apontar correlações evidentes
-✅ Indicar quando dados são insuficientes para conclusão"
+✅ Indicar quando dados sêo insuficientes para conclusêo"
 
-Resultado: Análise puramente factual, sem especulação.`,
+Resultado: Análise puramente factual, sem especulaçêo.`,
                 resultado: 'Relatório preciso e confiável, baseado apenas em evidências.'
             }
         ],
@@ -385,42 +385,42 @@ Resultado: Análise puramente factual, sem especulação.`,
             {
                 area: 'Conteúdo Educacional',
                 aplicacao: 'Material didático',
-                detalhes: 'NÃO usar exemplos controversos, NÃO assumir conhecimento prévio'
+                detalhes: 'NêO usar exemplos controversos, NêO assumir conhecimento prévio'
             },
             {
                 area: 'Atendimento ao Cliente',
                 aplicacao: 'Respostas de suporte',
-                detalhes: 'NÃO fazer promessas, NÃO especular sobre timelines, NÃO usar linguagem técnica'
+                detalhes: 'NêO fazer promessas, NêO especular sobre timelines, NêO usar linguagem técnica'
             },
             {
                 area: 'Análise de Dados',
                 aplicacao: 'Reports executivos',
-                detalhes: 'NÃO inventar dados, NÃO especular causas, NÃO usar jargão estatístico complexo'
+                detalhes: 'NêO inventar dados, NêO especular causas, NêO usar jargêo estatístico complexo'
             }
         ],
 
         dicasPraticas: [
-            '✓ Seja específico nas negativas: em vez de "não seja técnico", diga "não use termos como API, endpoint, payload"',
-            '✓ Combine positivas e negativas: diga o que fazer E o que não fazer',
+            '✓ Seja específico nas negativas: em vez de "nêo seja técnico", diga "nêo use termos como API, endpoint, payload"',
+            '✓ Combine positivas e negativas: diga o que fazer E o que nêo fazer',
             '✓ Use negativas para quebrar padrões comuns do modelo',
             '✓ Priorize as 2-3 restrições mais importantes',
-            '✓ Teste: às vezes "faça X" funciona melhor que "não faça Y"'
+            '✓ Teste: às vezes "faça X" funciona melhor que "nêo faça Y"'
         ],
 
         errosComuns: [
             {
                 erro: 'Negativas vagas',
-                exemplo: '"Não seja chato" ou "Não exagere"',
-                solucao: 'Seja específico: "NÃO use parágrafos com mais de 4 linhas" ou "NÃO repita a mesma informação"'
+                exemplo: '"Nêo seja chato" ou "Nêo exagere"',
+                solucao: 'Seja específico: "NêO use parágrafos com mais de 4 linhas" ou "NêO repita a mesma informaçêo"'
             },
             {
                 erro: 'Muitas negativas',
-                exemplo: 'Lista de 15 coisas para não fazer',
+                exemplo: 'Lista de 15 coisas para nêo fazer',
                 solucao: 'Foque nas 3-5 restrições mais críticas'
             },
             {
                 erro: 'Negativas contraditórias',
-                exemplo: '"Seja detalhado" + "NÃO seja verboso"',
+                exemplo: '"Seja detalhado" + "NêO seja verboso"',
                 solucao: 'Alinhe instruções positivas e negativas'
             }
         ],
@@ -437,7 +437,7 @@ Resultado: Análise puramente factual, sem especulação.`,
         nivel: 'Técnico',
         modulo: 3,
         icon: '🎚️',
-        introducao: `O ajuste de parâmetros permite controlar o comportamento do modelo além do texto do prompt. Temperature, top-p, max tokens e outros parâmetros oferecem fine-tuning entre criatividade e precisão.`,
+        introducao: `O ajuste de parâmetros permite controlar o comportamento do modelo além do texto do prompt. Temperature, top-p, max tokens e outros parâmetros oferecem fine-tuning entre criatividade e precisêo.`,
 
         conteudoCompleto: `
 ## Parâmetros Principais
@@ -457,7 +457,7 @@ Controla aleatoriedade/criatividade nas respostas.
 **Temperature Alta (0.8 - 1.0+):**
 - Respostas mais criativas e variadas
 - Maior diversidade de vocabulário
-- Ideal para: brainstorming, escrita criativa, geração de ideias
+- Ideal para: brainstorming, escrita criativa, geraçêo de ideias
 
 ### 2. Top-P (Nucleus Sampling) (0.0 - 1.0)
 Controla a diversidade de tokens considerados.
@@ -481,17 +481,17 @@ Limita o tamanho da resposta.
 - Respostas longas: 1000+ tokens
 
 ### 4. Presence Penalty (-2.0 - 2.0)
-Penaliza repetição de tópicos já mencionados.
+Penaliza repetiçêo de tópicos já mencionados.
 
 **Positivo (0.1 - 1.0):**
 - Encoraja diversidade de tópicos
 - Reduz repetições temáticas
 
 ### 5. Frequency Penalty (-2.0 - 2.0)
-Penaliza repetição de tokens específicos.
+Penaliza repetiçêo de tokens específicos.
 
 **Positivo (0.1 - 1.0):**
-- Reduz repetição de palavras
+- Reduz repetiçêo de palavras
 - Aumenta variedade vocabular
 `,
 
@@ -500,7 +500,7 @@ Penaliza repetição de tokens específicos.
                 titulo: 'Exemplo 1: Análise de Dados vs. Brainstorming',
                 contexto: 'Diferentes tasks requerem diferentes parâmetros',
                 semDecomposicao: `Usar mesmos parâmetros para tudo:
-Temperature: 0.7 (padrão)
+Temperature: 0.7 (padrêo)
 
 Problema: Análise de dados fica inconsistente, brainstorming fica genérico`,
                 comDecomposicao: `**Task 1: Análise de Dados de Vendas**
@@ -527,8 +527,8 @@ Resultado: Ideias criativas, diversas, inesperadas.`,
 
         casosDeUso: [
             {
-                area: 'Código e Programação',
-                aplicacao: 'Geração de código',
+                area: 'Código e Programaçêo',
+                aplicacao: 'Geraçêo de código',
                 detalhes: 'Temperature: 0.1-0.2 para código correto e determinístico'
             },
             {
@@ -537,18 +537,18 @@ Resultado: Ideias criativas, diversas, inesperadas.`,
                 detalhes: 'Temperature: 0.8-1.0 para criatividade e originalidade'
             },
             {
-                area: 'Sumarização',
+                area: 'Sumarizaçêo',
                 aplicacao: 'Resumos de documentos',
                 detalhes: 'Temperature: 0.3, Max Tokens ajustado ao tamanho desejado'
             }
         ],
 
         dicasPraticas: [
-            '✓ Comece com valores padrão e ajuste iterativamente',
-            '✓ Para produção, use temperature baixa (<0.3) para consistência',
+            '✓ Comece com valores padrêo e ajuste iterativamente',
+            '✓ Para produçêo, use temperature baixa (<0.3) para consistência',
             '✓ Documente os parâmetros que funcionam para cada tipo de task',
             '✓ Teste A/B: mesma prompt, parâmetros diferentes',
-            '✓ Lembre: parâmetros não substituem um prompt bem escrito',
+            '✓ Lembre: parâmetros nêo substituem um prompt bem escrito',
             '✓ Max tokens deve ter margem: se precisa 100 tokens, configure 150'
         ],
 
@@ -556,7 +556,7 @@ Resultado: Ideias criativas, diversas, inesperadas.`,
             {
                 erro: 'Temperature muito alta para tarefas factuais',
                 exemplo: 'Temperature 0.9 para análise de dados',
-                solucao: 'Use 0.1-0.3 para tarefas que exigem precisão'
+                solucao: 'Use 0.1-0.3 para tarefas que exigem precisêo'
             },
             {
                 erro: 'Ajustar múltiplos parâmetros simultaneamente',
@@ -571,7 +571,7 @@ Resultado: Ideias criativas, diversas, inesperadas.`,
         ],
 
         recursosAdicionais: [
-            '📖 Leia documentação da API do modelo que você usa',
+            '📖 Leia documentaçêo da API do modelo que você usa',
             '🧪 Crie um "parameter playground" para experimentar',
             '📊 Mantenha log de parâmetros x resultados para referência'
         ]
@@ -644,7 +644,7 @@ Assistant: Here is the answer in English:
             {
                 titulo: 'Exemplo 1: Forçar Formato JSON',
                 contexto: 'Garantir que resposta seja sempre JSON válido',
-                semDecomposicao: `User: Extraia nome, idade e cidade deste texto: "João tem 30 anos e mora em São Paulo"
+                semDecomposicao: `User: Extraia nome, idade e cidade deste texto: "Joêo tem 30 anos e mora em Sêo Paulo"
 
 Problema: Modelo pode responder em texto livre, dificultando parsing`,
-                comDecomposicao: `User: Extraia nome, idade e cidade deste texto: "João tem 30 anos e mora em São Paulo". Retorne em JSON.
+                comDecomposicao: `User: Extraia nome, idade e cidade deste texto: "Joêo tem 30 anos e mora em Sêo Paulo". Retorne em JSON.

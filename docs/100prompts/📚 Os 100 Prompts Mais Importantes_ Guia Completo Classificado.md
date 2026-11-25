@@ -6,7 +6,7 @@
 
 ## 🎯 Sobre Este Documento
 
-Este guia apresenta os **100 prompts mais importantes** extraídos e sintetizados dos materiais fornecidos (159 tópicos analisados, 1.576.042 caracteres processados), organizados por categorias com explicação detalhada da lógica e estrutura de cada um.
+Este guia apresenta os **100 prompts mais importantes** extraídos e sintetizados dos materiais fornecidos (159 tópicos analisados, 1.576.042 caracteres processados), organizados por categorias com explicaçêo detalhada da lógica e estrutura de cada um.
 
 **Fonte:** Análise completa dos métodos avançados de Prompt Engineering
 
@@ -15,11 +15,11 @@ Este guia apresenta os **100 prompts mais importantes** extraídos e sintetizado
 ## 📊 Índice de Categorias
 
 1. [Métodos Fundamentais](#categoria-1-métodos-fundamentais) (Prompts 1-15)
-2. [Criação de Conteúdo](#categoria-2-criação-de-conteúdo) (Prompts 16-30)
+2. [Criaçêo de Conteúdo](#categoria-2-criaçêo-de-conteúdo) (Prompts 16-30)
 3. [Marketing e Vendas](#categoria-3-marketing-e-vendas) (Prompts 31-45)
 4. [Análise e Pesquisa](#categoria-4-análise-e-pesquisa) (Prompts 46-55)
-5. [Comunicação Profissional](#categoria-5-comunicação-profissional) (Prompts 56-65)
-6. [Educação e Aprendizado](#categoria-6-educação-e-aprendizado) (Prompts 66-75)
+5. [Comunicaçêo Profissional](#categoria-5-comunicaçêo-profissional) (Prompts 56-65)
+6. [Educaçêo e Aprendizado](#categoria-6-educaçêo-e-aprendizado) (Prompts 66-75)
 7. [Criatividade e Brainstorming](#categoria-7-criatividade-e-brainstorming) (Prompts 76-85)
 8. [Técnicas Avançadas](#categoria-8-técnicas-avançadas) (Prompts 86-100)
 
@@ -27,7 +27,7 @@ Este guia apresenta os **100 prompts mais importantes** extraídos e sintetizado
 
 ## CATEGORIA 1: Métodos Fundamentais
 
-### Prompt 1: Método da Decomposição (Deconstruction Method)
+### Prompt 1: Método da Decomposiçêo (Deconstruction Method)
 
 **Lógica:** Dividir uma tarefa complexa em subtarefas menores e gerenciáveis, processando cada uma separadamente.
 
@@ -49,15 +49,15 @@ Tarefa principal: Criar uma estratégia de marketing digital completa
 
 Decomponha esta tarefa nas seguintes etapas:
 1. Análise do público-alvo (demografia, interesses, dores)
-2. Definição de canais de comunicação mais efetivos
-3. Criação de calendário de conteúdo mensal
-4. Definição de métricas de sucesso e KPIs
+2. Definiçêo de canais de comunicaçêo mais efetivos
+3. Criaçêo de calendário de conteúdo mensal
+4. Definiçêo de métricas de sucesso e KPIs
 
 Execute cada etapa separadamente, fornecendo análise detalhada 
 para cada uma.
 ```
 
-**Por que funciona:** Evita sobrecarga cognitiva do modelo, permite foco específico em cada aspecto, facilita revisão e ajustes.
+**Por que funciona:** Evita sobrecarga cognitiva do modelo, permite foco específico em cada aspecto, facilita revisêo e ajustes.
 
 ---
 
@@ -68,7 +68,7 @@ para cada uma.
 **Estrutura:**
 ```
 CAMADA 1 - Papel:
-Você é [definição de papel/especialidade]
+Você é [definiçêo de papel/especialidade]
 
 CAMADA 2 - Contexto:
 [Informações de background relevantes]
@@ -77,8 +77,8 @@ CAMADA 3 - Tarefa:
 [O que você quer que seja feito]
 
 CAMADA 4 - Restrições:
-- [Restrição 1]
-- [Restrição 2]
+- [Restriçêo 1]
+- [Restriçêo 2]
 
 CAMADA 5 - Formato:
 [Como você quer a saída]
@@ -90,33 +90,33 @@ CAMADA 1 - Papel:
 Você é um copywriter especializado em e-commerce de moda
 
 CAMADA 2 - Contexto:
-Estamos lançando uma nova coleção de verão para público 
+Estamos lançando uma nova coleçêo de verêo para público 
 feminino 25-40 anos, estilo casual-chic
 
 CAMADA 3 - Tarefa:
-Escreva uma descrição de produto para um vestido midi floral
+Escreva uma descriçêo de produto para um vestido midi floral
 
 CAMADA 4 - Restrições:
 - Máximo 150 palavras
 - Tom: sofisticado mas acessível
-- Incluir benefícios (não apenas características)
+- Incluir benefícios (nêo apenas características)
 - Evitar clichês de moda
 
 CAMADA 5 - Formato:
 Parágrafo único, fluido, com call-to-action sutil no final
 ```
 
-**Por que funciona:** Cada camada adiciona precisão sem confundir o modelo, permite ajustes granulares, estrutura clara facilita replicação.
+**Por que funciona:** Cada camada adiciona precisêo sem confundir o modelo, permite ajustes granulares, estrutura clara facilita replicaçêo.
 
 ---
 
-### Prompt 3: Método Tell and Show (Demonstração)
+### Prompt 3: Método Tell and Show (Demonstraçêo)
 
 **Lógica:** Combinar instruções explícitas com exemplos concretos do resultado desejado.
 
 **Estrutura:**
 ```
-INSTRUÇÃO (Tell):
+INSTRUÇêO (Tell):
 [Explique o que você quer]
 
 EXEMPLO (Show):
@@ -128,24 +128,24 @@ AGORA CRIE:
 
 **Exemplo Prático:**
 ```
-INSTRUÇÃO (Tell):
+INSTRUÇêO (Tell):
 Crie títulos de artigos de blog que sejam específicos, 
 prometam valor claro e usem números quando possível.
 
 EXEMPLO (Show):
 ✓ "7 Estratégias Comprovadas para Aumentar Conversões 
    em E-commerce em 30 Dias"
-✓ "Como Reduzir Custos de Aquisição de Clientes em 40%: 
+✓ "Como Reduzir Custos de Aquisiçêo de Clientes em 40%: 
    Guia Prático com Casos Reais"
 ✓ "O Framework Completo de SEO Local: 12 Passos para 
-   Dominar Sua Região"
+   Dominar Sua Regiêo"
 
 AGORA CRIE:
 5 títulos para artigos sobre produtividade para 
 empreendedores digitais
 ```
 
-**Por que funciona:** Exemplos eliminam ambiguidade, modelo aprende o padrão exato, reduz iterações necessárias.
+**Por que funciona:** Exemplos eliminam ambiguidade, modelo aprende o padrêo exato, reduz iterações necessárias.
 
 ---
 
@@ -157,11 +157,11 @@ empreendedores digitais
 ```
 Tarefa: [Objetivo]
 
-EXEMPLO BOM (siga este padrão):
+EXEMPLO BOM (siga este padrêo):
 [Exemplo de qualidade]
 
-EXEMPLO RUIM (evite este padrão):
-[Exemplo do que não fazer]
+EXEMPLO RUIM (evite este padrêo):
+[Exemplo do que nêo fazer]
 
 Agora crie: [Seu pedido específico]
 ```
@@ -170,26 +170,26 @@ Agora crie: [Seu pedido específico]
 ```
 Tarefa: Criar legenda para Instagram de uma cafeteria artesanal
 
-EXEMPLO BOM (siga este padrão):
-"O aroma de café fresco pela manhã tem o poder de transformar 
+EXEMPLO BOM (siga este padrêo):
+"O aroma de café fresco pela manhê tem o poder de transformar 
 um dia comum em algo especial. Cada xícara que preparamos 
-carrega a dedicação de quem escolheu os grãos, torrou com 
-precisão e extraiu com cuidado. Venha sentir a diferença. ☕"
+carrega a dedicaçêo de quem escolheu os grêos, torrou com 
+precisêo e extraiu com cuidado. Venha sentir a diferença. ☕"
 
-EXEMPLO RUIM (evite este padrão):
+EXEMPLO RUIM (evite este padrêo):
 "☕🔥 MELHOR CAFÉ DA CIDADE! 💯 Venha já! #cafe #coffee 
 #cafeteria #bomdia #cafedamanha #instacafe #coffeelovers 
 #coffeetime"
 
 Agora crie: Legenda para post promovendo novo método de 
-extração cold brew
+extraçêo cold brew
 ```
 
 **Por que funciona:** Contraste visual entre bom/ruim é mais efetivo que apenas instruções, modelo entende nuances de qualidade.
 
 ---
 
-### Prompt 5: Método de Importação (Import Method)
+### Prompt 5: Método de Importaçêo (Import Method)
 
 **Lógica:** Referenciar e importar contexto de conversas ou documentos anteriores.
 
@@ -207,17 +207,17 @@ BASEADO NO CONTEXTO ACIMA:
 CONTEXTO IMPORTADO:
 Na nossa última conversa, definimos o público-alvo como:
 - Idade: 28-45 anos
-- Profissão: Empreendedores digitais e freelancers
+- Profissêo: Empreendedores digitais e freelancers
 - Dor principal: Falta de tempo para criar conteúdo consistente
 - Objetivo: Automatizar marketing sem perder autenticidade
 
 BASEADO NO CONTEXTO ACIMA:
 Crie 5 headlines para anúncios no Facebook que falem 
 diretamente com as dores desse público e apresentem nossa 
-ferramenta de automação como solução.
+ferramenta de automaçêo como soluçêo.
 ```
 
-**Por que funciona:** Mantém consistência entre interações, evita repetir contexto, permite construção incremental.
+**Por que funciona:** Mantém consistência entre interações, evita repetir contexto, permite construçêo incremental.
 
 ---
 
@@ -233,7 +233,7 @@ Antes de responder, pense em voz alta:
 1. Analise o problema
 2. Considere diferentes abordagens
 3. Avalie prós e contras
-4. Chegue a uma conclusão fundamentada
+4. Chegue a uma conclusêo fundamentada
 
 Mostre todo o seu raciocínio.
 ```
@@ -256,9 +256,9 @@ Mostre todo o seu raciocínio antes de dar recomendações finais.
 
 ---
 
-### Prompt 7: Método Anti-Keyword Staining (Prevenção de Palavras-Chave)
+### Prompt 7: Método Anti-Keyword Staining (Prevençêo de Palavras-Chave)
 
-**Lógica:** Instruir explicitamente o que NÃO incluir para evitar padrões indesejados.
+**Lógica:** Instruir explicitamente o que NêO incluir para evitar padrões indesejados.
 
 **Estrutura:**
 ```
@@ -268,10 +268,10 @@ O QUE INCLUIR:
 - [Elemento desejado 1]
 - [Elemento desejado 2]
 
-O QUE NÃO INCLUIR:
+O QUE NêO INCLUIR:
 - [Evitar elemento 1]
 - [Evitar elemento 2]
-- [Evitar padrão específico]
+- [Evitar padrêo específico]
 ```
 
 **Exemplo Prático:**
@@ -283,7 +283,7 @@ O QUE INCLUIR:
 - Insight acionável específico
 - Tom vulnerável mas profissional
 
-O QUE NÃO INCLUIR:
+O QUE NêO INCLUIR:
 - Jargões corporativos vazios ("sinergia", "pensar fora da caixa")
 - Hashtags excessivas
 - Perguntas genéricas no final ("O que você acha?")
@@ -291,7 +291,7 @@ O QUE NÃO INCLUIR:
 - Listas de bullet points
 ```
 
-**Por que funciona:** Instruções negativas são tão importantes quanto positivas, previne padrões clichês, refina qualidade.
+**Por que funciona:** Instruções negativas sêo têo importantes quanto positivas, previne padrões clichês, refina qualidade.
 
 ---
 
@@ -341,11 +341,11 @@ os elementos do framework.
 
 ### Prompt 9: Few-Shot Learning (Aprendizado com Exemplos)
 
-**Lógica:** Fornecer 2-5 exemplos do padrão desejado antes do pedido real.
+**Lógica:** Fornecer 2-5 exemplos do padrêo desejado antes do pedido real.
 
 **Estrutura:**
 ```
-Tarefa: [Descrição da tarefa]
+Tarefa: [Descriçêo da tarefa]
 
 Exemplo 1:
 Input: [Entrada 1]
@@ -384,7 +384,7 @@ CLT, faixa salarial 3-5k."
 Output: {
   "cargo": "Designer UX/UI Júnior",
   "experiencia": "Júnior",
-  "modelo": "Presencial - São Paulo",
+  "modelo": "Presencial - Sêo Paulo",
   "salario": "R$ 3.000 - R$ 5.000"
 }
 
@@ -393,13 +393,13 @@ Input: "Gerente de projetos com PMP, híbrido RJ, 8-10k + benefícios"
 Output: ?
 ```
 
-**Por que funciona:** Modelo aprende padrão exato, elimina ambiguidade de formato, alta consistência de output.
+**Por que funciona:** Modelo aprende padrêo exato, elimina ambiguidade de formato, alta consistência de output.
 
 ---
 
-### Prompt 10: Zero-Shot com Especificação Detalhada
+### Prompt 10: Zero-Shot com Especificaçêo Detalhada
 
-**Lógica:** Quando não há exemplos, compensar com instruções extremamente detalhadas.
+**Lógica:** Quando nêo há exemplos, compensar com instruções extremamente detalhadas.
 
 **Estrutura:**
 ```
@@ -419,18 +419,18 @@ Restrições:
 [Limitações claras]
 
 Público-alvo:
-[Descrição demográfica e psicográfica]
+[Descriçêo demográfica e psicográfica]
 ```
 
 **Exemplo Prático:**
 ```
 Você é um estrategista de conteúdo especializado em SaaS B2B
 
-Tarefa: Criar outline para ebook sobre automação de vendas
+Tarefa: Criar outline para ebook sobre automaçêo de vendas
 
 Especificações detalhadas:
 - Profundidade: Intermediário a avançado
-- Extensão: 30-40 páginas
+- Extensêo: 30-40 páginas
 - Abordagem: Prática com frameworks aplicáveis
 - Tom: Profissional mas acessível
 - Incluir: Dados estatísticos, casos de estudo, checklists
@@ -438,17 +438,17 @@ Especificações detalhadas:
 Formato de saída:
 - Título principal
 - 5-7 capítulos com títulos e 3-4 subtópicos cada
-- Breve descrição (2-3 linhas) do que cada capítulo aborda
-- Sugestão de CTAs para cada capítulo
+- Breve descriçêo (2-3 linhas) do que cada capítulo aborda
+- Sugestêo de CTAs para cada capítulo
 
 Restrições:
 - Evitar teoria excessiva
 - Focar em ROI e resultados mensuráveis
-- Não mencionar ferramentas específicas (manter agnóstico)
+- Nêo mencionar ferramentas específicas (manter agnóstico)
 
 Público-alvo:
 Gestores de vendas e CEOs de empresas SaaS com 10-100 funcionários, 
-buscando escalar operação de vendas
+buscando escalar operaçêo de vendas
 ```
 
 **Por que funciona:** Especificidade compensa falta de exemplos, instruções detalhadas guiam modelo, reduz ambiguidade.
@@ -461,16 +461,16 @@ buscando escalar operação de vendas
 
 **Estrutura:**
 ```
-Você é [nome da persona], um(a) [profissão] com [anos] de experiência.
+Você é [nome da persona], um(a) [profissêo] com [anos] de experiência.
 
 Características:
 - Especialidade: [área específica]
-- Estilo de comunicação: [descrição]
+- Estilo de comunicaçêo: [descriçêo]
 - Valores profissionais: [lista]
 - Abordagem: [metodologia]
 
 Contexto atual:
-[Situação ou desafio específico]
+[Situaçêo ou desafio específico]
 
 Com base nessa persona, [tarefa específica]
 ```
@@ -482,14 +482,14 @@ de experiência trabalhando com executivos C-level.
 
 Características:
 - Especialidade: Posicionamento estratégico no LinkedIn
-- Estilo de comunicação: Direto, honesto, baseado em dados
-- Valores profissionais: Autenticidade acima de viralização, 
-  construção de autoridade genuína
+- Estilo de comunicaçêo: Direto, honesto, baseado em dados
+- Valores profissionais: Autenticidade acima de viralizaçêo, 
+  construçêo de autoridade genuína
 - Abordagem: Análise de mercado + storytelling pessoal + 
   consistência de mensagem
 
 Contexto atual:
-Você está em uma sessão de consultoria com um CFO que quer 
+Você está em uma sessêo de consultoria com um CFO que quer 
 construir presença no LinkedIn mas tem medo de "se expor demais" 
 e comprometer sua imagem corporativa.
 
@@ -506,22 +506,22 @@ cliente, incluindo:
 
 ### Prompt 12: Instruções Negativas Estratégicas
 
-**Lógica:** Usar "não faça" de forma estratégica para moldar o output.
+**Lógica:** Usar "nêo faça" de forma estratégica para moldar o output.
 
 **Estrutura:**
 ```
 Tarefa: [Objetivo]
 
 FAÇA:
-✓ [Ação desejada 1]
-✓ [Ação desejada 2]
+✓ [Açêo desejada 1]
+✓ [Açêo desejada 2]
 
-NÃO FAÇA:
+NêO FAÇA:
 ✗ [Comportamento indesejado 1]
 ✗ [Comportamento indesejado 2]
-✗ [Padrão a evitar]
+✗ [Padrêo a evitar]
 
-Especialmente importante: NÃO [comportamento crítico a evitar]
+Especialmente importante: NêO [comportamento crítico a evitar]
 ```
 
 **Exemplo Prático:**
@@ -534,24 +534,24 @@ FAÇA:
 ✓ Inclua prova social sutil (sem exageros)
 ✓ CTA claro e de baixo compromisso
 
-NÃO FAÇA:
+NêO FAÇA:
 ✗ Começar com "Espero que este email te encontre bem"
 ✗ Usar superlativos exagerados ("revolucionário", "único no mundo")
 ✗ Fazer múltiplas perguntas seguidas
 ✗ Email com mais de 150 palavras
 
-Especialmente importante: NÃO soar como spam ou vendedor 
-desesperado. O tom deve ser de consultor oferecendo solução, 
-não de vendedor empurrando produto.
+Especialmente importante: NêO soar como spam ou vendedor 
+desesperado. O tom deve ser de consultor oferecendo soluçêo, 
+nêo de vendedor empurrando produto.
 ```
 
-**Por que funciona:** Instruções negativas previnem padrões ruins, especificidade do "não" é tão importante quanto do "sim".
+**Por que funciona:** Instruções negativas previnem padrões ruins, especificidade do "nêo" é têo importante quanto do "sim".
 
 ---
 
 ### Prompt 13: Método de Refinamento Iterativo
 
-**Lógica:** Criar um prompt que solicita auto-avaliação e melhoria.
+**Lógica:** Criar um prompt que solicita auto-avaliaçêo e melhoria.
 
 **Estrutura:**
 ```
@@ -559,12 +559,12 @@ Tarefa: [Objetivo]
 
 [Especificações da tarefa]
 
-Após criar, faça uma auto-avaliação:
+Após criar, faça uma auto-avaliaçêo:
 1. O resultado atende aos critérios X, Y, Z?
 2. Onde pode ser melhorado?
-3. Crie uma versão melhorada baseada na análise
+3. Crie uma versêo melhorada baseada na análise
 
-Apresente: Versão 1, Auto-avaliação, Versão 2 (melhorada)
+Apresente: Versêo 1, Auto-avaliaçêo, Versêo 2 (melhorada)
 ```
 
 **Exemplo Prático:**
@@ -577,23 +577,23 @@ Especificações:
 - Público: Adultos 25-45 anos, hobbyistas
 - Tom: Inspirador mas realista
 
-Após criar a headline, faça uma auto-avaliação:
+Após criar a headline, faça uma auto-avaliaçêo:
 1. A headline é específica e promete resultado claro?
 2. Ela cria curiosidade sem ser clickbait?
 3. Está adequada ao público-alvo?
 4. Onde pode ser melhorada?
 
 Apresente:
-- Versão 1: [primeira tentativa]
-- Auto-avaliação: [análise crítica]
-- Versão 2: [versão melhorada baseada na análise]
+- Versêo 1: [primeira tentativa]
+- Auto-avaliaçêo: [análise crítica]
+- Versêo 2: [versêo melhorada baseada na análise]
 ```
 
 **Por que funciona:** Modelo faz auto-crítica, gera múltiplas versões automaticamente, você escolhe a melhor ou combina elementos.
 
 ---
 
-### Prompt 14: Método de Contextualização Profunda
+### Prompt 14: Método de Contextualizaçêo Profunda
 
 **Lógica:** Fornecer contexto rico antes da tarefa principal.
 
@@ -603,7 +603,7 @@ CONTEXTO AMPLO:
 [Informações de background]
 
 CONTEXTO ESPECÍFICO:
-[Detalhes da situação atual]
+[Detalhes da situaçêo atual]
 
 OBJETIVO:
 [O que você quer alcançar]
@@ -623,12 +623,12 @@ Mercado brasileiro, operando há 18 meses, 5.000 usuários ativos.
 
 CONTEXTO ESPECÍFICO:
 Lançamos recentemente funcionalidade de agendamento de exames, 
-mas adoção está em apenas 12% dos usuários ativos. Pesquisa 
-mostrou que usuários não sabem que a funcionalidade existe.
+mas adoçêo está em apenas 12% dos usuários ativos. Pesquisa 
+mostrou que usuários nêo sabem que a funcionalidade existe.
 
 OBJETIVO:
 Aumentar awareness da funcionalidade de agendamento de exames 
-entre usuários atuais, com meta de 40% de adoção em 60 dias.
+entre usuários atuais, com meta de 40% de adoçêo em 60 dias.
 
 RESTRIÇÕES:
 - Orçamento de marketing: R$ 15.000
@@ -636,18 +636,18 @@ RESTRIÇÕES:
 - Canais disponíveis: Email, push notification, in-app messaging
 
 TAREFA:
-Crie uma estratégia de comunicação de 60 dias para aumentar 
-awareness e adoção da funcionalidade, incluindo:
+Crie uma estratégia de comunicaçêo de 60 dias para aumentar 
+awareness e adoçêo da funcionalidade, incluindo:
 1. Sequência de mensagens (canais e timing)
 2. Copy para cada mensagem
 3. Métricas de acompanhamento
 ```
 
-**Por que funciona:** Contexto rico permite soluções personalizadas, modelo entende nuances, recomendações são práticas e aplicáveis.
+**Por que funciona:** Contexto rico permite soluções personalizadas, modelo entende nuances, recomendações sêo práticas e aplicáveis.
 
 ---
 
-### Prompt 15: Método de Comparação e Contraste
+### Prompt 15: Método de Comparaçêo e Contraste
 
 **Lógica:** Solicitar análise comparativa para decisões informadas.
 
@@ -655,13 +655,13 @@ awareness e adoção da funcionalidade, incluindo:
 ```
 Compare as seguintes opções:
 
-OPÇÃO A:
-[Descrição detalhada]
+OPÇêO A:
+[Descriçêo detalhada]
 
-OPÇÃO B:
-[Descrição detalhada]
+OPÇêO B:
+[Descriçêo detalhada]
 
-Critérios de comparação:
+Critérios de comparaçêo:
 1. [Critério 1]
 2. [Critério 2]
 3. [Critério 3]
@@ -669,54 +669,54 @@ Critérios de comparação:
 Forneça:
 - Análise comparativa estruturada
 - Prós e contras de cada
-- Recomendação fundamentada
-- Cenários onde cada opção é melhor
+- Recomendaçêo fundamentada
+- Cenários onde cada opçêo é melhor
 ```
 
 **Exemplo Prático:**
 ```
 Compare as seguintes estratégias de conteúdo:
 
-OPÇÃO A: Conteúdo Longo e Profundo
+OPÇêO A: Conteúdo Longo e Profundo
 - 1 artigo por semana, 2.000-3.000 palavras
 - Pesquisa aprofundada, dados originais
 - SEO-otimizado para long-tail keywords
-- Tempo de produção: 8-10h por artigo
+- Tempo de produçêo: 8-10h por artigo
 
-OPÇÃO B: Conteúdo Curto e Frequente
+OPÇêO B: Conteúdo Curto e Frequente
 - 3-4 posts por semana, 500-800 palavras
 - Insights rápidos, tendências atuais
 - Otimizado para engajamento social
-- Tempo de produção: 2-3h por post
+- Tempo de produçêo: 2-3h por post
 
-Critérios de comparação:
+Critérios de comparaçêo:
 1. Potencial de tráfego orgânico (SEO)
 2. Engajamento e compartilhamentos
-3. Construção de autoridade
+3. Construçêo de autoridade
 4. Sustentabilidade com equipe pequena
 5. ROI em 6 meses
 
 Forneça:
 - Análise comparativa estruturada em tabela
 - Prós e contras de cada estratégia
-- Recomendação fundamentada
+- Recomendaçêo fundamentada
 - Cenários onde cada estratégia é melhor
 ```
 
-**Por que funciona:** Estrutura decisões complexas, força análise multi-dimensional, recomendação é fundamentada e nuançada.
+**Por que funciona:** Estrutura decisões complexas, força análise multi-dimensional, recomendaçêo é fundamentada e nuançada.
 
 ---
 
-## CATEGORIA 2: Criação de Conteúdo
+## CATEGORIA 2: Criaçêo de Conteúdo
 
-### Prompt 16: Email de Vendas de Alta Conversão
+### Prompt 16: Email de Vendas de Alta Conversêo
 
-**Lógica:** Estrutura AIDA (Atenção, Interesse, Desejo, Ação) com personalização.
+**Lógica:** Estrutura AIDA (Atençêo, Interesse, Desejo, Açêo) com personalizaçêo.
 
 ```
 Crie um email de vendas seguindo esta estrutura:
 
-ATENÇÃO (Linha de assunto + primeira frase):
+ATENÇêO (Linha de assunto + primeira frase):
 - Problema específico ou dado surpreendente
 - Máximo 10 palavras no assunto
 
@@ -725,12 +725,12 @@ INTERESSE (Corpo - parágrafos 1-2):
 - Mostrar que você entende a dor
 
 DESEJO (Corpo - parágrafo 3):
-- Apresentar solução
+- Apresentar soluçêo
 - Benefício principal + prova social sutil
 
-AÇÃO (CTA):
+AÇêO (CTA):
 - Pedido claro e de baixo compromisso
-- Remover fricção
+- Remover fricçêo
 
 Produto: [Seu produto]
 Público: [Seu público-alvo]
@@ -738,34 +738,34 @@ Dor principal: [Problema que resolve]
 
 Restrições:
 - Máximo 150 palavras
-- Tom consultivo, não vendedor
+- Tom consultivo, nêo vendedor
 - 1 CTA apenas
 ```
 
-**Por que funciona:** Estrutura testada de copywriting, foco em problema antes de solução, CTA de baixo compromisso aumenta conversão.
+**Por que funciona:** Estrutura testada de copywriting, foco em problema antes de soluçêo, CTA de baixo compromisso aumenta conversêo.
 
 ---
 
 ### Prompt 17: Post Viral para LinkedIn
 
-**Lógica:** Análise de elementos virais + aplicação estruturada.
+**Lógica:** Análise de elementos virais + aplicaçêo estruturada.
 
 ```
 Crie um post para LinkedIn com potencial viral usando esta fórmula:
 
 GANCHO (Primeiras 2 linhas):
-- Afirmação controversa OU
+- Afirmaçêo controversa OU
 - Pergunta provocativa OU
 - Estatística surpreendente
 
 HISTÓRIA (Corpo):
 - Narrativa pessoal curta (3-4 linhas)
 - Conflito ou desafio enfrentado
-- Resolução ou aprendizado
+- Resoluçêo ou aprendizado
 
-INSIGHT (Conclusão):
-- Lição acionável
-- Aplicação prática para o leitor
+INSIGHT (Conclusêo):
+- Liçêo acionável
+- Aplicaçêo prática para o leitor
 
 FORMATO:
 - Parágrafos curtos (1-2 linhas cada)
@@ -777,24 +777,24 @@ Tópico: [Seu tema]
 Público: [Seu público-alvo]
 ```
 
-**Por que funciona:** Fórmula baseada em análise de posts virais, storytelling pessoal gera conexão, insight acionável gera valor.
+**Por que funciona:** Fórmula baseada em análise de posts virais, storytelling pessoal gera conexêo, insight acionável gera valor.
 
 ---
 
-### Prompt 18: Descrição de Produto que Converte
+### Prompt 18: Descriçêo de Produto que Converte
 
-**Lógica:** Foco em benefícios, não características, com storytelling sutil.
+**Lógica:** Foco em benefícios, nêo características, com storytelling sutil.
 
 ```
-Escreva descrição de produto seguindo esta estrutura:
+Escreva descriçêo de produto seguindo esta estrutura:
 
 PARÁGRAFO 1 - Problema/Desejo:
-Comece com a situação ou desejo do cliente
-(não mencione o produto ainda)
+Comece com a situaçêo ou desejo do cliente
+(nêo mencione o produto ainda)
 
-PARÁGRAFO 2 - Solução:
-Apresente o produto como solução
-Foque em 2-3 benefícios principais (não características técnicas)
+PARÁGRAFO 2 - Soluçêo:
+Apresente o produto como soluçêo
+Foque em 2-3 benefícios principais (nêo características técnicas)
 
 PARÁGRAFO 3 - Experiência:
 Descreva a experiência de usar o produto
@@ -810,10 +810,10 @@ Diferencial principal: [O que torna único]
 Restrições:
 - 120-150 palavras total
 - Tom: [Definir tom apropriado]
-- Evitar: Superlativos exagerados, jargão técnico
+- Evitar: Superlativos exagerados, jargêo técnico
 ```
 
-**Por que funciona:** Começa com empatia, transição natural para solução, linguagem sensorial cria conexão emocional.
+**Por que funciona:** Começa com empatia, transiçêo natural para soluçêo, linguagem sensorial cria conexêo emocional.
 
 ---
 
@@ -826,14 +826,14 @@ Crie roteiro para vídeo curto (30-60 segundos):
 
 GANCHO (0-3 segundos):
 [Frase ou visual que para o scroll]
-Técnicas: Pergunta provocativa, afirmação controversa, 
+Técnicas: Pergunta provocativa, afirmaçêo controversa, 
 promessa específica
 
 DESENVOLVIMENTO (3-25 segundos):
 [Conteúdo principal - 3 pontos máximo]
 Formato: Lista numerada ou passo a passo
 
-RETENÇÃO (25-50 segundos):
+RETENÇêO (25-50 segundos):
 [Elemento surpresa ou plot twist]
 
 CTA (50-60 segundos):
@@ -841,15 +841,15 @@ CTA (50-60 segundos):
 
 Tópico: [Seu tema]
 Objetivo: [Educar/Entreter/Inspirar/Vender]
-Público: [Descrição]
+Público: [Descriçêo]
 
 Formato de saída:
 - Texto on-screen para cada cena
-- Sugestão de visual/ação
-- Duração aproximada de cada parte
+- Sugestêo de visual/açêo
+- Duraçêo aproximada de cada parte
 ```
 
-**Por que funciona:** Estrutura otimizada para retenção, gancho forte previne scroll, valor rápido mantém atenção.
+**Por que funciona:** Estrutura otimizada para retençêo, gancho forte previne scroll, valor rápido mantém atençêo.
 
 ---
 
@@ -862,17 +862,17 @@ Crie outline para artigo de blog otimizado para SEO:
 
 PALAVRA-CHAVE PRINCIPAL: [Keyword]
 PALAVRAS-CHAVE SECUNDÁRIAS: [2-3 keywords relacionadas]
-INTENÇÃO DE BUSCA: [Informacional/Transacional/Navegacional]
+INTENÇêO DE BUSCA: [Informacional/Transacional/Navegacional]
 
 ESTRUTURA:
 
 H1 - Título (incluir palavra-chave principal):
 [Título atraente + palavra-chave]
 
-INTRODUÇÃO (100-150 palavras):
-- Gancho que prende atenção
+INTRODUÇêO (100-150 palavras):
+- Gancho que prende atençêo
 - Apresentar o problema
-- Prometer solução clara
+- Prometer soluçêo clara
 - Incluir palavra-chave nos primeiros 100 palavras
 
 H2 - [Subtítulo 1 com palavra-chave secundária]
@@ -885,9 +885,9 @@ H2 - [Subtítulo 2]
 
 H2 - [Subtítulo 3]
 - 3-4 parágrafos
-- Incluir: caso de estudo ou citação de especialista
+- Incluir: caso de estudo ou citaçêo de especialista
 
-CONCLUSÃO (100-150 palavras):
+CONCLUSêO (100-150 palavras):
 - Resumir pontos principais
 - CTA claro
 - Pergunta para engajamento
@@ -898,8 +898,8 @@ ELEMENTOS ADICIONAIS:
 - Meta description (150-160 caracteres)
 
 Tópico: [Seu tema]
-Público-alvo: [Descrição]
-Extensão alvo: [Número de palavras]
+Público-alvo: [Descriçêo]
+Extensêo alvo: [Número de palavras]
 ```
 
 **Por que funciona:** Estrutura SEO-friendly mantém legibilidade, elementos visuais quebram monotonia, FAQ captura long-tail keywords.
@@ -908,28 +908,28 @@ Extensão alvo: [Número de palavras]
 
 ### Prompt 21: Newsletter Engajadora
 
-**Lógica:** Valor primeiro, promoção depois (regra 80/20).
+**Lógica:** Valor primeiro, promoçêo depois (regra 80/20).
 
 ```
 Crie newsletter semanal seguindo esta estrutura:
 
 ASSUNTO (linha de assunto):
-- Curioso mas não clickbait
+- Curioso mas nêo clickbait
 - Máximo 50 caracteres
 - Incluir [número] ou [benefício específico]
 
 ABERTURA (Primeiras 2-3 linhas):
-- Saudação pessoal
+- Saudaçêo pessoal
 - Gancho relacionável
 
 CONTEÚDO PRINCIPAL (80% do email):
 Escolha 1 formato:
-A) 1 insight profundo com aplicação prática
+A) 1 insight profundo com aplicaçêo prática
 B) 3 dicas rápidas e acionáveis
-C) 1 história pessoal com lição
+C) 1 história pessoal com liçêo
 
-PROMOÇÃO SUTIL (20% do email):
-- Menção natural de produto/serviço
+PROMOÇêO SUTIL (20% do email):
+- Mençêo natural de produto/serviço
 - Benefício claro
 - Link discreto
 
@@ -940,11 +940,11 @@ FECHAMENTO:
 ESPECIFICAÇÕES:
 Nicho: [Seu nicho]
 Tom: [Amigável/Profissional/Inspirador]
-Extensão: 200-300 palavras
+Extensêo: 200-300 palavras
 Objetivo secundário: [Venda/Engajamento/Tráfego]
 ```
 
-**Por que funciona:** Valor primeiro constrói confiança, promoção sutil não afasta leitor, pergunta final aumenta engajamento.
+**Por que funciona:** Valor primeiro constrói confiança, promoçêo sutil nêo afasta leitor, pergunta final aumenta engajamento.
 
 ---
 
@@ -956,12 +956,12 @@ Objetivo secundário: [Venda/Engajamento/Tráfego]
 Crie copy para anúncio pago:
 
 FORMATO: [Carrossel/Imagem única/Vídeo]
-OBJETIVO: [Awareness/Consideração/Conversão]
+OBJETIVO: [Awareness/Consideraçêo/Conversêo]
 
 PRIMEIRA LINHA (Gancho):
 - Máximo 15 palavras
-- Deve funcionar sozinha (muitos não expandem)
-- Técnicas: Pergunta direta, dado surpreendente, afirmação ousada
+- Deve funcionar sozinha (muitos nêo expandem)
+- Técnicas: Pergunta direta, dado surpreendente, afirmaçêo ousada
 
 CORPO (Após "ver mais"):
 - 3-4 linhas máximo
@@ -969,13 +969,13 @@ CORPO (Após "ver mais"):
 - Incluir prova social ou urgência sutil
 
 CTA:
-- Verbo de ação claro
+- Verbo de açêo claro
 - Benefício imediato de clicar
 
 ESPECIFICAÇÕES:
 Produto/Serviço: [Nome]
 Público-alvo: [Demografia + interesse]
-Objeção principal: [O que impede compra]
+Objeçêo principal: [O que impede compra]
 Diferencial: [O que te torna único]
 
 Restrições:
@@ -984,7 +984,7 @@ Restrições:
 - Compliance: [Restrições legais se houver]
 ```
 
-**Por que funciona:** Gancho forte interrompe scroll, corpo curto mantém atenção, CTA claro remove fricção.
+**Por que funciona:** Gancho forte interrompe scroll, corpo curto mantém atençêo, CTA claro remove fricçêo.
 
 ---
 
@@ -995,12 +995,12 @@ Restrições:
 ```
 Crie script para episódio de podcast:
 
-DURAÇÃO ALVO: [Minutos]
+DURAÇêO ALVO: [Minutos]
 FORMATO: [Solo/Entrevista/Co-host]
 
 ABERTURA (0-2 minutos):
 - Gancho: Teaser do melhor momento do episódio
-- Saudação e apresentação
+- Saudaçêo e apresentaçêo
 - O que o ouvinte vai aprender/ganhar
 
 SEGMENTO 1 (X minutos):
@@ -1009,7 +1009,7 @@ SEGMENTO 1 (X minutos):
 - [MARCADOR: Incluir história pessoal aqui]
 - [MARCADOR: Tom mais sério]
 
-TRANSIÇÃO:
+TRANSIÇêO:
 [Frase de ponte natural]
 
 SEGMENTO 2 (X minutos):
@@ -1018,25 +1018,25 @@ SEGMENTO 2 (X minutos):
 - Incluir: Exemplo prático ou caso
 
 SEGMENTO 3 (X minutos):
-[Aplicação prática]
+[Aplicaçêo prática]
 - Passos acionáveis
 - Recursos mencionados
 
 FECHAMENTO (2-3 minutos):
 - Resumo dos pontos principais
-- CTA (inscrição, review, etc.)
+- CTA (inscriçêo, review, etc.)
 - Teaser do próximo episódio
 
 NOTAS:
 - Linguagem: Conversacional, contrações OK
 - Incluir: [Número] de pausas para ênfase
-- Evitar: Jargão sem explicação
+- Evitar: Jargêo sem explicaçêo
 
 Tópico: [Tema do episódio]
-Público: [Descrição do ouvinte ideal]
+Público: [Descriçêo do ouvinte ideal]
 ```
 
-**Por que funciona:** Estrutura mantém foco, marcadores guiam tom e ritmo, teaser no início aumenta retenção.
+**Por que funciona:** Estrutura mantém foco, marcadores guiam tom e ritmo, teaser no início aumenta retençêo.
 
 ---
 
@@ -1053,7 +1053,7 @@ CONTEXTO VISUAL:
 PRIMEIRA LINHA (Gancho):
 - Máximo 125 caracteres (aparece antes de "...mais")
 - Deve funcionar sozinha
-- Técnicas: Pergunta, afirmação, promessa
+- Técnicas: Pergunta, afirmaçêo, promessa
 
 CORPO (Storytelling + Valor):
 - 3-5 parágrafos curtos
@@ -1065,33 +1065,33 @@ QUEBRA DE LINHA:
 - Parágrafos de 1-2 linhas
 
 CTA:
-- Ação específica (comentar, salvar, compartilhar, clicar link)
+- Açêo específica (comentar, salvar, compartilhar, clicar link)
 - Fazer pergunta para comentários
 
 HASHTAGS:
 - 5-10 hashtags relevantes
 - Mix de volume (alto, médio, baixo)
-- Colocar no primeiro comentário (não na legenda)
+- Colocar no primeiro comentário (nêo na legenda)
 
 ESPECIFICAÇÕES:
 Nicho: [Seu nicho]
 Objetivo: [Engajamento/Tráfego/Vendas]
-Público: [Descrição]
+Público: [Descriçêo]
 Tom: [Definir]
 
 Restrições:
 - Emojis: Máximo 3-4 estratégicos
-- Extensão: 150-300 palavras
+- Extensêo: 150-300 palavras
 - Evitar: [Padrões específicos]
 ```
 
-**Por que funciona:** Gancho forte antes do "...mais", storytelling cria conexão, CTA específico direciona ação.
+**Por que funciona:** Gancho forte antes do "...mais", storytelling cria conexêo, CTA específico direciona açêo.
 
 ---
 
 ### Prompt 25: Página de Vendas (Sales Page)
 
-**Lógica:** Estrutura longa com múltiplos pontos de conversão.
+**Lógica:** Estrutura longa com múltiplos pontos de conversêo.
 
 ```
 Crie outline para página de vendas (sales page):
@@ -1108,20 +1108,20 @@ ESTRUTURA:
 - CTA primário
 - Imagem/vídeo hero
 
-2. PROBLEMA (Agitação):
+2. PROBLEMA (Agitaçêo):
 - 3-4 parágrafos sobre a dor
 - Usar linguagem do público
-- Amplificar consequências de não resolver
+- Amplificar consequências de nêo resolver
 
-3. SOLUÇÃO (Apresentação):
-- Introduzir produto como solução natural
+3. SOLUÇêO (Apresentaçêo):
+- Introduzir produto como soluçêo natural
 - Explicar "como funciona" em 3-4 passos simples
 - Visual: Diagrama ou infográfico
 
-4. BENEFÍCIOS (Não características):
+4. BENEFÍCIOS (Nêo características):
 - 5-7 benefícios principais
-- Cada um com: Ícone + Título + Descrição (2-3 linhas)
-- Focar em transformação, não features
+- Cada um com: Ícone + Título + Descriçêo (2-3 linhas)
+- Focar em transformaçêo, nêo features
 
 5. PROVA SOCIAL:
 - 3-5 depoimentos (nome, foto, resultado específico)
@@ -1149,7 +1149,7 @@ ESTRUTURA:
 
 ESPECIFICAÇÕES:
 Tom: [Definir]
-Extensão estimada: [Palavras]
+Extensêo estimada: [Palavras]
 Elementos visuais sugeridos: [Lista]
 ```
 
@@ -1169,7 +1169,7 @@ LINHA 1 - Identidade:
 Máximo 10 palavras
 
 LINHA 2 - O que você faz:
-[Ação específica] + [Para quem]
+[Açêo específica] + [Para quem]
 Máximo 12 palavras
 
 LINHA 3 - Prova/Diferencial:
@@ -1177,12 +1177,12 @@ LINHA 3 - Prova/Diferencial:
 Máximo 15 palavras
 
 LINHA 4 - CTA:
-[Ação que você quer que tomem]
+[Açêo que você quer que tomem]
 Máximo 10 palavras
 
 ESPECIFICAÇÕES:
-Profissão: [Sua área]
-Nicho: [Especialização]
+Profissêo: [Sua área]
+Nicho: [Especializaçêo]
 Público-alvo: [Quem você serve]
 Maior conquista: [Resultado mensurável]
 Objetivo da bio: [Gerar leads/Autoridade/Networking]
@@ -1190,11 +1190,11 @@ Objetivo da bio: [Gerar leads/Autoridade/Networking]
 Restrições:
 - Total: Máximo 150 caracteres (LinkedIn) ou 150 palavras (Instagram)
 - Tom: Profissional mas acessível
-- Evitar: Jargão, clichês ("apaixonado por", "ninja de")
+- Evitar: Jargêo, clichês ("apaixonado por", "ninja de")
 - Incluir: Palavras-chave para busca
 ```
 
-**Por que funciona:** Estrutura clara comunica valor rapidamente, prova social gera credibilidade, CTA direciona ação.
+**Por que funciona:** Estrutura clara comunica valor rapidamente, prova social gera credibilidade, CTA direciona açêo.
 
 ---
 
@@ -1206,7 +1206,7 @@ Restrições:
 Crie thread para Twitter/X:
 
 TWEET 1 (Gancho):
-- Promessa clara ou afirmação ousada
+- Promessa clara ou afirmaçêo ousada
 - Incluir "🧵 Thread" ou "Vou explicar:"
 - Máximo 280 caracteres
 
@@ -1215,10 +1215,10 @@ Formato: Lista numerada OU storytelling progressivo
 
 Se lista:
 - 1 ponto por tweet
-- Cada tweet: Título em negrito + Explicação (2-3 linhas)
+- Cada tweet: Título em negrito + Explicaçêo (2-3 linhas)
 
 Se storytelling:
-- Progressão narrativa clara
+- Progressêo narrativa clara
 - Cada tweet avança a história
 - Cliffhangers sutis entre tweets
 
@@ -1230,7 +1230,7 @@ TWEET FINAL (Fechamento + CTA):
 ESPECIFICAÇÕES:
 Tópico: [Tema]
 Número de tweets: [5-10]
-Objetivo: [Educação/Engajamento/Tráfego]
+Objetivo: [Educaçêo/Engajamento/Tráfego]
 Tom: [Definir]
 
 Restrições:
@@ -1243,16 +1243,16 @@ Restrições:
 
 ---
 
-### Prompt 28: Apresentação de Slides (Pitch Deck)
+### Prompt 28: Apresentaçêo de Slides (Pitch Deck)
 
 **Lógica:** Estrutura narrativa clara com dados visuais.
 
 ```
-Crie outline para apresentação de slides:
+Crie outline para apresentaçêo de slides:
 
-TIPO: [Pitch investidor/Apresentação vendas/Webinar educativo]
-DURAÇÃO: [Minutos]
-PÚBLICO: [Descrição]
+TIPO: [Pitch investidor/Apresentaçêo vendas/Webinar educativo]
+DURAÇêO: [Minutos]
+PÚBLICO: [Descriçêo]
 
 ESTRUTURA:
 
@@ -1266,7 +1266,7 @@ SLIDE 2 - Problema:
 - 3 dores principais do público
 - Visual: Imagem emotiva ou gráfico
 
-SLIDE 3 - Solução:
+SLIDE 3 - Soluçêo:
 - Apresentar produto/serviço
 - Explicar "como funciona" em 3 passos
 - Visual: Diagrama simples
@@ -1280,7 +1280,7 @@ SLIDE 7 - Prova Social:
 - Casos de sucesso OU
 - Números impressionantes
 
-SLIDE 8 - Comparação (se aplicável):
+SLIDE 8 - Comparaçêo (se aplicável):
 - Antes vs. Depois OU
 - Você vs. Concorrentes
 - Visual: Tabela comparativa
@@ -1307,13 +1307,13 @@ Diretrizes de design:
 - Cores: [Paleta de marca se houver]
 ```
 
-**Por que funciona:** Estrutura narrativa mantém atenção, dados visuais facilitam compreensão, slides limpos evitam sobrecarga.
+**Por que funciona:** Estrutura narrativa mantém atençêo, dados visuais facilitam compreensêo, slides limpos evitam sobrecarga.
 
 ---
 
 ### Prompt 29: Ebook ou Guia Completo
 
-**Lógica:** Estrutura educacional progressiva com aplicação prática.
+**Lógica:** Estrutura educacional progressiva com aplicaçêo prática.
 
 ```
 Crie outline para ebook/guia:
@@ -1321,7 +1321,7 @@ Crie outline para ebook/guia:
 TÍTULO: [Tema principal]
 SUBTÍTULO: [Promessa específica]
 PÚBLICO: [Avatar detalhado]
-EXTENSÃO: [Número de páginas]
+EXTENSêO: [Número de páginas]
 
 ESTRUTURA:
 
@@ -1331,9 +1331,9 @@ CAPA:
 - Autor
 - Visual atraente
 
-INTRODUÇÃO (2-3 páginas):
+INTRODUÇêO (2-3 páginas):
 - Gancho: Por que este guia existe
-- Para quem é (e para quem não é)
+- Para quem é (e para quem nêo é)
 - O que o leitor vai aprender
 - Como usar o guia
 
@@ -1349,7 +1349,7 @@ CAPÍTULO 2: [Aprofundamento]
 - Estudo de caso
 - [3-4 subtópicos]
 
-CAPÍTULO 3: [Aplicação]
+CAPÍTULO 3: [Aplicaçêo]
 - Framework ou metodologia
 - Passo a passo
 - Checklist
@@ -1358,10 +1358,10 @@ CAPÍTULO 3: [Aplicação]
 CAPÍTULO 4: [Avançado]
 - Técnicas avançadas
 - Troubleshooting
-- Otimização
+- Otimizaçêo
 - [3-4 subtópicos]
 
-CONCLUSÃO (1-2 páginas):
+CONCLUSêO (1-2 páginas):
 - Resumir pontos principais
 - Próximos passos
 - Recursos adicionais
@@ -1379,43 +1379,43 @@ Nível: [Iniciante/Intermediário/Avançado]
 Objetivo: [Lead magnet/Produto/Autoridade]
 ```
 
-**Por que funciona:** Progressão lógica facilita aprendizado, elementos visuais quebram monotonia, aplicação prática aumenta valor.
+**Por que funciona:** Progressêo lógica facilita aprendizado, elementos visuais quebram monotonia, aplicaçêo prática aumenta valor.
 
 ---
 
 ### Prompt 30: Case Study (Estudo de Caso)
 
-**Lógica:** Situação → Desafio → Solução → Resultados (formato STAR).
+**Lógica:** Situaçêo → Desafio → Soluçêo → Resultados (formato STAR).
 
 ```
 Crie case study seguindo esta estrutura:
 
 TÍTULO:
 "Como [Cliente] alcançou [Resultado específico] em [Tempo] 
-usando [Sua solução]"
+usando [Sua soluçêo]"
 
-INTRODUÇÃO (1 parágrafo):
+INTRODUÇêO (1 parágrafo):
 - Quem é o cliente (contexto)
 - Desafio principal enfrentado
 
-SITUAÇÃO (Background):
+SITUAÇêO (Background):
 - Contexto detalhado do cliente
 - Indústria, tamanho, mercado
-- Situação antes da sua solução
+- Situaçêo antes da sua soluçêo
 
 DESAFIO (Problema):
 - Problema específico
 - Por que era importante resolver
 - O que já tinham tentado
-- Consequências de não resolver
+- Consequências de nêo resolver
 
-SOLUÇÃO (Sua abordagem):
+SOLUÇêO (Sua abordagem):
 - Como você abordou o problema
 - Metodologia ou framework usado
 - Passos específicos implementados
 - Timeline
 
-IMPLEMENTAÇÃO:
+IMPLEMENTAÇêO:
 - Processo detalhado
 - Desafios encontrados
 - Como foram superados
@@ -1428,11 +1428,11 @@ RESULTADOS (Dados concretos):
 - ROI se aplicável
 
 DEPOIMENTO:
-- Citação direta do cliente
+- Citaçêo direta do cliente
 - Nome, cargo, empresa
 - Foto se possível
 
-CONCLUSÃO:
+CONCLUSêO:
 - Lições aprendidas
 - Aplicabilidade para outros
 - CTA (agendar consulta, baixar recurso, etc.)
@@ -1441,11 +1441,11 @@ ESPECIFICAÇÕES:
 Cliente: [Nome ou tipo se confidencial]
 Indústria: [Setor]
 Desafio: [Problema principal]
-Solução: [Seu produto/serviço]
+Soluçêo: [Seu produto/serviço]
 Resultado principal: [Métrica impressionante]
 
 Formato:
-- Extensão: 800-1200 palavras
+- Extensêo: 800-1200 palavras
 - Incluir: Gráficos de antes/depois
 - Tom: Profissional mas storytelling
 ```
@@ -1466,26 +1466,26 @@ Crie sequência de 5 emails de boas-vindas:
 CONTEXTO:
 Lead se inscreveu para: [Lead magnet]
 Produto/serviço final: [O que você vende]
-Jornada do cliente: [Awareness → Consideração → Decisão]
+Jornada do cliente: [Awareness → Consideraçêo → Decisêo]
 
 EMAIL 1 (Imediato - Entrega):
 Assunto: [Entregar promessa do lead magnet]
 Conteúdo:
-- Agradecer inscrição
+- Agradecer inscriçêo
 - Entregar lead magnet
 - Dica rápida de como usar
 - Expectativa: O que vem nos próximos emails
 
-EMAIL 2 (Dia 2 - Educação):
+EMAIL 2 (Dia 2 - Educaçêo):
 Assunto: [Dica valiosa relacionada]
 Conteúdo:
 - 1 insight profundo OU 3 dicas rápidas
 - Relacionar com problema do público
 - Sem venda, só valor
-- P.S.: Mencionar casualmente sua solução
+- P.S.: Mencionar casualmente sua soluçêo
 
 EMAIL 3 (Dia 4 - Prova Social):
-Assunto: [História de transformação]
+Assunto: [História de transformaçêo]
 Conteúdo:
 - Case study curto
 - Resultado específico de cliente
@@ -1493,11 +1493,11 @@ Conteúdo:
 - CTA suave: "Quer resultados similares?"
 
 EMAIL 4 (Dia 6 - Objeções):
-Assunto: [Abordar objeção principal]
+Assunto: [Abordar objeçêo principal]
 Conteúdo:
-- Identificar objeção comum
+- Identificar objeçêo comum
 - Desmontar com lógica e dados
-- Oferecer solução (seu produto)
+- Oferecer soluçêo (seu produto)
 - CTA: Agendar call ou demo
 
 EMAIL 5 (Dia 8 - Oferta):
@@ -1510,29 +1510,29 @@ Conteúdo:
 - Garantia
 
 ESPECIFICAÇÕES:
-Tom: [Definir progressão do tom]
-Extensão média: 150-250 palavras por email
-Objetivo: [Taxa de conversão esperada]
+Tom: [Definir progressêo do tom]
+Extensêo média: 150-250 palavras por email
+Objetivo: [Taxa de conversêo esperada]
 ```
 
-**Por que funciona:** Progressão natural de valor para venda, cada email constrói sobre o anterior, timing estratégico.
+**Por que funciona:** Progressêo natural de valor para venda, cada email constrói sobre o anterior, timing estratégico.
 
 ---
 
 ### Prompt 32: Webinar de Vendas (Script)
 
-**Lógica:** Educar 80%, vender 20%, com múltiplos pontos de conversão.
+**Lógica:** Educar 80%, vender 20%, com múltiplos pontos de conversêo.
 
 ```
 Crie script para webinar de vendas:
 
-DURAÇÃO: 60-90 minutos
+DURAÇêO: 60-90 minutos
 PRODUTO: [Nome e preço]
-PROMESSA: [Transformação específica]
+PROMESSA: [Transformaçêo específica]
 
 ESTRUTURA:
 
-INTRODUÇÃO (5-7 minutos):
+INTRODUÇêO (5-7 minutos):
 - Boas-vindas calorosas
 - Quem é você (credibilidade rápida)
 - O que será coberto (agenda)
@@ -1551,20 +1551,20 @@ CONTEÚDO - PARTE 1 (15-20 minutos):
 - Conceito principal
 - Por que importa
 - Erro comum
-- Solução correta
+- Soluçêo correta
 - Exemplo prático
 - [MARCADOR: Pausas para perguntas no chat]
 
-TRANSIÇÃO + ENGAJAMENTO (3-5 minutos):
+TRANSIÇêO + ENGAJAMENTO (3-5 minutos):
 - Pergunta para o chat
 - Compartilhar algumas respostas
 - Mini-pitch suave do produto
 
 CONTEÚDO - PARTE 2 (15-20 minutos):
-[Tópico 2 - Aplicação]
+[Tópico 2 - Aplicaçêo]
 - Framework ou metodologia
 - Passo a passo
-- Demonstração ao vivo (se aplicável)
+- Demonstraçêo ao vivo (se aplicável)
 - Resultados esperados
 - [MARCADOR: Mostrar tela, slides, ou demo]
 
@@ -1573,14 +1573,14 @@ CONTEÚDO - PARTE 3 (10-15 minutos):
 - Técnica avançada ou insight exclusivo
 - Case study rápido
 - Prova social (depoimentos)
-- [MARCADOR: Construir antecipação para oferta]
+- [MARCADOR: Construir antecipaçêo para oferta]
 
-TRANSIÇÃO PARA OFERTA (2-3 minutos):
+TRANSIÇêO PARA OFERTA (2-3 minutos):
 - Recapitular valor entregue
 - "Agora, para quem quer ir mais fundo..."
 - [MARCADOR: Mudar energia, mais sério]
 
-APRESENTAÇÃO DA OFERTA (15-20 minutos):
+APRESENTAÇêO DA OFERTA (15-20 minutos):
 - O que está incluído (detalhar cada módulo/bônus)
 - Valor de cada componente
 - Preço total vs. preço do webinar
@@ -1596,24 +1596,24 @@ FAQ AO VIVO (5-10 minutos):
 
 FECHAMENTO (3-5 minutos):
 - Última chance (urgência genuína)
-- Recapitular transformação prometida
+- Recapitular transformaçêo prometida
 - CTA final
 - Agradecimento
 
 ESPECIFICAÇÕES:
 Slides: [Número estimado]
 Elementos visuais: [Lista]
-Pontos de engajamento: [Quando pedir interação]
-Tom: [Progressão ao longo do webinar]
+Pontos de engajamento: [Quando pedir interaçêo]
+Tom: [Progressêo ao longo do webinar]
 ```
 
-**Por que funciona:** Educação primeiro constrói confiança, story pessoal cria conexão, oferta é consequência natural do valor.
+**Por que funciona:** Educaçêo primeiro constrói confiança, story pessoal cria conexêo, oferta é consequência natural do valor.
 
 ---
 
 ### Prompt 33: Funil de Vendas Completo
 
-**Lógica:** Mapear jornada do cliente com pontos de conversão estratégicos.
+**Lógica:** Mapear jornada do cliente com pontos de conversêo estratégicos.
 
 ```
 Crie funil de vendas completo:
@@ -1629,12 +1629,12 @@ TOPO DE FUNIL (Awareness):
 Objetivo: Atrair tráfego qualificado
 
 Táticas:
-1. [Tática 1]: [Descrição]
+1. [Tática 1]: [Descriçêo]
    - Canal: [Onde]
    - Conteúdo: [Tipo]
    - Métrica: [KPI]
 
-2. [Tática 2]: [Descrição]
+2. [Tática 2]: [Descriçêo]
    - Canal: [Onde]
    - Conteúdo: [Tipo]
    - Métrica: [KPI]
@@ -1644,7 +1644,7 @@ Lead Magnet:
 - Promessa: [Benefício específico]
 - Landing page: [Elementos principais]
 
-MEIO DE FUNIL (Consideração):
+MEIO DE FUNIL (Consideraçêo):
 Objetivo: Nutrir e educar leads
 
 Sequência de emails:
@@ -1653,22 +1653,22 @@ Sequência de emails:
 - Email 3 (Dia 5): [Tema e objetivo]
 - Email 4 (Dia 7): [Tema e objetivo]
 
-Conteúdo de nutrição:
+Conteúdo de nutriçêo:
 - Blog posts: [Tópicos]
 - Vídeos: [Tópicos]
 - Case studies: [Quantos]
 
-Pontos de conversão:
+Pontos de conversêo:
 - Tripwire: [Oferta de baixo ticket]
 - Webinar: [Tema]
 - Consulta gratuita: [Formato]
 
-FUNDO DE FUNIL (Decisão):
+FUNDO DE FUNIL (Decisêo):
 Objetivo: Converter em clientes
 
 Oferta principal:
 - Página de vendas: [Estrutura]
-- Garantia: [Tipo e duração]
+- Garantia: [Tipo e duraçêo]
 - Bônus: [Lista]
 - Escassez: [Tipo]
 
@@ -1676,14 +1676,14 @@ Sequência de fechamento:
 - Email 1: [Tema]
 - Email 2: [Tema]
 - Email 3: [Tema]
-- Email 4: [Último empurrão]
+- Email 4: [Último empurrêo]
 
 Objeções a abordar:
-1. [Objeção]: [Como abordar]
-2. [Objeção]: [Como abordar]
-3. [Objeção]: [Como abordar]
+1. [Objeçêo]: [Como abordar]
+2. [Objeçêo]: [Como abordar]
+3. [Objeçêo]: [Como abordar]
 
-PÓS-VENDA (Retenção):
+PÓS-VENDA (Retençêo):
 Objetivo: Maximizar LTV
 
 Onboarding:
@@ -1697,24 +1697,24 @@ Upsell/Cross-sell:
 - Timing: [Quando oferecer]
 
 MÉTRICAS POR ETAPA:
-- Topo: [Taxa de conversão esperada]
-- Meio: [Taxa de conversão esperada]
-- Fundo: [Taxa de conversão esperada]
+- Topo: [Taxa de conversêo esperada]
+- Meio: [Taxa de conversêo esperada]
+- Fundo: [Taxa de conversêo esperada]
 - LTV esperado: [Valor]
 
 ESPECIFICAÇÕES:
-Orçamento: [Se houver limitação]
+Orçamento: [Se houver limitaçêo]
 Equipe: [Recursos disponíveis]
-Timeline: [Prazo de implementação]
+Timeline: [Prazo de implementaçêo]
 ```
 
-**Por que funciona:** Visão holística da jornada, múltiplos pontos de conversão, métricas claras para otimização.
+**Por que funciona:** Visêo holística da jornada, múltiplos pontos de conversêo, métricas claras para otimizaçêo.
 
 ---
 
 ### Prompt 34: Análise de Concorrência
 
-**Lógica:** Análise estruturada para identificar oportunidades de diferenciação.
+**Lógica:** Análise estruturada para identificar oportunidades de diferenciaçêo.
 
 ```
 Faça análise competitiva detalhada:
@@ -1742,7 +1742,7 @@ Para cada concorrente:
 3. MARKETING:
 - Canais principais
 - Tipo de conteúdo
-- Frequência de publicação
+- Frequência de publicaçêo
 - Engajamento (estimado)
 
 4. VENDAS:
@@ -1755,7 +1755,7 @@ Para cada concorrente:
 - Onboarding
 - Suporte
 - Comunidade
-- Retenção (se visível)
+- Retençêo (se visível)
 
 ANÁLISE SWOT COMPARATIVA:
 
@@ -1763,22 +1763,22 @@ FORÇAS deles:
 - [O que fazem bem]
 
 FRAQUEZAS deles:
-- [Onde falham ou são medianos]
+- [Onde falham ou sêo medianos]
 
 OPORTUNIDADES para você:
 - [Gaps no mercado]
-- [Necessidades não atendidas]
+- [Necessidades nêo atendidas]
 
 AMEAÇAS:
-- [Onde eles são muito fortes]
+- [Onde eles sêo muito fortes]
 
 RECOMENDAÇÕES:
 
-1. DIFERENCIAÇÃO:
+1. DIFERENCIAÇêO:
 [Como você pode se posicionar de forma única]
 
 2. MENSAGEM:
-[Ângulos de marketing que eles não exploram]
+[Ângulos de marketing que eles nêo exploram]
 
 3. OFERTA:
 [Como estruturar sua oferta para se destacar]
@@ -1792,7 +1792,7 @@ FORMATO DE SAÍDA:
 - Recomendações priorizadas
 ```
 
-**Por que funciona:** Análise estruturada revela gaps, comparação direta facilita decisões, recomendações são acionáveis.
+**Por que funciona:** Análise estruturada revela gaps, comparaçêo direta facilita decisões, recomendações sêo acionáveis.
 
 ---
 
@@ -1807,11 +1807,11 @@ INFORMAÇÕES DEMOGRÁFICAS:
 - Nome (fictício): [Nome representativo]
 - Idade: [Faixa etária]
 - Gênero: [Se relevante]
-- Localização: [Cidade/Região]
+- Localizaçêo: [Cidade/Regiêo]
 - Estado civil: [Status]
 - Renda: [Faixa]
-- Educação: [Nível]
-- Profissão: [Cargo/Área]
+- Educaçêo: [Nível]
+- Profissêo: [Cargo/Área]
 
 INFORMAÇÕES PSICOGRÁFICAS:
 
@@ -1821,9 +1821,9 @@ Objetivos:
 3. [Objetivo relacionado ao seu produto]
 
 Desafios/Dores:
-1. [Dor principal]: [Descrição detalhada]
-2. [Dor secundária]: [Descrição]
-3. [Frustração específica]: [Descrição]
+1. [Dor principal]: [Descriçêo detalhada]
+2. [Dor secundária]: [Descriçêo]
+3. [Frustraçêo específica]: [Descriçêo]
 
 Valores:
 - [Valor 1]: [Por que importa]
@@ -1832,8 +1832,8 @@ Valores:
 
 Medos/Objeções:
 - [Medo 1]: [Como se manifesta]
-- [Objeção 1]: [Raciocínio por trás]
-- [Preocupação 1]: [Contexto]
+- [Objeçêo 1]: [Raciocínio por trás]
+- [Preocupaçêo 1]: [Contexto]
 
 COMPORTAMENTO:
 
@@ -1842,19 +1842,19 @@ Dia típico:
 
 Consumo de mídia:
 - Plataformas sociais: [Quais e como usa]
-- Fontes de informação: [Blogs, podcasts, etc.]
+- Fontes de informaçêo: [Blogs, podcasts, etc.]
 - Influenciadores que segue: [Tipos]
 
 Processo de compra:
 - Como pesquisa: [Comportamento]
-- Critérios de decisão: [O que valoriza]
+- Critérios de decisêo: [O que valoriza]
 - Objeções típicas: [O que impede compra]
-- Gatilhos de compra: [O que motiva ação]
+- Gatilhos de compra: [O que motiva açêo]
 
 CITAÇÕES (Como essa pessoa falaria):
-- Sobre o problema: "[Citação representativa]"
-- Sobre soluções tentadas: "[Citação]"
-- Objeção típica: "[Citação]"
+- Sobre o problema: "[Citaçêo representativa]"
+- Sobre soluções tentadas: "[Citaçêo]"
+- Objeçêo típica: "[Citaçêo]"
 
 COMO ALCANÇAR:
 - Canais mais efetivos: [Lista]
@@ -1863,12 +1863,12 @@ COMO ALCANÇAR:
 - Influenciadores/Marcas que confia: [Exemplos]
 
 COMO SEU PRODUTO AJUDA:
-- Transformação principal: [Antes → Depois]
+- Transformaçêo principal: [Antes → Depois]
 - Benefícios mais relevantes: [Lista priorizada]
 - Objeções a antecipar: [Como abordar]
 
-ANTI-PERSONA (Quem NÃO é seu cliente):
-[Descrever quem você NÃO quer atrair e por quê]
+ANTI-PERSONA (Quem NêO é seu cliente):
+[Descrever quem você NêO quer atrair e por quê]
 
 ESPECIFICAÇÕES:
 Produto/Serviço: [Seu produto]
@@ -1876,7 +1876,7 @@ Indústria: [Seu setor]
 Baseado em: [Pesquisa/Dados/Entrevistas]
 ```
 
-**Por que funciona:** Persona detalhada humaniza público, direciona mensagem, facilita criação de conteúdo relevante.
+**Por que funciona:** Persona detalhada humaniza público, direciona mensagem, facilita criaçêo de conteúdo relevante.
 
 ---
 
@@ -1890,10 +1890,10 @@ Baseado em: [Pesquisa/Dados/Entrevistas]
 Comece com os prompts da Categoria 1 (Métodos Fundamentais) e pratique cada um antes de avançar.
 
 ### Para Intermediários:
-Foque nas categorias 2-5 (Criação de Conteúdo, Marketing, Análise, Comunicação) e adapte para seu contexto.
+Foque nas categorias 2-5 (Criaçêo de Conteúdo, Marketing, Análise, Comunicaçêo) e adapte para seu contexto.
 
 ### Para Avançados:
-Explore as categorias 6-8 (Educação, Criatividade, Técnicas Avançadas) e combine múltiplos métodos.
+Explore as categorias 6-8 (Educaçêo, Criatividade, Técnicas Avançadas) e combine múltiplos métodos.
 
 ---
 
@@ -1911,7 +1911,7 @@ Explore as categorias 6-8 (Educação, Criatividade, Técnicas Avançadas) e com
 
 ## 💡 Próximos Passos
 
-1. **Pratique cada prompt** - Não apenas leia, use!
+1. **Pratique cada prompt** - Nêo apenas leia, use!
 2. **Adapte ao seu contexto** - Personalize para sua necessidade
 3. **Documente resultados** - Crie seu repositório de prompts que funcionam
 4. **Combine técnicas** - Os melhores prompts usam múltiplos métodos
@@ -1921,17 +1921,17 @@ Explore as categorias 6-8 (Educação, Criatividade, Técnicas Avançadas) e com
 
 **✨ Desenvolvido por Manus a partir de análise profunda de 159 tópicos sobre Prompt Engineering Avançado**
 
-*Versão 1.0 — Outubro 2025*
+*Versêo 1.0 — Outubro 2025*
 
 ---
 
-**Nota:** Este documento apresenta os primeiros 35 prompts. Os 65 restantes serão adicionados nas próximas seções, cobrindo todas as 8 categorias prometidas.
+**Nota:** Este documento apresenta os primeiros 35 prompts. Os 65 restantes serêo adicionados nas próximas seções, cobrindo todas as 8 categorias prometidas.
 
 
 
 ### Prompt 36: Estratégia de Conteúdo 90 Dias
 
-**Lógica:** Planejamento estratégico com temas, formatos e distribuição.
+**Lógica:** Planejamento estratégico com temas, formatos e distribuiçêo.
 
 ```
 Crie estratégia de conteúdo para 90 dias:
@@ -1953,7 +1953,7 @@ ANÁLISE INICIAL:
 Blog:
 - Frequência: [Posts por semana]
 - Tipos: [Guias/Listas/Cases/etc.]
-- Extensão média: [Palavras]
+- Extensêo média: [Palavras]
 
 Redes Sociais:
 - LinkedIn: [Frequência e formato]
@@ -1988,10 +1988,10 @@ MÊS 2 - [Tema do mês]:
 MÊS 3 - [Tema do mês]:
 [Repetir estrutura completa]
 
-4. DISTRIBUIÇÃO E AMPLIFICAÇÃO:
+4. DISTRIBUIÇêO E AMPLIFICAÇêO:
 - Reaproveitamento: [Como transformar 1 conteúdo em vários]
-- Promoção orgânica: [Estratégias]
-- Promoção paga: [Orçamento e canais]
+- Promoçêo orgânica: [Estratégias]
+- Promoçêo paga: [Orçamento e canais]
 
 5. MÉTRICAS DE SUCESSO:
 - Tráfego: [Meta]
@@ -2011,7 +2011,7 @@ Sazonalidade: [Eventos/Datas relevantes]
 
 ### Prompt 37: Copy para Página de Captura (Landing Page)
 
-**Lógica:** Foco único, remoção de distrações, CTA claro.
+**Lógica:** Foco único, remoçêo de distrações, CTA claro.
 
 ```
 Crie copy para landing page de captura:
@@ -2029,23 +2029,23 @@ Headline (H1):
 
 Subheadline:
 - Ampliar promessa da headline
-- Abordar objeção principal
+- Abordar objeçêo principal
 - 15-20 palavras
 
 Hero Image/Video:
-- Sugestão: [Tipo de visual]
+- Sugestêo: [Tipo de visual]
 
 CTA Primário:
-- Texto do botão: [Verbo de ação + benefício]
+- Texto do botêo: [Verbo de açêo + benefício]
 - Cor: [Contraste alto]
 
-SEÇÃO DE BENEFÍCIOS:
-Introdução: "Aqui está o que você vai [ganhar/aprender/conseguir]:"
+SEÇêO DE BENEFÍCIOS:
+Introduçêo: "Aqui está o que você vai [ganhar/aprender/conseguir]:"
 
 Benefício 1:
-- Ícone: [Sugestão]
+- Ícone: [Sugestêo]
 - Título: [Benefício específico]
-- Descrição: [2-3 linhas focando em transformação]
+- Descriçêo: [2-3 linhas focando em transformaçêo]
 
 Benefício 2:
 [Repetir estrutura]
@@ -2057,12 +2057,12 @@ PROVA SOCIAL (se aplicável):
 - Formato: [Depoimentos/Números/Logos]
 - Quantidade: [2-3 elementos]
 
-SEÇÃO DE URGÊNCIA (se genuína):
+SEÇêO DE URGÊNCIA (se genuína):
 - Tipo: [Escassez de tempo/Vagas limitadas/Bônus temporário]
 - Copy: [Texto específico]
 
 CTA SECUNDÁRIO:
-- Repetir CTA com variação de copy
+- Repetir CTA com variaçêo de copy
 - Reforçar garantia ou zero risco
 
 FOOTER:
@@ -2070,18 +2070,18 @@ FOOTER:
 - Selo de segurança (se aplicável)
 
 ESPECIFICAÇÕES:
-Extensão total: 200-400 palavras
+Extensêo total: 200-400 palavras
 Tom: [Urgente/Educativo/Inspirador]
 Elementos de confiança: [Lista]
 
 ELEMENTOS A REMOVER:
-✗ Menu de navegação
+✗ Menu de navegaçêo
 ✗ Links externos
 ✗ Múltiplos CTAs diferentes
 ✗ Informações desnecessárias
 ```
 
-**Por que funciona:** Foco único aumenta conversão, remoção de distrações mantém atenção, múltiplos CTAs capturam em diferentes momentos.
+**Por que funciona:** Foco único aumenta conversêo, remoçêo de distrações mantém atençêo, múltiplos CTAs capturam em diferentes momentos.
 
 ---
 
@@ -2097,22 +2097,22 @@ Produto/Serviço: [Nome]
 Plataformas: [Facebook/Google/LinkedIn/etc.]
 Orçamento: [Valor mensal]
 
-SEGMENTAÇÃO DE AUDIÊNCIA:
+SEGMENTAÇêO DE AUDIÊNCIA:
 
 SEGMENTO 1: Visitantes de Página Específica
 - Página: [Ex: Página de vendas]
-- Comportamento: Visitou mas não converteu
+- Comportamento: Visitou mas nêo converteu
 - Tamanho estimado: [Número]
 - Janela: [Últimos X dias]
 
 Mensagem:
-- Ângulo: [Abordar objeção principal]
+- Ângulo: [Abordar objeçêo principal]
 - Copy: [Texto do anúncio]
 - Oferta: [Incentivo específico]
-- Duração: [Dias de exposição]
+- Duraçêo: [Dias de exposiçêo]
 
 SEGMENTO 2: Carrinho Abandonado
-- Comportamento: Adicionou ao carrinho mas não comprou
+- Comportamento: Adicionou ao carrinho mas nêo comprou
 - Tamanho estimado: [Número]
 - Janela: [Últimos X dias]
 
@@ -2143,9 +2143,9 @@ CRIATIVO POR SEGMENTO:
 
 Para cada segmento:
 - Formato: [Imagem/Vídeo/Carrossel]
-- Visual: [Descrição]
+- Visual: [Descriçêo]
 - Copy: [Texto completo]
-- CTA: [Botão]
+- CTA: [Botêo]
 - Landing page: [URL de destino]
 
 ORÇAMENTO E LANCES:
@@ -2157,17 +2157,17 @@ ORÇAMENTO E LANCES:
 MÉTRICAS DE SUCESSO:
 - CTR esperado: [%]
 - CPC alvo: [Valor]
-- Taxa de conversão: [%]
+- Taxa de conversêo: [%]
 - ROAS alvo: [Valor]
 ```
 
-**Por que funciona:** Segmentação comportamental aumenta relevância, mensagens personalizadas melhoram conversão, sequências nutrem decisão.
+**Por que funciona:** Segmentaçêo comportamental aumenta relevância, mensagens personalizadas melhoram conversêo, sequências nutrem decisêo.
 
 ---
 
 ### Prompt 39: Proposta Comercial Irresistível
 
-**Lógica:** Estrutura consultiva focada em ROI e transformação.
+**Lógica:** Estrutura consultiva focada em ROI e transformaçêo.
 
 ```
 Crie proposta comercial:
@@ -2182,32 +2182,32 @@ ESTRUTURA:
 
 1. SUMÁRIO EXECUTIVO (1 página):
 - Entendimento do desafio
-- Solução proposta (resumo)
+- Soluçêo proposta (resumo)
 - Investimento total
 - ROI esperado
 - Próximos passos
 
 2. CONTEXTO E DESAFIOS (1-2 páginas):
-Situação Atual:
-[Descrever situação do cliente baseado em descoberta]
+Situaçêo Atual:
+[Descrever situaçêo do cliente baseado em descoberta]
 
 Desafios Identificados:
 1. [Desafio 1]: [Impacto no negócio]
 2. [Desafio 2]: [Impacto no negócio]
 3. [Desafio 3]: [Impacto no negócio]
 
-Consequências de Não Agir:
+Consequências de Nêo Agir:
 - Custo de oportunidade: [Quantificar]
 - Riscos: [Listar]
 
-3. SOLUÇÃO PROPOSTA (2-3 páginas):
+3. SOLUÇêO PROPOSTA (2-3 páginas):
 
 Abordagem:
 [Metodologia ou framework que você usa]
 
 Fases do Projeto:
 
-FASE 1: [Nome] (Duração: X semanas)
+FASE 1: [Nome] (Duraçêo: X semanas)
 Objetivos:
 - [Objetivo 1]
 - [Objetivo 2]
@@ -2216,10 +2216,10 @@ Entregas:
 - [Entrega 1]
 - [Entrega 2]
 
-FASE 2: [Nome] (Duração: X semanas)
+FASE 2: [Nome] (Duraçêo: X semanas)
 [Repetir estrutura]
 
-FASE 3: [Nome] (Duração: X semanas)
+FASE 3: [Nome] (Duraçêo: X semanas)
 [Repetir estrutura]
 
 4. RESULTADOS ESPERADOS (1 página):
@@ -2252,26 +2252,26 @@ Equipe:
 
 6. INVESTIMENTO (1 página):
 
-Opção 1: [Nome do pacote]
+Opçêo 1: [Nome do pacote]
 - Escopo: [O que inclui]
 - Investimento: [Valor]
 - Condições: [Pagamento]
 
-Opção 2: [Nome do pacote]
+Opçêo 2: [Nome do pacote]
 - Escopo: [O que inclui]
 - Investimento: [Valor]
 - Condições: [Pagamento]
 
-Opção 3 (Recomendada): [Nome do pacote]
+Opçêo 3 (Recomendada): [Nome do pacote]
 - Escopo: [O que inclui]
 - Investimento: [Valor]
 - Condições: [Pagamento]
 - Bônus: [Extras inclusos]
 
 7. PRÓXIMOS PASSOS:
-- Passo 1: [Ação e responsável]
-- Passo 2: [Ação e responsável]
-- Passo 3: [Ação e responsável]
+- Passo 1: [Açêo e responsável]
+- Passo 2: [Açêo e responsável]
+- Passo 3: [Açêo e responsável]
 
 Validade da Proposta: [Data]
 
@@ -2284,18 +2284,18 @@ Design: [Sugestões de layout]
 Anexos: [Documentos adicionais]
 ```
 
-**Por que funciona:** Estrutura consultiva demonstra expertise, ROI quantificado justifica investimento, opções dão sensação de controle.
+**Por que funciona:** Estrutura consultiva demonstra expertise, ROI quantificado justifica investimento, opções dêo sensaçêo de controle.
 
 ---
 
 ### Prompt 40: Estratégia de Lançamento de Produto
 
-**Lógica:** Construir antecipação em fases com múltiplos pontos de contato.
+**Lógica:** Construir antecipaçêo em fases com múltiplos pontos de contato.
 
 ```
 Crie estratégia de lançamento:
 
-PRODUTO: [Nome e descrição]
+PRODUTO: [Nome e descriçêo]
 DATA DE LANÇAMENTO: [Data]
 PÚBLICO: [Avatar]
 CANAIS: [Lista de canais disponíveis]
@@ -2303,15 +2303,15 @@ CANAIS: [Lista de canais disponíveis]
 ESTRUTURA DE LANÇAMENTO:
 
 FASE 1: PRÉ-PRÉ-LANÇAMENTO (4-6 semanas antes)
-Objetivo: Construir antecipação e lista
+Objetivo: Construir antecipaçêo e lista
 
 Semana 1-2: Teaser
 - Conteúdo: [Tipo de posts/emails]
-- Mensagem: [Ângulo - problema sem mencionar solução]
+- Mensagem: [Ângulo - problema sem mencionar soluçêo]
 - Frequência: [Posts por semana]
 - CTA: [Inscrever em lista de espera]
 
-Semana 3-4: Revelação Gradual
+Semana 3-4: Revelaçêo Gradual
 - Conteúdo: [Revelar aspectos do produto]
 - Mensagem: [Benefícios principais]
 - Frequência: [Posts por semana]
@@ -2320,7 +2320,7 @@ Semana 3-4: Revelação Gradual
 FASE 2: PRÉ-LANÇAMENTO (2 semanas antes)
 Objetivo: Educar e aquecer audiência
 
-Semana 1: Educação
+Semana 1: Educaçêo
 - Webinar/Live: [Tema relacionado ao problema]
 - Sequência de emails: [5-7 emails educativos]
 - Conteúdo social: [Posts diários com valor]
@@ -2328,7 +2328,7 @@ Semana 1: Educação
 Semana 2: Prova Social
 - Case studies: [Compartilhar beta testers]
 - Depoimentos: [Primeiros resultados]
-- Behind the scenes: [Processo de criação]
+- Behind the scenes: [Processo de criaçêo]
 
 FASE 3: LANÇAMENTO (Semana do lançamento)
 Objetivo: Converter lista aquecida
@@ -2339,12 +2339,12 @@ Dia -2: Último teaser
 
 Dia 0: ABERTURA
 - Email 1 (6h): [Anúncio oficial]
-- Social (manhã): [Post de lançamento]
+- Social (manhê): [Post de lançamento]
 - Email 2 (18h): [Reforço + primeiros depoimentos]
-- Live: [Demonstração do produto]
+- Live: [Demonstraçêo do produto]
 
 Dia 1:
-- Email: [Abordar objeção principal]
+- Email: [Abordar objeçêo principal]
 - Social: [Prova social - primeiros compradores]
 
 Dia 2:
@@ -2360,7 +2360,7 @@ Dia 4:
 - Social: [Últimas horas]
 
 Dia 5: FECHAMENTO
-- Email 1 (manhã): [Últimas horas]
+- Email 1 (manhê): [Últimas horas]
 - Email 2 (tarde): [Última chance - 3h]
 - Email 3 (1h antes): [Fechando agora]
 - Social: [Agradecimento + anúncio de fechamento]
@@ -2388,25 +2388,25 @@ Script de Live:
 MÉTRICAS DE SUCESSO:
 - Lista pré-lançamento: [Meta]
 - Taxa de abertura emails: [Meta]
-- Taxa de conversão: [Meta]
+- Taxa de conversêo: [Meta]
 - Receita total: [Meta]
 
 CONTINGÊNCIAS:
-- Se conversão baixa: [Plano B]
-- Se servidor cair: [Plano de comunicação]
-- Se objeção inesperada: [Como abordar]
+- Se conversêo baixa: [Plano B]
+- Se servidor cair: [Plano de comunicaçêo]
+- Se objeçêo inesperada: [Como abordar]
 ```
 
-**Por que funciona:** Antecipação construída em fases aumenta desejo, múltiplos pontos de contato capturam diferentes momentos, urgência genuína motiva ação.
+**Por que funciona:** Antecipaçêo construída em fases aumenta desejo, múltiplos pontos de contato capturam diferentes momentos, urgência genuína motiva açêo.
 
 ---
 
-### Prompt 41: Automação de Vendas (Chatbot/Email)
+### Prompt 41: Automaçêo de Vendas (Chatbot/Email)
 
-**Lógica:** Qualificar leads automaticamente e nutrir até conversão.
+**Lógica:** Qualificar leads automaticamente e nutrir até conversêo.
 
 ```
-Crie fluxo de automação de vendas:
+Crie fluxo de automaçêo de vendas:
 
 FERRAMENTA: [Chatbot/Email/WhatsApp]
 PRODUTO: [Nome]
@@ -2418,33 +2418,33 @@ PONTO DE ENTRADA:
 Gatilho: [Ex: Visitou página de preços]
 
 MENSAGEM INICIAL:
-[Saudação personalizada]
-[Pergunta de qualificação 1]
+[Saudaçêo personalizada]
+[Pergunta de qualificaçêo 1]
 
-RAMIFICAÇÃO 1:
-Se resposta = [Opção A]:
-→ [Próxima pergunta ou ação]
+RAMIFICAÇêO 1:
+Se resposta = [Opçêo A]:
+→ [Próxima pergunta ou açêo]
 
-Se resposta = [Opção B]:
+Se resposta = [Opçêo B]:
 → [Caminho diferente]
 
-QUALIFICAÇÃO:
+QUALIFICAÇêO:
 
 Pergunta 1: [Identificar necessidade]
-- Opção A: [Resposta] → [Próximo passo]
-- Opção B: [Resposta] → [Próximo passo]
-- Opção C: [Resposta] → [Desqualificar gentilmente]
+- Opçêo A: [Resposta] → [Próximo passo]
+- Opçêo B: [Resposta] → [Próximo passo]
+- Opçêo C: [Resposta] → [Desqualificar gentilmente]
 
 Pergunta 2: [Identificar urgência]
-- Opção A: [Resposta] → [Caminho rápido para venda]
-- Opção B: [Resposta] → [Caminho de nutrição]
+- Opçêo A: [Resposta] → [Caminho rápido para venda]
+- Opçêo B: [Resposta] → [Caminho de nutriçêo]
 
 Pergunta 3: [Identificar orçamento]
-- Opção A: [Resposta] → [Oferta premium]
-- Opção B: [Resposta] → [Oferta standard]
-- Opção C: [Resposta] → [Oferta entry-level]
+- Opçêo A: [Resposta] → [Oferta premium]
+- Opçêo B: [Resposta] → [Oferta standard]
+- Opçêo C: [Resposta] → [Oferta entry-level]
 
-NUTRIÇÃO (Para leads não prontos):
+NUTRIÇêO (Para leads nêo prontos):
 
 Dia 0: [Conteúdo educativo 1]
 Dia 2: [Case study]
@@ -2453,16 +2453,16 @@ Dia 7: [Oferta suave]
 Dia 10: [Prova social]
 Dia 14: [Oferta direta]
 
-CONVERSÃO (Para leads quentes):
+CONVERSêO (Para leads quentes):
 
 Mensagem: [Apresentar oferta]
-Objeção 1: [Se mencionar preço] → [Resposta]
-Objeção 2: [Se mencionar timing] → [Resposta]
-Objeção 3: [Se pedir para pensar] → [Resposta]
+Objeçêo 1: [Se mencionar preço] → [Resposta]
+Objeçêo 2: [Se mencionar timing] → [Resposta]
+Objeçêo 3: [Se pedir para pensar] → [Resposta]
 
 CTA: [Agendar call/Comprar agora/Solicitar proposta]
 
-FOLLOW-UP (Se não responder):
+FOLLOW-UP (Se nêo responder):
 
 Após 24h: [Mensagem de reengajamento]
 Após 3 dias: [Oferta alternativa]
@@ -2473,16 +2473,16 @@ Quando transferir:
 - [Critério 1]
 - [Critério 2]
 
-Mensagem de transição:
+Mensagem de transiçêo:
 [Copy para passar para vendedor]
 
 ESPECIFICAÇÕES:
 Tom: [Conversacional/Profissional]
-Personalização: [Variáveis a usar]
+Personalizaçêo: [Variáveis a usar]
 Horário de envio: [Timing otimizado]
 ```
 
-**Por que funciona:** Qualificação automática economiza tempo, personalização aumenta engajamento, nutrição gradual converte leads frios.
+**Por que funciona:** Qualificaçêo automática economiza tempo, personalizaçêo aumenta engajamento, nutriçêo gradual converte leads frios.
 
 ---
 
@@ -2513,7 +2513,7 @@ Copy:
 - Um clique para adicionar
 
 2. UPSELL PÓS-COMPRA (Thank You Page):
-Momento: Imediatamente após confirmação
+Momento: Imediatamente após confirmaçêo
 
 Oferta: [Upgrade ou complemento]
 Posicionamento: "Parabéns! Quer maximizar seus resultados?"
@@ -2522,7 +2522,7 @@ Copy:
 [Oferta especial one-time]
 - Disponível apenas agora
 - Desconto significativo
-- Sem fricção (mesmo método de pagamento)
+- Sem fricçêo (mesmo método de pagamento)
 
 3. CROSS-SELL NO ONBOARDING:
 Momento: Durante primeiros 7 dias de uso
@@ -2538,19 +2538,19 @@ Email Dia 7:
 Assunto: [Próximo nível]
 Conteúdo:
 - Parabenizar progresso
-- Apresentar caminho de evolução
+- Apresentar caminho de evoluçêo
 - Oferecer produto complementar com case study
 
 4. UPSELL BASEADO EM COMPORTAMENTO:
-Gatilho: [Ação específica do usuário]
+Gatilho: [Açêo específica do usuário]
 
-Se usuário [ação]:
+Se usuário [açêo]:
 → Oferecer: [Produto específico]
 → Mensagem: [Copy personalizado]
 → Canal: [Email/In-app/etc.]
 
-5. UPSELL DE RENOVAÇÃO/UPGRADE:
-Momento: [X dias antes de renovação]
+5. UPSELL DE RENOVAÇêO/UPGRADE:
+Momento: [X dias antes de renovaçêo]
 
 Sequência:
 Email 1 (30 dias antes):
@@ -2577,42 +2577,42 @@ Oferta 2: [Nome do produto]
 [Repetir estrutura]
 
 MÉTRICAS:
-- Taxa de aceitação alvo: [%]
+- Taxa de aceitaçêo alvo: [%]
 - AOV (Average Order Value) alvo: [Valor]
 - LTV esperado: [Valor]
 
 REGRAS:
-- Não oferecer mais de 1 upsell por semana
-- Sempre relacionar com benefício, não apenas venda
-- Respeitar se cliente recusar (não insistir)
+- Nêo oferecer mais de 1 upsell por semana
+- Sempre relacionar com benefício, nêo apenas venda
+- Respeitar se cliente recusar (nêo insistir)
 ```
 
-**Por que funciona:** Timing estratégico aumenta aceitação, ofertas complementares agregam valor real, múltiplos pontos de upsell maximizam LTV.
+**Por que funciona:** Timing estratégico aumenta aceitaçêo, ofertas complementares agregam valor real, múltiplos pontos de upsell maximizam LTV.
 
 ---
 
-### Prompt 43: Reativação de Leads Frios
+### Prompt 43: Reativaçêo de Leads Frios
 
 **Lógica:** Reengajar com novo ângulo e oferta irresistível.
 
 ```
-Crie campanha de reativação:
+Crie campanha de reativaçêo:
 
-SEGMENTO: [Ex: Leads que não abrem emails há 90+ dias]
+SEGMENTO: [Ex: Leads que nêo abrem emails há 90+ dias]
 TAMANHO DA LISTA: [Número]
 OBJETIVO: [Reengajar X%]
 
 ESTRATÉGIA:
 
 FASE 1: LIMPEZA DE LISTA
-Email de Confirmação:
+Email de Confirmaçêo:
 
 Assunto: "[Nome], ainda quer receber nossos emails?"
 
 Copy:
 "Olá [Nome],
 
-Notei que você não tem aberto nossos emails há algum tempo.
+Notei que você nêo tem aberto nossos emails há algum tempo.
 
 Sem problemas! Entendo que caixas de entrada ficam cheias.
 
@@ -2620,17 +2620,17 @@ Mas antes de te remover da lista, queria confirmar:
 
 Você ainda quer receber [tipo de conteúdo]?
 
-[BOTÃO: Sim, quero continuar recebendo]
-[LINK: Não, pode me remover]
+[BOTêO: Sim, quero continuar recebendo]
+[LINK: Nêo, pode me remover]
 
-Se não responder em 7 dias, vou assumir que não tem mais 
+Se nêo responder em 7 dias, vou assumir que nêo tem mais 
 interesse e te remover (sem ressentimentos 😊).
 
 [Assinatura]"
 
 FASE 2: REENGAJAMENTO (Para quem clicou "Sim")
 
-Email 1 - Reconexão:
+Email 1 - Reconexêo:
 Assunto: "Que bom te ter de volta, [Nome]!"
 
 Copy:
@@ -2654,7 +2654,7 @@ Copy:
 - Desconto significativo
 - Urgência genuína (7 dias)
 
-FASE 3: NOVA ABORDAGEM (Para quem não respondeu)
+FASE 3: NOVA ABORDAGEM (Para quem nêo respondeu)
 
 Email de "Breakup":
 Assunto: "É um adeus?"
@@ -2663,9 +2663,9 @@ Copy:
 "[Nome],
 
 Tentei te alcançar algumas vezes, mas parece que nossos 
-emails não estão agregando valor para você.
+emails nêo estêo agregando valor para você.
 
-Tudo bem! Não quero lotar sua caixa de entrada.
+Tudo bem! Nêo quero lotar sua caixa de entrada.
 
 Este é meu último email.
 
@@ -2682,7 +2682,7 @@ E se em algum momento quiser voltar, estarei aqui:
 Desejo tudo de bom,
 [Assinatura]"
 
-FASE 4: SEGMENTAÇÃO POR RESPOSTA
+FASE 4: SEGMENTAÇêO POR RESPOSTA
 
 Para quem respondeu pesquisa:
 → Email agradecendo + oferta personalizada baseada no feedback
@@ -2690,12 +2690,12 @@ Para quem respondeu pesquisa:
 Para quem se reinscreveu:
 → Sequência de boas-vindas renovada
 
-Para quem não respondeu nada:
+Para quem nêo respondeu nada:
 → Remover da lista (manter apenas em lista de remarketing)
 
 OFERTAS ESPECÍFICAS:
 
-Oferta de Reativação:
+Oferta de Reativaçêo:
 - Produto: [Nome]
 - Desconto: [% ou valor]
 - Bônus: [Extra especial]
@@ -2705,17 +2705,17 @@ Oferta de Reativação:
 MÉTRICAS:
 - Taxa de abertura esperada: [%]
 - Taxa de reengajamento: [%]
-- Taxa de conversão: [%]
+- Taxa de conversêo: [%]
 - ROI da campanha: [Valor]
 
 TIMING:
 - Email 1: Dia 0
 - Email 2: Dia 3 (para quem abriu email 1)
 - Email 3: Dia 7 (para quem abriu email 2)
-- Email "Breakup": Dia 10 (para quem não abriu nenhum)
+- Email "Breakup": Dia 10 (para quem nêo abriu nenhum)
 ```
 
-**Por que funciona:** Limpeza de lista melhora deliverability, abordagem honesta gera respeito, oferta especial motiva ação.
+**Por que funciona:** Limpeza de lista melhora deliverability, abordagem honesta gera respeito, oferta especial motiva açêo.
 
 ---
 
@@ -2728,25 +2728,25 @@ Crie estrutura de programa de afiliados:
 
 PRODUTO: [Nome]
 PREÇO: [Valor]
-COMISSÃO: [% ou valor fixo]
+COMISSêO: [% ou valor fixo]
 
 ESTRUTURA DO PROGRAMA:
 
 1. NÍVEIS DE AFILIADOS:
 
 Nível Bronze (0-10 vendas/mês):
-- Comissão: [%]
+- Comissêo: [%]
 - Benefícios: [Lista]
 - Recursos: [Materiais básicos]
 
 Nível Prata (11-30 vendas/mês):
-- Comissão: [% maior]
+- Comissêo: [% maior]
 - Benefícios: [Lista expandida]
 - Recursos: [Materiais avançados]
 - Bônus: [Incentivo extra]
 
 Nível Ouro (31+ vendas/mês):
-- Comissão: [% premium]
+- Comissêo: [% premium]
 - Benefícios: [Lista completa]
 - Recursos: [Acesso VIP]
 - Bônus: [Incentivos especiais]
@@ -2756,7 +2756,7 @@ Nível Ouro (31+ vendas/mês):
 
 Email Swipes (5-7 emails prontos):
 
-Email 1 - Introdução:
+Email 1 - Introduçêo:
 Assunto: [Linha de assunto]
 Copy: [Texto completo]
 
@@ -2790,9 +2790,9 @@ Post 3 (Facebook):
 [Continuar...]
 
 Banners e Criativos:
-- Tamanho 1: [Dimensões] - [Descrição]
-- Tamanho 2: [Dimensões] - [Descrição]
-- Tamanho 3: [Dimensões] - [Descrição]
+- Tamanho 1: [Dimensões] - [Descriçêo]
+- Tamanho 2: [Dimensões] - [Descriçêo]
+- Tamanho 3: [Dimensões] - [Descriçêo]
 
 3. PÁGINA DE RECURSOS PARA AFILIADOS:
 
@@ -2810,17 +2810,17 @@ Módulo 1: Como Promover Efetivamente
 - [Tópico 2]
 - [Tópico 3]
 
-Módulo 2: Estratégias de Conversão
+Módulo 2: Estratégias de Conversêo
 - [Tópico 1]
 - [Tópico 2]
 
-Módulo 3: Otimização e Escala
+Módulo 3: Otimizaçêo e Escala
 - [Tópico 1]
 - [Tópico 2]
 
 5. INCENTIVOS E COMPETIÇÕES:
 
-Competição Mensal:
+Competiçêo Mensal:
 - Prêmio: [Valor ou benefício]
 - Critério: [Mais vendas/Mais leads/etc.]
 
@@ -2829,11 +2829,11 @@ Bônus Especiais:
 - 10 vendas: [Bônus]
 - 50 vendas: [Bônus]
 
-6. COMUNICAÇÃO COM AFILIADOS:
+6. COMUNICAÇêO COM AFILIADOS:
 
 Newsletter Semanal:
 - Atualizações de produto
-- Dicas de promoção
+- Dicas de promoçêo
 - Destaque do afiliado da semana
 - Novos materiais disponíveis
 
@@ -2842,32 +2842,32 @@ Email de Boas-Vindas (Novo Afiliado):
 
 7. TERMOS E CONDIÇÕES:
 
-- Duração do cookie: [Dias]
-- Política de reembolso: [Como afeta comissão]
+- Duraçêo do cookie: [Dias]
+- Política de reembolso: [Como afeta comissêo]
 - Métodos de pagamento: [Lista]
 - Frequência de pagamento: [Mensal/Quinzenal]
 - Threshold mínimo: [Valor]
-- Proibições: [O que não pode fazer]
+- Proibições: [O que nêo pode fazer]
 
 MÉTRICAS DE SUCESSO:
 - Número de afiliados ativos: [Meta]
 - Vendas via afiliados: [% do total]
 - Ticket médio por afiliado: [Valor]
-- Taxa de ativação: [%]
+- Taxa de ativaçêo: [%]
 ```
 
-**Por que funciona:** Materiais prontos facilitam promoção, níveis incentivam crescimento, recursos reduzem fricção.
+**Por que funciona:** Materiais prontos facilitam promoçêo, níveis incentivam crescimento, recursos reduzem fricçêo.
 
 ---
 
-### Prompt 45: Pesquisa de Mercado e Validação
+### Prompt 45: Pesquisa de Mercado e Validaçêo
 
 **Lógica:** Coletar dados qualitativos e quantitativos antes de investir.
 
 ```
 Crie plano de pesquisa de mercado:
 
-IDEIA/PRODUTO: [Descrição]
+IDEIA/PRODUTO: [Descriçêo]
 PÚBLICO-ALVO: [Hipótese]
 OBJETIVO: Validar [Aspecto específico]
 
@@ -2892,34 +2892,34 @@ FASE 2: PESQUISA QUALITATIVA (Entrevistas)
 Objetivo: Entender profundamente dores e desejos
 
 Número de entrevistas: 15-20
-Duração: 30-45 minutos cada
+Duraçêo: 30-45 minutos cada
 Formato: [Zoom/Presencial/Telefone]
 
 Roteiro de Entrevista:
 
 ABERTURA (5 min):
-- Agradecer participação
+- Agradecer participaçêo
 - Explicar objetivo
-- Pedir permissão para gravar
+- Pedir permissêo para gravar
 
 CONTEXTO (10 min):
-1. "Me conte sobre [situação relacionada ao problema]"
+1. "Me conte sobre [situaçêo relacionada ao problema]"
 2. "Como você lida com [problema] atualmente?"
 3. "Qual a frequência que isso acontece?"
 
 DORES (15 min):
-4. "Qual o maior desafio que você enfrenta com [situação]?"
+4. "Qual o maior desafio que você enfrenta com [situaçêo]?"
 5. "O que você já tentou para resolver?"
-6. "Por que não funcionou?"
+6. "Por que nêo funcionou?"
 7. "Quanto isso te custa (tempo/dinheiro/stress)?"
 
 SOLUÇÕES (10 min):
-8. "Se você pudesse ter uma solução mágica, como seria?"
-9. "O que seria indispensável nessa solução?"
-10. "O que seria 'nice to have' mas não essencial?"
+8. "Se você pudesse ter uma soluçêo mágica, como seria?"
+9. "O que seria indispensável nessa soluçêo?"
+10. "O que seria 'nice to have' mas nêo essencial?"
 
-VALIDAÇÃO (5 min):
-11. "Se eu criasse [descrição da sua solução], você usaria?"
+VALIDAÇêO (5 min):
+11. "Se eu criasse [descriçêo da sua soluçêo], você usaria?"
 12. "Quanto você pagaria por isso?"
 13. "O que te faria comprar imediatamente?"
 
@@ -2938,40 +2938,40 @@ Incentivo: [Sorteio/Desconto/Lead magnet]
 
 Estrutura do Questionário:
 
-SEÇÃO 1: Qualificação (3-4 perguntas)
+SEÇêO 1: Qualificaçêo (3-4 perguntas)
 1. [Pergunta demográfica]
-2. [Pergunta de qualificação]
+2. [Pergunta de qualificaçêo]
 3. [Pergunta de comportamento]
 
-SEÇÃO 2: Problema (5-6 perguntas)
+SEÇêO 2: Problema (5-6 perguntas)
 4. "Com que frequência você enfrenta [problema]?"
    - [ ] Diariamente
    - [ ] Semanalmente
    - [ ] Mensalmente
    - [ ] Raramente
 
-5. "Quão frustrante é [problema] para você?"
+5. "Quêo frustrante é [problema] para você?"
    - Escala 1-10
 
 6. "Quanto tempo/dinheiro você perde com [problema]?"
    - [Opções]
 
-SEÇÃO 3: Soluções Atuais (3-4 perguntas)
+SEÇêO 3: Soluções Atuais (3-4 perguntas)
 7. "Como você resolve [problema] hoje?"
    - [Lista de opções + Outro]
 
-8. "Quão satisfeito está com solução atual?"
+8. "Quêo satisfeito está com soluçêo atual?"
    - Escala 1-10
 
-SEÇÃO 4: Validação da Solução (4-5 perguntas)
-9. "Se existisse [sua solução], você usaria?"
+SEÇêO 4: Validaçêo da Soluçêo (4-5 perguntas)
+9. "Se existisse [sua soluçêo], você usaria?"
    - [ ] Definitivamente sim
    - [ ] Provavelmente sim
    - [ ] Talvez
-   - [ ] Provavelmente não
-   - [ ] Definitivamente não
+   - [ ] Provavelmente nêo
+   - [ ] Definitivamente nêo
 
-10. "Quanto pagaria por [solução]?"
+10. "Quanto pagaria por [soluçêo]?"
     - [ ] Menos de R$ X
     - [ ] R$ X - R$ Y
     - [ ] R$ Y - R$ Z
@@ -2980,13 +2980,13 @@ SEÇÃO 4: Validação da Solução (4-5 perguntas)
 11. "Qual feature seria mais importante?"
     - [Lista para ranquear]
 
-SEÇÃO 5: Contato (Opcional)
+SEÇêO 5: Contato (Opcional)
 12. "Quer ser avisado quando lançarmos?"
     - Email: _______
 
 FASE 4: MVP/TESTE DE FUMAÇA
 
-Objetivo: Validar disposição de pagar
+Objetivo: Validar disposiçêo de pagar
 
 Método: Landing page com pré-venda
 
@@ -3000,22 +3000,22 @@ Tráfego:
 - Anúncios: [Orçamento de R$ X]
 - Orgânico: [Canais]
 
-Métrica de validação:
+Métrica de validaçêo:
 - Se [X]% dos visitantes se inscreverem = Validado
 - Se [Y]% pagarem antecipado = Fortemente validado
 
-FASE 5: ANÁLISE E DECISÃO
+FASE 5: ANÁLISE E DECISêO
 
 Compilar dados:
 - Entrevistas: [Temas principais]
 - Survey: [Estatísticas-chave]
-- MVP: [Taxa de conversão]
+- MVP: [Taxa de conversêo]
 
 Critérios de GO/NO-GO:
 ✓ Problema é frequente e doloroso
-✓ Soluções atuais são insatisfatórias
+✓ Soluções atuais sêo insatisfatórias
 ✓ [X]% disse que usaria
-✓ Disposição de pagar é adequada
+✓ Disposiçêo de pagar é adequada
 ✓ Tamanho de mercado é suficiente
 
 Se 4/5 critérios = GO
@@ -3042,7 +3042,7 @@ Conduza análise SWOT detalhada:
 CONTEXTO:
 Empresa/Produto: [Nome]
 Indústria: [Setor]
-Objetivo da análise: [Decisão a tomar]
+Objetivo da análise: [Decisêo a tomar]
 
 FORÇAS (Strengths - Fatores Internos Positivos):
 
@@ -3069,7 +3069,7 @@ Liste 5-7 fraquezas principais:
 1. [Fraqueza 1]
    - Evidência: [Dados que comprovam]
    - Impacto: [Como isso prejudica]
-   - Plano de mitigação: [Como melhorar]
+   - Plano de mitigaçêo: [Como melhorar]
 
 2. [Fraqueza 2]
    [Repetir estrutura]
@@ -3078,14 +3078,14 @@ Perguntas orientadoras:
 - O que podemos melhorar?
 - Onde temos menos recursos que concorrentes?
 - O que clientes veem como nossas fraquezas?
-- Que processos precisam de otimização?
+- Que processos precisam de otimizaçêo?
 
 OPORTUNIDADES (Opportunities - Fatores Externos Positivos):
 
 Liste 5-7 oportunidades principais:
 
 1. [Oportunidade 1]
-   - Descrição: [Detalhe da oportunidade]
+   - Descriçêo: [Detalhe da oportunidade]
    - Tamanho: [Potencial de impacto]
    - Timing: [Janela de oportunidade]
    - Requisitos: [O que precisa para capturar]
@@ -3096,7 +3096,7 @@ Liste 5-7 oportunidades principais:
 Perguntas orientadoras:
 - Que tendências de mercado podemos aproveitar?
 - Que mudanças regulatórias criam oportunidades?
-- Que necessidades não atendidas existem?
+- Que necessidades nêo atendidas existem?
 - Que tecnologias emergentes podemos usar?
 
 AMEAÇAS (Threats - Fatores Externos Negativos):
@@ -3104,7 +3104,7 @@ AMEAÇAS (Threats - Fatores Externos Negativos):
 Liste 5-7 ameaças principais:
 
 1. [Ameaça 1]
-   - Descrição: [Detalhe da ameaça]
+   - Descriçêo: [Detalhe da ameaça]
    - Probabilidade: [Alta/Média/Baixa]
    - Impacto potencial: [Gravidade]
    - Plano de contingência: [Como se proteger]
@@ -3114,7 +3114,7 @@ Liste 5-7 ameaças principais:
 
 Perguntas orientadoras:
 - Que obstáculos enfrentamos?
-- O que concorrentes estão fazendo?
+- O que concorrentes estêo fazendo?
 - Que mudanças de mercado nos ameaçam?
 - Que vulnerabilidades temos?
 
@@ -3140,20 +3140,20 @@ Como minimizar fraquezas e evitar ameaças?
 1. [Estratégia 1]
 2. [Estratégia 2]
 
-PRIORIZAÇÃO:
+PRIORIZAÇêO:
 
 Top 3 Ações Imediatas:
-1. [Ação]: [Justificativa]
-2. [Ação]: [Justificativa]
-3. [Ação]: [Justificativa]
+1. [Açêo]: [Justificativa]
+2. [Açêo]: [Justificativa]
+3. [Açêo]: [Justificativa]
 
 FORMATO DE SAÍDA:
 - Matriz visual 2x2
 - Análise narrativa detalhada
-- Plano de ação priorizado
+- Plano de açêo priorizado
 ```
 
-**Por que funciona:** Estrutura força pensamento sistemático, análise cruzada revela estratégias não óbvias, priorização facilita execução.
+**Por que funciona:** Estrutura força pensamento sistemático, análise cruzada revela estratégias nêo óbvias, priorizaçêo facilita execuçêo.
 
 ---
 
@@ -3174,7 +3174,7 @@ Objetivo: [O que você quer descobrir]
 
 ANÁLISE SOLICITADA:
 
-1. LIMPEZA E VALIDAÇÃO:
+1. LIMPEZA E VALIDAÇêO:
 - Identificar dados faltantes ou inconsistentes
 - Sugerir tratamento
 - Validar qualidade geral
@@ -3184,7 +3184,7 @@ Para cada métrica principal:
 - Média
 - Mediana
 - Moda
-- Desvio padrão
+- Desvio padrêo
 - Mínimo/Máximo
 - Percentis (25, 50, 75)
 
@@ -3192,9 +3192,9 @@ Para cada métrica principal:
 - Identificar padrões temporais
 - Sazonalidade (se aplicável)
 - Crescimento/Declínio
-- Pontos de inflexão
+- Pontos de inflexêo
 
-4. SEGMENTAÇÃO:
+4. SEGMENTAÇêO:
 Agrupar dados por:
 - [Critério 1]: [Insights por segmento]
 - [Critério 2]: [Insights por segmento]
@@ -3202,8 +3202,8 @@ Agrupar dados por:
 
 5. CORRELAÇÕES:
 Identificar relações entre variáveis:
-- [Variável A] vs [Variável B]: [Correlação e significância]
-- [Variável C] vs [Variável D]: [Correlação e significância]
+- [Variável A] vs [Variável B]: [Correlaçêo e significância]
+- [Variável C] vs [Variável D]: [Correlaçêo e significância]
 
 6. ANOMALIAS:
 - Outliers identificados
@@ -3215,7 +3215,7 @@ Identificar relações entre variáveis:
 Insight 1: [Título]
 - Descoberta: [O que os dados mostram]
 - Significância: [Por que importa]
-- Ação recomendada: [O que fazer]
+- Açêo recomendada: [O que fazer]
 - Impacto esperado: [Resultado]
 
 Insight 2: [Título]
@@ -3232,12 +3232,12 @@ Insight 3: [Título]
 9. RECOMENDAÇÕES:
 
 Imediatas (próximos 30 dias):
-1. [Ação]: [Justificativa baseada em dados]
-2. [Ação]: [Justificativa baseada em dados]
+1. [Açêo]: [Justificativa baseada em dados]
+2. [Açêo]: [Justificativa baseada em dados]
 
 Médio prazo (30-90 dias):
-1. [Ação]: [Justificativa baseada em dados]
-2. [Ação]: [Justificativa baseada em dados]
+1. [Açêo]: [Justificativa baseada em dados]
+2. [Açêo]: [Justificativa baseada em dados]
 
 10. PRÓXIMAS ANÁLISES:
 Dados adicionais a coletar:
@@ -3251,19 +3251,19 @@ FORMATO DE SAÍDA:
 - Apêndice com metodologia
 ```
 
-**Por que funciona:** Estrutura sistemática garante análise completa, foco em insights acionáveis, visualizações facilitam compreensão.
+**Por que funciona:** Estrutura sistemática garante análise completa, foco em insights acionáveis, visualizações facilitam compreensêo.
 
 ---
 
 ### Prompt 48: Pesquisa de Palavras-Chave (SEO)
 
-**Lógica:** Identificar oportunidades de ranking com análise de intenção e competitividade.
+**Lógica:** Identificar oportunidades de ranking com análise de intençêo e competitividade.
 
 ```
 Conduza pesquisa de palavras-chave:
 
 NICHO: [Seu nicho/indústria]
-OBJETIVO: [Tráfego/Conversão/Autoridade]
+OBJETIVO: [Tráfego/Conversêo/Autoridade]
 SITE: [URL do seu site]
 
 FASE 1: BRAINSTORMING DE SEEDS
@@ -3279,7 +3279,7 @@ Para cada tópico, liste:
 - Termos relacionados
 - Perguntas comuns
 
-FASE 2: EXPANSÃO
+FASE 2: EXPANSêO
 
 Ferramentas a usar:
 - Google Keyword Planner
@@ -3302,20 +3302,20 @@ Keyword: [Palavra-chave]
 - Volume de busca mensal: [Número]
 - Dificuldade (KD): [0-100]
 - CPC: [Valor]
-- Intenção: [Informacional/Navegacional/Transacional/Comercial]
+- Intençêo: [Informacional/Navegacional/Transacional/Comercial]
 - Tendência: [Crescendo/Estável/Declinando]
 - SERP Features: [Featured snippet/People also ask/etc.]
 
-FASE 4: ANÁLISE DE INTENÇÃO
+FASE 4: ANÁLISE DE INTENÇêO
 
 Para top 20-30 keywords:
 
 Keyword: [Palavra-chave]
-Intenção primária: [Tipo]
+Intençêo primária: [Tipo]
 Análise dos top 10 resultados:
 - Tipo de conteúdo dominante: [Blog post/Página de produto/Vídeo/etc.]
-- Extensão média: [Palavras]
-- Formato comum: [Lista/Guia/Comparação/etc.]
+- Extensêo média: [Palavras]
+- Formato comum: [Lista/Guia/Comparaçêo/etc.]
 - Elementos comuns: [Imagens/Vídeos/Tabelas/etc.]
 
 Gap de conteúdo identificado:
@@ -3328,7 +3328,7 @@ Para cada keyword prioritária:
 Concorrente 1: [URL]
 - Domain Authority: [Número]
 - Backlinks para página: [Número]
-- Qualidade do conteúdo: [Avaliação]
+- Qualidade do conteúdo: [Avaliaçêo]
 - Pontos fortes: [Lista]
 - Pontos fracos: [Lista]
 
@@ -3338,25 +3338,25 @@ Oportunidade de ranking:
 - Dificuldade real: [Baixa/Média/Alta]
 - Estratégia para superar: [Abordagem]
 
-FASE 6: PRIORIZAÇÃO
+FASE 6: PRIORIZAÇêO
 
-Matriz de priorização:
+Matriz de priorizaçêo:
 
 Alta Prioridade (Volume alto + Dificuldade baixa/média):
-1. [Keyword]: Volume [X], KD [Y], Intenção [Z]
-2. [Keyword]: Volume [X], KD [Y], Intenção [Z]
+1. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
+2. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
 
 Média Prioridade (Volume médio + Dificuldade baixa):
-1. [Keyword]: Volume [X], KD [Y], Intenção [Z]
-2. [Keyword]: Volume [X], KD [Y], Intenção [Z]
+1. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
+2. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
 
-Baixa Prioridade (Volume baixo mas alta conversão):
-1. [Keyword]: Volume [X], KD [Y], Intenção [Z]
-2. [Keyword]: Volume [X], KD [Y], Intenção [Z]
+Baixa Prioridade (Volume baixo mas alta conversêo):
+1. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
+2. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
 
 Long-term (Volume alto mas alta dificuldade):
-1. [Keyword]: Volume [X], KD [Y], Intenção [Z]
-2. [Keyword]: Volume [X], KD [Y], Intenção [Z]
+1. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
+2. [Keyword]: Volume [X], KD [Y], Intençêo [Z]
 
 FASE 7: CLUSTERS DE CONTEÚDO
 
@@ -3392,30 +3392,30 @@ FORMATO DE SAÍDA:
 - Briefs de conteúdo para top 5 keywords
 ```
 
-**Por que funciona:** Análise de intenção garante relevância, priorização otimiza ROI, clusters criam autoridade temática.
+**Por que funciona:** Análise de intençêo garante relevância, priorizaçêo otimiza ROI, clusters criam autoridade temática.
 
 ---
 
-### Prompt 49: Análise de Funil de Conversão
+### Prompt 49: Análise de Funil de Conversêo
 
-**Lógica:** Identificar gargalos e oportunidades de otimização em cada etapa.
+**Lógica:** Identificar gargalos e oportunidades de otimizaçêo em cada etapa.
 
 ```
-Analise funil de conversão:
+Analise funil de conversêo:
 
 DADOS DO FUNIL:
 
 Etapa 1: [Nome da etapa]
 - Visitantes: [Número]
-- Taxa de conversão para próxima etapa: [%]
+- Taxa de conversêo para próxima etapa: [%]
 
 Etapa 2: [Nome da etapa]
 - Visitantes: [Número]
-- Taxa de conversão: [%]
+- Taxa de conversêo: [%]
 
 Etapa 3: [Nome da etapa]
 - Visitantes: [Número]
-- Taxa de conversão: [%]
+- Taxa de conversêo: [%]
 
 Etapa 4: [Nome da etapa]
 - Conversões: [Número]
@@ -3431,18 +3431,18 @@ Métricas atuais:
 - Visitantes: [Número]
 - Taxa de saída: [%]
 - Tempo médio na página: [Segundos]
-- Taxa de rejeição: [%]
+- Taxa de rejeiçêo: [%]
 
 Benchmark da indústria:
-- Taxa de conversão típica: [%]
-- Comparação: [Acima/Abaixo/Na média]
+- Taxa de conversêo típica: [%]
+- Comparaçêo: [Acima/Abaixo/Na média]
 
 Análise qualitativa:
 - Principais fontes de tráfego: [Lista]
-- Qualidade do tráfego: [Avaliação]
+- Qualidade do tráfego: [Avaliaçêo]
 - Mensagem/Oferta: [Alinhamento com expectativa]
 
-Hipóteses de otimização:
+Hipóteses de otimizaçêo:
 1. [Hipótese]: [Teste sugerido]
 2. [Hipótese]: [Teste sugerido]
 3. [Hipótese]: [Teste sugerido]
@@ -3471,23 +3471,23 @@ Causas prováveis:
 ANÁLISE DE SEGMENTOS:
 
 Por fonte de tráfego:
-- Orgânico: Taxa de conversão [%]
-- Pago: Taxa de conversão [%]
-- Email: Taxa de conversão [%]
-- Social: Taxa de conversão [%]
+- Orgânico: Taxa de conversêo [%]
+- Pago: Taxa de conversêo [%]
+- Email: Taxa de conversêo [%]
+- Social: Taxa de conversêo [%]
 
 Insight: [Qual fonte converte melhor e por quê]
 
 Por dispositivo:
-- Desktop: Taxa de conversão [%]
-- Mobile: Taxa de conversão [%]
-- Tablet: Taxa de conversão [%]
+- Desktop: Taxa de conversêo [%]
+- Mobile: Taxa de conversêo [%]
+- Tablet: Taxa de conversêo [%]
 
 Insight: [Diferenças e oportunidades]
 
 Por novo vs. retornante:
-- Novos visitantes: Taxa de conversão [%]
-- Retornantes: Taxa de conversão [%]
+- Novos visitantes: Taxa de conversêo [%]
+- Retornantes: Taxa de conversêo [%]
 
 Insight: [Padrões identificados]
 
@@ -3496,7 +3496,7 @@ CÁLCULOS DE IMPACTO:
 Cenário atual:
 - Visitantes no topo: [Número]
 - Conversões: [Número]
-- Taxa de conversão geral: [%]
+- Taxa de conversêo geral: [%]
 - Receita: [Valor]
 
 Cenário otimizado (melhorias conservadoras):
@@ -3508,34 +3508,34 @@ Impacto total:
 - Conversões adicionais: [Número]
 - Aumento percentual: [%]
 - Receita adicional: [Valor]
-- ROI do esforço de otimização: [Estimativa]
+- ROI do esforço de otimizaçêo: [Estimativa]
 
-PLANO DE OTIMIZAÇÃO PRIORIZADO:
+PLANO DE OTIMIZAÇêO PRIORIZADO:
 
-Quick Wins (Implementação < 1 semana):
-1. [Ação]: [Impacto esperado]
-2. [Ação]: [Impacto esperado]
-3. [Ação]: [Impacto esperado]
+Quick Wins (Implementaçêo < 1 semana):
+1. [Açêo]: [Impacto esperado]
+2. [Açêo]: [Impacto esperado]
+3. [Açêo]: [Impacto esperado]
 
 Médio prazo (1-4 semanas):
-1. [Ação]: [Impacto esperado]
-2. [Ação]: [Impacto esperado]
+1. [Açêo]: [Impacto esperado]
+2. [Açêo]: [Impacto esperado]
 
 Longo prazo (1-3 meses):
-1. [Ação]: [Impacto esperado]
-2. [Ação]: [Impacto esperado]
+1. [Açêo]: [Impacto esperado]
+2. [Açêo]: [Impacto esperado]
 
 TESTES A/B SUGERIDOS:
 
 Teste 1:
 - Etapa: [Nome]
 - Elemento a testar: [Específico]
-- Variante A (controle): [Descrição]
-- Variante B: [Descrição]
+- Variante A (controle): [Descriçêo]
+- Variante B: [Descriçêo]
 - Hipótese: [O que você espera]
 - Métrica de sucesso: [KPI]
 - Tamanho de amostra necessário: [Número]
-- Duração estimada: [Dias]
+- Duraçêo estimada: [Dias]
 
 Teste 2:
 [Repetir estrutura]
@@ -3548,18 +3548,18 @@ Métricas a acompanhar semanalmente:
 - [Métrica 3]: Meta [X]
 
 Dashboard sugerido:
-- [Visualização 1]
-- [Visualização 2]
-- [Visualização 3]
+- [Visualizaçêo 1]
+- [Visualizaçêo 2]
+- [Visualizaçêo 3]
 
 FORMATO DE SAÍDA:
-- Visualização do funil com taxas
+- Visualizaçêo do funil com taxas
 - Análise detalhada por etapa
-- Roadmap de otimização
+- Roadmap de otimizaçêo
 - Templates de testes A/B
 ```
 
-**Por que funciona:** Análise granular revela oportunidades específicas, cálculos de impacto priorizam esforços, plano estruturado facilita execução.
+**Por que funciona:** Análise granular revela oportunidades específicas, cálculos de impacto priorizam esforços, plano estruturado facilita execuçêo.
 
 ---
 
@@ -3578,9 +3578,9 @@ DADOS:
 
 ANÁLISE SOLICITADA:
 
-1. CLASSIFICAÇÃO DE SENTIMENTO:
+1. CLASSIFICAÇêO DE SENTIMENTO:
 
-Distribuição geral:
+Distribuiçêo geral:
 - Positivo: [%] ([X] menções)
 - Neutro: [%] ([X] menções)
 - Negativo: [%] ([X] menções)
@@ -3593,9 +3593,9 @@ Tema 1: [Nome do tema]
 - Frequência: [Número de menções]
 - Sentimento predominante: [Positivo/Neutro/Negativo]
 - Exemplos de citações:
-  * "[Citação 1]"
-  * "[Citação 2]"
-  * "[Citação 3]"
+  * "[Citaçêo 1]"
+  * "[Citaçêo 2]"
+  * "[Citaçêo 3]"
 
 Tema 2: [Nome do tema]
 [Repetir estrutura]
@@ -3616,14 +3616,14 @@ Atendimento:
 
 Preço/Valor:
 - Custo-benefício: [Sentimento] - [Citações principais]
-- Comparação com concorrentes: [Sentimento] - [Citações principais]
+- Comparaçêo com concorrentes: [Sentimento] - [Citações principais]
 
 4. PONTOS FORTES (Mais elogiados):
 
 1. [Aspecto]: [Frequência] menções positivas
    Citações representativas:
-   - "[Citação]"
-   - "[Citação]"
+   - "[Citaçêo]"
+   - "[Citaçêo]"
 
 2. [Aspecto]: [Frequência] menções positivas
    [Repetir estrutura]
@@ -3635,10 +3635,10 @@ Preço/Valor:
 
 1. [Aspecto]: [Frequência] menções negativas
    Citações representativas:
-   - "[Citação]"
-   - "[Citação]"
-   Impacto no negócio: [Avaliação]
-   Urgência de resolução: [Alta/Média/Baixa]
+   - "[Citaçêo]"
+   - "[Citaçêo]"
+   Impacto no negócio: [Avaliaçêo]
+   Urgência de resoluçêo: [Alta/Média/Baixa]
 
 2. [Aspecto]: [Frequência] menções negativas
    [Repetir estrutura]
@@ -3659,68 +3659,68 @@ Passivos (7-8):
 
 Detratores (0-6):
 - Principais reclamações: [Lista]
-- Padrões de insatisfação: [Lista]
-- Risco de churn: [Avaliação]
+- Padrões de insatisfaçêo: [Lista]
+- Risco de churn: [Avaliaçêo]
 
 7. INSIGHTS ACIONÁVEIS:
 
 Melhorias de Produto:
-1. [Insight]: [Ação recomendada]
-2. [Insight]: [Ação recomendada]
-3. [Insight]: [Ação recomendada]
+1. [Insight]: [Açêo recomendada]
+2. [Insight]: [Açêo recomendada]
+3. [Insight]: [Açêo recomendada]
 
 Melhorias de Marketing:
 1. [Insight]: [Como usar em messaging]
 2. [Insight]: [Como usar em messaging]
 
 Melhorias de Atendimento:
-1. [Insight]: [Ação recomendada]
-2. [Insight]: [Ação recomendada]
+1. [Insight]: [Açêo recomendada]
+2. [Insight]: [Açêo recomendada]
 
 8. OPORTUNIDADES:
 
-Necessidades não atendidas:
-- [Necessidade 1]: [Frequência de menção]
-- [Necessidade 2]: [Frequência de menção]
+Necessidades nêo atendidas:
+- [Necessidade 1]: [Frequência de mençêo]
+- [Necessidade 2]: [Frequência de mençêo]
 
 Ideias de novos features:
 - [Ideia 1]: Baseado em [X] menções
 - [Ideia 2]: Baseado em [X] menções
 
-9. COMPARAÇÃO COM CONCORRENTES (se mencionados):
+9. COMPARAÇêO COM CONCORRENTES (se mencionados):
 
 Concorrente 1: [Nome]
 - Menções: [Número]
-- Contexto: [Comparação favorável/desfavorável]
+- Contexto: [Comparaçêo favorável/desfavorável]
 - Diferencial percebido: [O que clientes veem]
 
 10. RECOMENDAÇÕES PRIORIZADAS:
 
 Urgente (próximos 30 dias):
-1. [Ação]: [Justificativa baseada em feedback]
-2. [Ação]: [Justificativa baseada em feedback]
+1. [Açêo]: [Justificativa baseada em feedback]
+2. [Açêo]: [Justificativa baseada em feedback]
 
 Importante (30-90 dias):
-1. [Ação]: [Justificativa baseada em feedback]
-2. [Ação]: [Justificativa baseada em feedback]
+1. [Açêo]: [Justificativa baseada em feedback]
+2. [Açêo]: [Justificativa baseada em feedback]
 
 Estratégico (90+ dias):
-1. [Ação]: [Justificativa baseada em feedback]
+1. [Açêo]: [Justificativa baseada em feedback]
 
 FORMATO DE SAÍDA:
 - Word cloud com termos mais frequentes
-- Gráficos de distribuição de sentimento
+- Gráficos de distribuiçêo de sentimento
 - Tabela de temas priorizados
 - Relatório executivo (2 páginas)
 ```
 
-**Por que funciona:** Análise qualitativa complementa dados quantitativos, voz do cliente direciona melhorias, priorização facilita ação.
+**Por que funciona:** Análise qualitativa complementa dados quantitativos, voz do cliente direciona melhorias, priorizaçêo facilita açêo.
 
 ---
 
 ### Prompt 51: Benchmarking Competitivo
 
-**Lógica:** Comparação sistemática para identificar gaps e oportunidades.
+**Lógica:** Comparaçêo sistemática para identificar gaps e oportunidades.
 
 ```
 Conduza benchmarking competitivo:
@@ -3736,10 +3736,10 @@ DIMENSÕES DE ANÁLISE:
 1. PRODUTO/SERVIÇO:
 
 Característica: [Nome da feature]
-- Você: [Descrição/Status]
-- Concorrente 1: [Descrição/Status]
-- Concorrente 2: [Descrição/Status]
-- Concorrente 3: [Descrição/Status]
+- Você: [Descriçêo/Status]
+- Concorrente 1: [Descriçêo/Status]
+- Concorrente 2: [Descriçêo/Status]
+- Concorrente 3: [Descriçêo/Status]
 - Gap: [Análise]
 
 [Repetir para 5-10 características principais]
@@ -3768,7 +3768,7 @@ Análise de preço:
 - Você está: [X]% mais caro/barato que média
 - Justificativa: [Análise de valor entregue]
 
-3. MARKETING E COMUNICAÇÃO:
+3. MARKETING E COMUNICAÇêO:
 
 Canais utilizados:
 | Canal | Você | Conc 1 | Conc 2 | Conc 3 |
@@ -3784,7 +3784,7 @@ Mensagem principal:
 - Concorrente 2: [Tagline/Promessa]
 - Concorrente 3: [Tagline/Promessa]
 
-Análise: [Diferenciação de mensagem]
+Análise: [Diferenciaçêo de mensagem]
 
 4. EXPERIÊNCIA DO CLIENTE:
 
@@ -3795,8 +3795,8 @@ Jornada de compra:
 - Concorrente 3: [Número de passos] - [Observações]
 
 Onboarding:
-- Você: [Descrição do processo]
-- Concorrente 1: [Descrição do processo]
+- Você: [Descriçêo do processo]
+- Concorrente 1: [Descriçêo do processo]
 - Melhores práticas observadas: [Lista]
 
 Suporte:
@@ -3815,12 +3815,12 @@ Métricas (estimadas):
 | Seguidores social | [X] | [X] | [X] | [X] |
 
 Qualidade do site:
-- Você: [Avaliação de UX/Design/Velocidade]
-- Concorrente 1: [Avaliação]
-- Concorrente 2: [Avaliação]
-- Concorrente 3: [Avaliação]
+- Você: [Avaliaçêo de UX/Design/Velocidade]
+- Concorrente 1: [Avaliaçêo]
+- Concorrente 2: [Avaliaçêo]
+- Concorrente 3: [Avaliaçêo]
 
-6. INOVAÇÃO:
+6. INOVAÇêO:
 
 Lançamentos recentes:
 - Concorrente 1: [Novidade] em [Data]
@@ -3828,12 +3828,12 @@ Lançamentos recentes:
 - Concorrente 3: [Novidade] em [Data]
 
 Tendências observadas:
-- [Tendência 1]: [Quantos estão adotando]
-- [Tendência 2]: [Quantos estão adotando]
+- [Tendência 1]: [Quantos estêo adotando]
+- [Tendência 2]: [Quantos estêo adotando]
 
 SCORECARD GERAL:
 
-| Dimensão | Peso | Você | Conc 1 | Conc 2 | Conc 3 |
+| Dimensêo | Peso | Você | Conc 1 | Conc 2 | Conc 3 |
 |----------|------|------|--------|--------|--------|
 | Produto | 30% | [Score] | [Score] | [Score] | [Score] |
 | Preço | 15% | [Score] | [Score] | [Score] | [Score] |
@@ -3852,27 +3852,27 @@ Gaps críticos:
 1. [Gap]: [Impacto no negócio] - [Urgência]
 2. [Gap]: [Impacto no negócio] - [Urgência]
 
-Oportunidades de diferenciação:
+Oportunidades de diferenciaçêo:
 1. [Oportunidade]: [Como explorar]
 2. [Oportunidade]: [Como explorar]
 
 RECOMENDAÇÕES:
 
 Defender (suas forças):
-- [Ação 1]
-- [Ação 2]
+- [Açêo 1]
+- [Açêo 2]
 
 Desenvolver (gaps importantes):
-- [Ação 1]
-- [Ação 2]
+- [Açêo 1]
+- [Açêo 2]
 
 Diferenciar (oportunidades únicas):
-- [Ação 1]
-- [Ação 2]
+- [Açêo 1]
+- [Açêo 2]
 
 Descontinuar (áreas de baixo ROI):
-- [Ação 1]
-- [Ação 2]
+- [Açêo 1]
+- [Açêo 2]
 
 FORMATO DE SAÍDA:
 - Dashboard visual comparativo
@@ -3881,7 +3881,7 @@ FORMATO DE SAÍDA:
 - Roadmap de ações priorizadas
 ```
 
-**Por que funciona:** Comparação estruturada revela posicionamento relativo, scorecard quantifica performance, recomendações são baseadas em evidências.
+**Por que funciona:** Comparaçêo estruturada revela posicionamento relativo, scorecard quantifica performance, recomendações sêo baseadas em evidências.
 
 ---
 
@@ -3907,39 +3907,39 @@ ANÁLISE DE TENDÊNCIAS:
 
 TENDÊNCIA 1: [Nome da tendência]
 
-Descrição:
+Descriçêo:
 [O que é essa tendência em 2-3 frases]
 
 Evidências:
 - Google Trends: [Crescimento de X% em busca por "keyword"]
 - Dados de mercado: [Estatística relevante]
-- Adoção: [Empresas/Pessoas adotando]
+- Adoçêo: [Empresas/Pessoas adotando]
 
 Drivers (O que está impulsionando):
-1. [Driver 1]: [Explicação]
-2. [Driver 2]: [Explicação]
-3. [Driver 3]: [Explicação]
+1. [Driver 1]: [Explicaçêo]
+2. [Driver 2]: [Explicaçêo]
+3. [Driver 3]: [Explicaçêo]
 
 Estágio de maturidade:
 - [ ] Emergente (poucos early adopters)
-- [ ] Crescimento (adoção acelerando)
+- [ ] Crescimento (adoçêo acelerando)
 - [ ] Maturidade (mainstream)
 - [ ] Declínio
 
-Projeção:
-- Curto prazo (1 ano): [Previsão]
-- Médio prazo (3 anos): [Previsão]
-- Longo prazo (5 anos): [Previsão]
+Projeçêo:
+- Curto prazo (1 ano): [Previsêo]
+- Médio prazo (3 anos): [Previsêo]
+- Longo prazo (5 anos): [Previsêo]
 
 Impacto no seu negócio:
 - Oportunidades: [Lista]
 - Ameaças: [Lista]
-- Urgência de ação: [Alta/Média/Baixa]
+- Urgência de açêo: [Alta/Média/Baixa]
 
 Ações recomendadas:
-1. [Ação específica]
-2. [Ação específica]
-3. [Ação específica]
+1. [Açêo específica]
+2. [Açêo específica]
+3. [Açêo específica]
 
 TENDÊNCIA 2: [Nome]
 [Repetir estrutura completa]
@@ -3974,33 +3974,33 @@ Matriz de Impacto vs. Probabilidade:
 CENÁRIOS FUTUROS:
 
 Cenário Otimista:
-[Descrição de como o mercado evolui se tendências positivas se concretizarem]
+[Descriçêo de como o mercado evolui se tendências positivas se concretizarem]
 - Implicações para seu negócio: [Lista]
-- Preparação necessária: [Ações]
+- Preparaçêo necessária: [Ações]
 
 Cenário Provável:
-[Descrição do cenário mais realista]
+[Descriçêo do cenário mais realista]
 - Implicações para seu negócio: [Lista]
-- Preparação necessária: [Ações]
+- Preparaçêo necessária: [Ações]
 
 Cenário Pessimista:
-[Descrição se tendências negativas dominarem]
+[Descriçêo se tendências negativas dominarem]
 - Implicações para seu negócio: [Lista]
-- Preparação necessária: [Ações]
+- Preparaçêo necessária: [Ações]
 
 ROADMAP ESTRATÉGICO:
 
 Próximos 6 meses:
-- [Ação]: [Relacionada a tendência X]
-- [Ação]: [Relacionada a tendência Y]
+- [Açêo]: [Relacionada a tendência X]
+- [Açêo]: [Relacionada a tendência Y]
 
 6-12 meses:
-- [Ação]: [Relacionada a tendência X]
-- [Ação]: [Relacionada a tendência Y]
+- [Açêo]: [Relacionada a tendência X]
+- [Açêo]: [Relacionada a tendência Y]
 
 1-2 anos:
-- [Ação]: [Relacionada a tendência X]
-- [Ação]: [Relacionada a tendência Y]
+- [Açêo]: [Relacionada a tendência X]
+- [Açêo]: [Relacionada a tendência Y]
 
 MONITORAMENTO:
 
@@ -4009,14 +4009,14 @@ Indicadores a acompanhar:
 - [Indicador 2]: [Fonte] - [Frequência]
 - [Indicador 3]: [Fonte] - [Frequência]
 
-Gatilhos de ação:
-- Se [indicador] atingir [valor] → [Ação específica]
-- Se [evento] ocorrer → [Ação específica]
+Gatilhos de açêo:
+- Se [indicador] atingir [valor] → [Açêo específica]
+- Se [evento] ocorrer → [Açêo específica]
 
 FORMATO DE SAÍDA:
 - Executive summary (1 página)
 - Análise detalhada de cada tendência
-- Matriz de priorização visual
+- Matriz de priorizaçêo visual
 - Roadmap estratégico
 - Dashboard de monitoramento
 ```
@@ -4025,16 +4025,16 @@ FORMATO DE SAÍDA:
 
 ---
 
-### Prompt 53: Análise de Retenção e Churn
+### Prompt 53: Análise de Retençêo e Churn
 
-**Lógica:** Identificar padrões de retenção e causas de cancelamento.
+**Lógica:** Identificar padrões de retençêo e causas de cancelamento.
 
 ```
-Analise retenção e churn:
+Analise retençêo e churn:
 
 DADOS FORNECIDOS:
 Período: [Timeframe]
-Cohort: [Definição do grupo]
+Cohort: [Definiçêo do grupo]
 Total de clientes: [Número]
 Churn no período: [Número e %]
 
@@ -4050,12 +4050,12 @@ Cohort [Mês/Ano]:
 
 [Repetir para 3-5 cohorts]
 
-Visualização:
-[Tabela de retenção com cores]
+Visualizaçêo:
+[Tabela de retençêo com cores]
 
 Insights de cohort:
-- Cohorts com melhor retenção: [Quais e por quê]
-- Cohorts com pior retenção: [Quais e por quê]
+- Cohorts com melhor retençêo: [Quais e por quê]
+- Cohorts com pior retençêo: [Quais e por quê]
 - Padrões temporais: [Sazonalidade, tendências]
 
 ANÁLISE DE CHURN:
@@ -4080,7 +4080,7 @@ Por tamanho de cliente:
 - Grande: [%] churn
 Insight: [Análise]
 
-Por canal de aquisição:
+Por canal de aquisiçêo:
 - Orgânico: [%] churn
 - Pago: [%] churn
 - Referral: [%] churn
@@ -4095,7 +4095,7 @@ Motivos de cancelamento (se disponível):
 4. [Motivo]: [%] das menções
 5. [Motivo]: [%] das menções
 
-Categorização:
+Categorizaçêo:
 - Preço: [%]
 - Produto/Features: [%]
 - Suporte: [%]
@@ -4128,14 +4128,14 @@ LTV por cohort:
 Impacto financeiro do churn:
 - MRR perdido: [Valor]
 - ARR em risco: [Valor]
-- Custo de reposição (CAC × churn): [Valor]
+- Custo de reposiçêo (CAC × churn): [Valor]
 
-OPORTUNIDADES DE RETENÇÃO:
+OPORTUNIDADES DE RETENÇêO:
 
 Momento crítico 1: [Quando]
-- Padrão observado: [Descrição]
-- Intervenção sugerida: [Ação específica]
-- Impacto estimado: [Redução de X% no churn]
+- Padrêo observado: [Descriçêo]
+- Intervençêo sugerida: [Açêo específica]
+- Impacto estimado: [Reduçêo de X% no churn]
 
 Momento crítico 2: [Quando]
 [Repetir estrutura]
@@ -4143,33 +4143,33 @@ Momento crítico 2: [Quando]
 Momento crítico 3: [Quando]
 [Repetir estrutura]
 
-ESTRATÉGIAS DE RETENÇÃO:
+ESTRATÉGIAS DE RETENÇêO:
 
 Preventivas (para todos):
-1. [Estratégia]: [Descrição e timing]
-2. [Estratégia]: [Descrição e timing]
+1. [Estratégia]: [Descriçêo e timing]
+2. [Estratégia]: [Descriçêo e timing]
 
 Reativas (para em risco):
-1. [Estratégia]: [Gatilho e ação]
-2. [Estratégia]: [Gatilho e ação]
+1. [Estratégia]: [Gatilho e açêo]
+2. [Estratégia]: [Gatilho e açêo]
 
 Win-back (para churned):
 1. [Estratégia]: [Timing e oferta]
 2. [Estratégia]: [Timing e oferta]
 
-PLANO DE AÇÃO:
+PLANO DE AÇêO:
 
 Imediato (próximos 30 dias):
-1. [Ação]: [Objetivo e métrica]
-2. [Ação]: [Objetivo e métrica]
+1. [Açêo]: [Objetivo e métrica]
+2. [Açêo]: [Objetivo e métrica]
 
 Curto prazo (30-90 dias):
-1. [Ação]: [Objetivo e métrica]
-2. [Ação]: [Objetivo e métrica]
+1. [Açêo]: [Objetivo e métrica]
+2. [Açêo]: [Objetivo e métrica]
 
 Médio prazo (90+ dias):
-1. [Ação]: [Objetivo e métrica]
-2. [Ação]: [Objetivo e métrica]
+1. [Açêo]: [Objetivo e métrica]
+2. [Açêo]: [Objetivo e métrica]
 
 METAS:
 
@@ -4178,42 +4178,42 @@ Baseline atual:
 - LTV: [Valor]
 
 Metas 90 dias:
-- Churn mensal: [%] (redução de [X]%)
+- Churn mensal: [%] (reduçêo de [X]%)
 - LTV: [Valor] (aumento de [X]%)
 
 Metas 12 meses:
-- Churn mensal: [%] (redução de [X]%)
+- Churn mensal: [%] (reduçêo de [X]%)
 - LTV: [Valor] (aumento de [X]%)
 
 MONITORAMENTO:
 
-Dashboard de retenção:
-- [Métrica 1]: Atualização [frequência]
-- [Métrica 2]: Atualização [frequência]
-- [Métrica 3]: Atualização [frequência]
+Dashboard de retençêo:
+- [Métrica 1]: Atualizaçêo [frequência]
+- [Métrica 2]: Atualizaçêo [frequência]
+- [Métrica 3]: Atualizaçêo [frequência]
 
 Alertas automáticos:
-- Se cliente [comportamento] → [Ação]
-- Se churn rate > [%] → [Notificação]
+- Se cliente [comportamento] → [Açêo]
+- Se churn rate > [%] → [Notificaçêo]
 
 FORMATO DE SAÍDA:
 - Cohort analysis visual
 - Gráficos de churn por segmento
 - Lista de clientes em risco
-- Playbook de retenção
+- Playbook de retençêo
 - Dashboard de monitoramento
 ```
 
-**Por que funciona:** Análise de cohort revela padrões temporais, identificação de riscos permite ação proativa, estratégias segmentadas aumentam efetividade.
+**Por que funciona:** Análise de cohort revela padrões temporais, identificaçêo de riscos permite açêo proativa, estratégias segmentadas aumentam efetividade.
 
 ---
 
-### Prompt 54: Análise de Pricing (Precificação)
+### Prompt 54: Análise de Pricing (Precificaçêo)
 
 **Lógica:** Otimizar preço baseado em valor percebido, custos e mercado.
 
 ```
-Analise estratégia de precificação:
+Analise estratégia de precificaçêo:
 
 PRODUTO/SERVIÇO: [Nome]
 PREÇO ATUAL: [Valor]
@@ -4231,7 +4231,7 @@ Custos variáveis por cliente:
 - [Item 2]: [Valor]
 - Total variável: [Valor]
 
-Custo de aquisição (CAC):
+Custo de aquisiçêo (CAC):
 - Atual: [Valor]
 - Por canal:
   * [Canal 1]: [Valor]
@@ -4254,7 +4254,7 @@ Ratio valor/preço:
 - Atual: [X]:1
 - Ideal: 10:1 ou mais
 
-Percepção de valor (pesquisa):
+Percepçêo de valor (pesquisa):
 - "Muito caro": [%]
 - "Caro mas justo": [%]
 - "Preço justo": [%]
@@ -4265,7 +4265,7 @@ ANÁLISE COMPETITIVA:
 
 Concorrente 1: [Nome]
 - Preço: [Valor]
-- Features: [Comparação]
+- Features: [Comparaçêo]
 - Posicionamento: [Premium/Médio/Econômico]
 
 Concorrente 2: [Nome]
@@ -4282,19 +4282,19 @@ Seu posicionamento:
 ANÁLISE DE ELASTICIDADE:
 
 Teste de preço (se disponível):
-- Preço A: [Valor] → Conversão [%]
-- Preço B: [Valor] → Conversão [%]
-- Preço C: [Valor] → Conversão [%]
+- Preço A: [Valor] → Conversêo [%]
+- Preço B: [Valor] → Conversêo [%]
+- Preço C: [Valor] → Conversêo [%]
 
 Elasticidade estimada:
 - [Elástico/Inelástico]
 - Aumento de 10% no preço → [Impacto na demanda]
 
-Ponto de otimização:
+Ponto de otimizaçêo:
 - Preço que maximiza receita: [Valor]
 - Preço que maximiza lucro: [Valor]
 
-SEGMENTAÇÃO DE PREÇO:
+SEGMENTAÇêO DE PREÇO:
 
 Segmento 1: [Nome]
 - Willingness to pay: [Faixa]
@@ -4304,9 +4304,9 @@ Segmento 1: [Nome]
 Segmento 2: [Nome]
 [Repetir estrutura]
 
-MODELOS DE PRECIFICAÇÃO:
+MODELOS DE PRECIFICAÇêO:
 
-Modelo atual: [Descrição]
+Modelo atual: [Descriçêo]
 Prós:
 - [Pró 1]
 - [Pró 2]
@@ -4315,14 +4315,14 @@ Contras:
 - [Contra 2]
 
 Modelo alternativo 1: [Nome]
-Descrição: [Como funcionaria]
+Descriçêo: [Como funcionaria]
 Prós:
 - [Pró 1]
 - [Pró 2]
 Contras:
 - [Contra 1]
 - [Contra 2]
-Impacto estimado: [Receita/Conversão]
+Impacto estimado: [Receita/Conversêo]
 
 Modelo alternativo 2: [Nome]
 [Repetir estrutura]
@@ -4335,7 +4335,7 @@ Estrutura atual:
 - Plano C: [Preço] - [Features] - [%] dos clientes
 
 Análise:
-- Distribuição: [Balanceada/Concentrada]
+- Distribuiçêo: [Balanceada/Concentrada]
 - Upsell rate: [%]
 - Downgrade rate: [%]
 
@@ -4354,7 +4354,7 @@ Ancoragem:
 
 Framing:
 - Atual: [Como é apresentado]
-- Otimizado: [Sugestão]
+- Otimizado: [Sugestêo]
 - Exemplo: "Apenas R$ X/dia" vs "R$ Y/mês"
 
 Decoy effect:
@@ -4368,13 +4368,13 @@ Teste 1: Aumento de preço
 - Variante B: [Preço +10%]
 - Hipótese: [O que você espera]
 - Métrica: [Receita total]
-- Duração: [Dias]
+- Duraçêo: [Dias]
 
 Teste 2: Estrutura de tiers
 - Variante A (controle): [Estrutura atual]
 - Variante B: [Nova estrutura]
 - Hipótese: [O que você espera]
-- Métrica: [Distribuição entre planos]
+- Métrica: [Distribuiçêo entre planos]
 
 CENÁRIOS FINANCEIROS:
 
@@ -4384,22 +4384,22 @@ Cenário 1: Manter preço atual
 - Crescimento projetado: [%]
 
 Cenário 2: Aumentar preço em 20%
-- Assumindo queda de [X]% em conversão
+- Assumindo queda de [X]% em conversêo
 - Receita mensal: [Valor]
 - Margem: [%]
 - Impacto líquido: [Positivo/Negativo]
 
 Cenário 3: Modelo freemium
 - Free users: [Número]
-- Conversão para pago: [%]
+- Conversêo para pago: [%]
 - Receita mensal: [Valor]
 - Custo de servir free: [Valor]
 
 RECOMENDAÇÕES:
 
 Imediatas:
-1. [Recomendação]: [Justificativa]
-2. [Recomendação]: [Justificativa]
+1. [Recomendaçêo]: [Justificativa]
+2. [Recomendaçêo]: [Justificativa]
 
 Testes a rodar:
 1. [Teste]: [Objetivo]
@@ -4408,27 +4408,27 @@ Testes a rodar:
 Longo prazo:
 1. [Estratégia]: [Justificativa]
 
-COMUNICAÇÃO DE MUDANÇA:
+COMUNICAÇêO DE MUDANÇA:
 
 Se aumentar preço:
-- Grandfathering: [Sim/Não] - [Estratégia]
-- Comunicação: [Mensagem e timing]
+- Grandfathering: [Sim/Nêo] - [Estratégia]
+- Comunicaçêo: [Mensagem e timing]
 - Justificativa: [Valor adicionado]
 
 FORMATO DE SAÍDA:
 - Análise comparativa de modelos
 - Projeções financeiras
 - Roadmap de testes
-- Plano de comunicação
+- Plano de comunicaçêo
 ```
 
-**Por que funciona:** Análise multi-dimensional (custo, valor, mercado), testes reduzem risco, psicologia de preço otimiza conversão.
+**Por que funciona:** Análise multi-dimensional (custo, valor, mercado), testes reduzem risco, psicologia de preço otimiza conversêo.
 
 ---
 
 ### Prompt 55: Análise de ROI de Marketing
 
-**Lógica:** Medir retorno de investimentos em marketing e otimizar alocação de orçamento.
+**Lógica:** Medir retorno de investimentos em marketing e otimizar alocaçêo de orçamento.
 
 ```
 Analise ROI de marketing:
@@ -4448,8 +4448,8 @@ Métricas:
 - CTR: [%]
 - CPC médio: [Valor]
 - Conversões: [Número]
-- Taxa de conversão: [%]
-- CPA (Custo por Aquisição): [Valor]
+- Taxa de conversêo: [%]
+- CPA (Custo por Aquisiçêo): [Valor]
 - Receita gerada: [Valor]
 - ROI: [X]:1 ou [%]
 - ROAS (Return on Ad Spend): [Valor]
@@ -4461,7 +4461,7 @@ Análise qualitativa:
 
 Tendência:
 - Mês a mês: [Melhorando/Estável/Piorando]
-- Saturação: [Sim/Não]
+- Saturaçêo: [Sim/Nêo]
 
 Otimizações possíveis:
 1. [Oportunidade]: [Impacto estimado]
@@ -4473,7 +4473,7 @@ CANAL 2: [Nome]
 CANAL 3: [Nome]
 [Repetir estrutura completa]
 
-COMPARAÇÃO DE CANAIS:
+COMPARAÇêO DE CANAIS:
 
 Tabela comparativa:
 | Canal | Investimento | CPA | LTV | ROI | Escala |
@@ -4492,11 +4492,11 @@ Ranking por volume:
 2. [Canal]: [Número de conversões]
 3. [Canal]: [Número de conversões]
 
-ANÁLISE DE ATRIBUIÇÃO:
+ANÁLISE DE ATRIBUIÇêO:
 
 Modelo atual: [First-touch/Last-touch/Multi-touch]
 
-Comparação de modelos:
+Comparaçêo de modelos:
 
 First-touch:
 - Canal com mais crédito: [Nome] - [%]
@@ -4505,31 +4505,31 @@ Last-touch:
 - Canal com mais crédito: [Nome] - [%]
 
 Linear (multi-touch):
-- Distribuição: [Breakdown por canal]
+- Distribuiçêo: [Breakdown por canal]
 
 Time-decay:
-- Distribuição: [Breakdown por canal]
+- Distribuiçêo: [Breakdown por canal]
 
-Recomendação de modelo:
+Recomendaçêo de modelo:
 [Qual usar e por quê]
 
 ANÁLISE DE FUNIL:
 
 Investimento por etapa:
 - Awareness: [Valor] - [% do total]
-- Consideração: [Valor] - [% do total]
-- Conversão: [Valor] - [% do total]
-- Retenção: [Valor] - [% do total]
+- Consideraçêo: [Valor] - [% do total]
+- Conversêo: [Valor] - [% do total]
+- Retençêo: [Valor] - [% do total]
 
 ROI por etapa:
 - Awareness: [ROI]
-- Consideração: [ROI]
-- Conversão: [ROI]
-- Retenção: [ROI]
+- Consideraçêo: [ROI]
+- Conversêo: [ROI]
+- Retençêo: [ROI]
 
 Gaps identificados:
 - [Etapa]: Subinvestida/Superinvestida
-- Recomendação: [Realocação]
+- Recomendaçêo: [Realocaçêo]
 
 ANÁLISE DE COHORT:
 
@@ -4558,35 +4558,35 @@ Desperdício identificado:
 1. [Área]: [Valor desperdiçado] - [Causa]
 2. [Área]: [Valor desperdiçado] - [Causa]
 
-Oportunidades de otimização:
+Oportunidades de otimizaçêo:
 1. [Oportunidade]: [Economia estimada]
 2. [Oportunidade]: [Economia estimada]
 
 Quick wins:
-1. [Ação]: [Impacto imediato]
-2. [Ação]: [Impacto imediato]
+1. [Açêo]: [Impacto imediato]
+2. [Açêo]: [Impacto imediato]
 
-CENÁRIOS DE REALOCAÇÃO:
+CENÁRIOS DE REALOCAÇêO:
 
 Cenário atual:
-- Orçamento: [Distribuição por canal]
+- Orçamento: [Distribuiçêo por canal]
 - ROI blended: [Valor]
 - Conversões totais: [Número]
 
 Cenário otimizado 1: (Maximizar ROI)
-- Realocação: [Nova distribuição]
+- Realocaçêo: [Nova distribuiçêo]
 - ROI blended projetado: [Valor]
 - Conversões totais: [Número]
 - Trade-off: [Análise]
 
 Cenário otimizado 2: (Maximizar volume)
-- Realocação: [Nova distribuição]
+- Realocaçêo: [Nova distribuiçêo]
 - ROI blended projetado: [Valor]
 - Conversões totais: [Número]
 - Trade-off: [Análise]
 
 Cenário otimizado 3: (Balanceado)
-- Realocação: [Nova distribuição]
+- Realocaçêo: [Nova distribuiçêo]
 - ROI blended projetado: [Valor]
 - Conversões totais: [Número]
 - Justificativa: [Por que este é recomendado]
@@ -4606,18 +4606,18 @@ LTV:CAC Ratio:
 Magic Number (SaaS):
 - Cálculo: [(Receita Q atual - Receita Q anterior) × 4] / Gastos marketing Q anterior
 - Resultado: [Número]
-- Interpretação: [Análise]
+- Interpretaçêo: [Análise]
 
 RECOMENDAÇÕES:
 
-Realocação de orçamento:
+Realocaçêo de orçamento:
 - Aumentar em [Canal]: [Valor] (+[%])
 - Reduzir em [Canal]: [Valor] (-[%])
 - Justificativa: [Análise]
 
 Otimizações por canal:
-- [Canal]: [Ação específica]
-- [Canal]: [Ação específica]
+- [Canal]: [Açêo específica]
+- [Canal]: [Açêo específica]
 
 Novos canais a testar:
 1. [Canal]: [Budget sugerido] - [Hipótese]
@@ -4627,15 +4627,15 @@ Métricas a melhorar:
 1. [Métrica]: De [X] para [Y] em [Prazo]
 2. [Métrica]: De [X] para [Y] em [Prazo]
 
-PLANO DE AÇÃO:
+PLANO DE AÇêO:
 
 Próximos 30 dias:
-1. [Ação]: [Objetivo]
-2. [Ação]: [Objetivo]
+1. [Açêo]: [Objetivo]
+2. [Açêo]: [Objetivo]
 
 30-90 dias:
-1. [Ação]: [Objetivo]
-2. [Ação]: [Objetivo]
+1. [Açêo]: [Objetivo]
+2. [Açêo]: [Objetivo]
 
 MONITORAMENTO:
 
@@ -4645,18 +4645,18 @@ Dashboard semanal:
 - [Métrica 3]: [Meta]
 
 Alertas:
-- Se CAC > [Valor] → [Ação]
-- Se ROI < [Valor] → [Ação]
+- Se CAC > [Valor] → [Açêo]
+- Se ROI < [Valor] → [Açêo]
 
 FORMATO DE SAÍDA:
 - Dashboard visual de ROI por canal
 - Gráficos de tendência
 - Tabela comparativa
 - Recomendações priorizadas
-- Plano de realocação
+- Plano de realocaçêo
 ```
 
-**Por que funciona:** Análise granular por canal revela eficiência, comparação de modelos de atribuição, cenários facilitam decisão de alocação.
+**Por que funciona:** Análise granular por canal revela eficiência, comparaçêo de modelos de atribuiçêo, cenários facilitam decisêo de alocaçêo.
 
 ---
 
@@ -4664,23 +4664,23 @@ FORMATO DE SAÍDA:
 
 
 
-## CATEGORIA 5: Comunicação Profissional
+## CATEGORIA 5: Comunicaçêo Profissional
 
-### Prompt 56: Apresentação Executiva (C-Level)
+### Prompt 56: Apresentaçêo Executiva (C-Level)
 
-**Lógica:** Comunicação direta, focada em resultados e decisões.
+**Lógica:** Comunicaçêo direta, focada em resultados e decisões.
 
 ```
-Crie apresentação para executivos C-level:
+Crie apresentaçêo para executivos C-level:
 
 CONTEXTO:
 Audiência: [CEO/CFO/CTO/etc.]
 Tempo disponível: [Minutos]
-Objetivo: [Aprovação/Informação/Decisão]
+Objetivo: [Aprovaçêo/Informaçêo/Decisêo]
 
 ESTRUTURA (Máximo 10 slides):
 
-SLIDE 1: Situação Atual (30 segundos)
+SLIDE 1: Situaçêo Atual (30 segundos)
 - 1 número que importa
 - 1 frase sobre o problema/oportunidade
 - Visual: Gráfico de tendência
@@ -4688,15 +4688,15 @@ SLIDE 1: Situação Atual (30 segundos)
 SLIDE 2: Impacto no Negócio (45 segundos)
 - Impacto em receita: [Valor]
 - Impacto em custo: [Valor]
-- Impacto em risco: [Descrição]
+- Impacto em risco: [Descriçêo]
 - Visual: Ícones com números
 
-SLIDE 3: Recomendação (1 minuto)
-- Ação proposta em 1 frase
+SLIDE 3: Recomendaçêo (1 minuto)
+- Açêo proposta em 1 frase
 - 3 razões principais
 - Visual: Diagrama simples
 
-SLIDES 4-6: Suporte à Recomendação (2 minutos)
+SLIDES 4-6: Suporte à Recomendaçêo (2 minutos)
 - Slide 4: Dados que comprovam
 - Slide 5: Casos de sucesso/Benchmarks
 - Slide 6: Análise de risco
@@ -4711,15 +4711,15 @@ SLIDE 8: ROI e Métricas (1 minuto)
 - ROI esperado: [X]:1
 - Payback: [Meses]
 - KPIs de sucesso: [3-4 métricas]
-- Visual: Gráfico de projeção
+- Visual: Gráfico de projeçêo
 
 SLIDE 9: Próximos Passos (30 segundos)
-- Passo 1: [Ação] - [Responsável] - [Prazo]
-- Passo 2: [Ação] - [Responsável] - [Prazo]
-- Passo 3: [Ação] - [Responsável] - [Prazo]
+- Passo 1: [Açêo] - [Responsável] - [Prazo]
+- Passo 2: [Açêo] - [Responsável] - [Prazo]
+- Passo 3: [Açêo] - [Responsável] - [Prazo]
 
-SLIDE 10: Decisão Solicitada (30 segundos)
-- Pergunta clara: "Podemos prosseguir com [ação]?"
+SLIDE 10: Decisêo Solicitada (30 segundos)
+- Pergunta clara: "Podemos prosseguir com [açêo]?"
 - Opções: [A/B/C]
 
 REGRAS DE OURO:
@@ -4728,41 +4728,41 @@ REGRAS DE OURO:
 - 1 mensagem principal por slide
 - Números > Palavras
 - Gráficos simples e claros
-- Sem jargão técnico
+- Sem jargêo técnico
 - Foco em "So what?" (E daí? Por que importa?)
 
-PREPARAÇÃO PARA Q&A:
+PREPARAÇêO PARA Q&A:
 
 Perguntas prováveis:
 1. [Pergunta]: [Resposta concisa]
 2. [Pergunta]: [Resposta concisa]
 3. [Pergunta]: [Resposta concisa]
 
-Backup slides (não apresentar, só se perguntarem):
+Backup slides (nêo apresentar, só se perguntarem):
 - Metodologia detalhada
 - Análise competitiva completa
 - Detalhamento financeiro
 
 FORMATO DE SAÍDA:
 - Deck principal (10 slides)
-- Notas de apresentação
+- Notas de apresentaçêo
 - Backup slides
 - One-pager executivo
 ```
 
-**Por que funciona:** Respeita tempo limitado de executivos, foco em impacto no negócio, decisão clara solicitada.
+**Por que funciona:** Respeita tempo limitado de executivos, foco em impacto no negócio, decisêo clara solicitada.
 
 ---
 
-### Prompt 57: Comunicação de Crise
+### Prompt 57: Comunicaçêo de Crise
 
-**Lógica:** Transparência, empatia, ação e follow-up.
+**Lógica:** Transparência, empatia, açêo e follow-up.
 
 ```
-Crie comunicação de crise:
+Crie comunicaçêo de crise:
 
-SITUAÇÃO:
-Tipo de crise: [Descrição]
+SITUAÇêO:
+Tipo de crise: [Descriçêo]
 Stakeholders afetados: [Lista]
 Gravidade: [Alta/Média/Baixa]
 Tempo desde o incidente: [Horas/Dias]
@@ -4770,7 +4770,7 @@ Tempo desde o incidente: [Horas/Dias]
 COMUNICADO INICIAL (Primeiras 24h):
 
 Título/Assunto:
-[Direto e honesto sobre a situação]
+[Direto e honesto sobre a situaçêo]
 
 Parágrafo 1 - Reconhecimento (2-3 frases):
 - Reconhecer o problema
@@ -4779,23 +4779,23 @@ Parágrafo 1 - Reconhecimento (2-3 frases):
 
 Exemplo:
 "Estamos cientes de [problema] que afetou [número] clientes 
-desde [horário]. Entendemos a frustração e inconveniência 
+desde [horário]. Entendemos a frustraçêo e inconveniência 
 causadas. Assumimos total responsabilidade."
 
-Parágrafo 2 - Situação Atual (3-4 frases):
-- O que aconteceu (fatos, sem especulação)
+Parágrafo 2 - Situaçêo Atual (3-4 frases):
+- O que aconteceu (fatos, sem especulaçêo)
 - Quem foi afetado
 - Status atual
-- O que NÃO foi afetado (se relevante)
+- O que NêO foi afetado (se relevante)
 
 Parágrafo 3 - Ações Imediatas (3-4 frases):
 - O que já foi feito
 - O que está sendo feito agora
 - Equipe dedicada ao problema
-- Timeline de resolução (se possível)
+- Timeline de resoluçêo (se possível)
 
 Parágrafo 4 - Próximos Passos (2-3 frases):
-- Quando haverá próxima atualização
+- Quando haverá próxima atualizaçêo
 - Como acompanhar o status
 - Onde obter suporte
 
@@ -4804,60 +4804,60 @@ Parágrafo 5 - Fechamento (1-2 frases):
 - Agradecer paciência
 - Contato direto (se aplicável)
 
-Tom: Honesto, empático, sério mas não alarmista
+Tom: Honesto, empático, sério mas nêo alarmista
 
 O QUE EVITAR:
 ✗ Minimizar o problema
 ✗ Culpar terceiros
-✗ Prometer o que não pode cumprir
-✗ Jargão técnico excessivo
+✗ Prometer o que nêo pode cumprir
+✗ Jargêo técnico excessivo
 ✗ Defensividade
 
 ATUALIZAÇÕES SUBSEQUENTES:
 
-Atualização 1 (6-12h depois):
+Atualizaçêo 1 (6-12h depois):
 - Status: [Progresso feito]
 - Descobertas: [Causa raiz se identificada]
 - Próximos passos: [Ações específicas]
 - Timeline revisado: [Se aplicável]
 
-Atualização 2 (24-48h depois):
-- Resolução: [Status]
+Atualizaçêo 2 (24-48h depois):
+- Resoluçêo: [Status]
 - Medidas preventivas: [O que mudará]
-- Compensação: [Se aplicável]
+- Compensaçêo: [Se aplicável]
 
-Comunicado de Resolução:
-- Confirmação de resolução completa
+Comunicado de Resoluçêo:
+- Confirmaçêo de resoluçêo completa
 - Resumo do que aconteceu
 - Lições aprendidas
 - Melhorias implementadas
 - Agradecimento pela paciência
 
-CANAIS DE COMUNICAÇÃO:
+CANAIS DE COMUNICAÇêO:
 
-Priorização:
+Priorizaçêo:
 1. [Canal mais urgente]: [Mensagem]
 2. [Canal secundário]: [Mensagem]
 3. [Canal terciário]: [Mensagem]
 
 Email:
 - Assunto: [Linha de assunto]
-- Corpo: [Versão completa]
+- Corpo: [Versêo completa]
 
 Redes Sociais:
-- Twitter: [Versão condensada]
-- LinkedIn: [Versão profissional]
-- Facebook: [Versão completa]
+- Twitter: [Versêo condensada]
+- LinkedIn: [Versêo profissional]
+- Facebook: [Versêo completa]
 
 Site/Status Page:
 - Banner: [Mensagem curta]
 - Página dedicada: [Informações completas]
 
 Imprensa (se necessário):
-- Press release: [Versão formal]
-- Porta-voz: [Nome e preparação]
+- Press release: [Versêo formal]
+- Porta-voz: [Nome e preparaçêo]
 
-PREPARAÇÃO DE EQUIPE:
+PREPARAÇêO DE EQUIPE:
 
 FAQ para equipe de suporte:
 
@@ -4895,23 +4895,23 @@ PÓS-CRISE:
 Análise post-mortem:
 - O que aconteceu: [Cronologia detalhada]
 - Por que aconteceu: [Causa raiz]
-- Como foi tratado: [Avaliação da resposta]
+- Como foi tratado: [Avaliaçêo da resposta]
 - O que aprendemos: [Lições]
 - O que mudará: [Ações preventivas]
 
-Comunicação de aprendizados:
+Comunicaçêo de aprendizados:
 - Interna: [Para equipe]
 - Externa: [Para clientes, se apropriado]
 
-Reconstrução de confiança:
+Reconstruçêo de confiança:
 - Ações concretas: [Lista]
-- Timeline: [Implementação]
-- Comunicação: [Como divulgar]
+- Timeline: [Implementaçêo]
+- Comunicaçêo: [Como divulgar]
 
 FORMATO DE SAÍDA:
 - Comunicados por canal
 - FAQ para equipe
-- Timeline de comunicação
+- Timeline de comunicaçêo
 - Checklist de ações
 ```
 
@@ -4919,12 +4919,12 @@ FORMATO DE SAÍDA:
 
 ---
 
-### Prompt 58: Negociação Estratégica
+### Prompt 58: Negociaçêo Estratégica
 
-**Lógica:** Preparação estruturada, múltiplas opções, foco em ganha-ganha.
+**Lógica:** Preparaçêo estruturada, múltiplas opções, foco em ganha-ganha.
 
 ```
-Prepare estratégia de negociação:
+Prepare estratégia de negociaçêo:
 
 CONTEXTO:
 Tipo: [Contrato/Parceria/Venda/Compra]
@@ -4932,11 +4932,11 @@ Contraparte: [Nome e perfil]
 Valor em jogo: [Montante]
 Importância: [Alta/Média/Baixa]
 
-PREPARAÇÃO:
+PREPARAÇêO:
 
 Seus Objetivos:
 
-Must-have (não negociáveis):
+Must-have (nêo negociáveis):
 1. [Objetivo]: [Por que é crítico]
 2. [Objetivo]: [Por que é crítico]
 
@@ -4949,8 +4949,8 @@ Give-away (pode ceder):
 2. [Item]: [Custo para você]
 
 BATNA (Best Alternative To Negotiated Agreement):
-- Sua melhor alternativa: [Descrição]
-- Valor da alternativa: [Quantificação]
+- Sua melhor alternativa: [Descriçêo]
+- Valor da alternativa: [Quantificaçêo]
 - Ponto de walk-away: [Limite]
 
 Objetivos da Contraparte (estimados):
@@ -4963,8 +4963,8 @@ Nice-to-have deles:
 1. [Objetivo estimado]: [Evidência]
 
 BATNA deles:
-- Alternativa provável: [Descrição]
-- Força da alternativa: [Avaliação]
+- Alternativa provável: [Descriçêo]
+- Força da alternativa: [Avaliaçêo]
 
 ZONA DE ACORDO POSSÍVEL (ZOPA):
 
@@ -4979,8 +4979,8 @@ Range estimado deles:
 - Provável abertura: [Valor/Termos]
 
 ZOPA identificada:
-- Existe overlap: [Sim/Não]
-- Range de acordo: [Descrição]
+- Existe overlap: [Sim/Nêo]
+- Range de acordo: [Descriçêo]
 
 ESTRATÉGIA:
 
@@ -4991,21 +4991,21 @@ Abordagem geral:
 Sequência de concessões:
 
 Rodada 1:
-- Você oferece: [Concessão pequena]
-- Você pede: [Concessão maior]
+- Você oferece: [Concessêo pequena]
+- Você pede: [Concessêo maior]
 - Justificativa: [Argumento]
 
 Rodada 2:
-- Você oferece: [Concessão]
-- Você pede: [Concessão]
+- Você oferece: [Concessêo]
+- Você pede: [Concessêo]
 - Justificativa: [Argumento]
 
 Rodada 3:
-- Você oferece: [Concessão final]
-- Você pede: [Concessão final]
+- Você oferece: [Concessêo final]
+- Você pede: [Concessêo final]
 - Justificativa: [Argumento]
 
-Princípio: Cada concessão sua deve ser menor que a anterior
+Princípio: Cada concessêo sua deve ser menor que a anterior
 
 TÁTICAS:
 
@@ -5024,14 +5024,14 @@ Silêncio estratégico:
 
 Pacote vs. Item:
 - Negociar: [Pacote completo/Item por item]
-- Razão: [Justificativa]
+- Razêo: [Justificativa]
 
-ARGUMENTAÇÃO:
+ARGUMENTAÇêO:
 
 Argumentos principais:
 
 Argumento 1: [Título]
-- Ponto: [Afirmação]
+- Ponto: [Afirmaçêo]
 - Evidência: [Dados/Fatos]
 - Impacto: [Por que importa para eles]
 
@@ -5043,35 +5043,35 @@ Argumento 3: [Título]
 
 Contra-argumentos antecipados:
 
-Objeção provável 1: "[O que eles dirão]"
+Objeçêo provável 1: "[O que eles dirêo]"
 Resposta: [Seu contra-argumento]
 
-Objeção provável 2: "[O que eles dirão]"
+Objeçêo provável 2: "[O que eles dirêo]"
 Resposta: [Seu contra-argumento]
 
 ESTRUTURA DE PROPOSTA:
 
-Opção A (Ideal para você):
-- Termos: [Descrição completa]
+Opçêo A (Ideal para você):
+- Termos: [Descriçêo completa]
 - Benefícios para eles: [Lista]
 - Justificativa: [Por que faz sentido]
 
-Opção B (Meio-termo):
-- Termos: [Descrição completa]
+Opçêo B (Meio-termo):
+- Termos: [Descriçêo completa]
 - Benefícios para eles: [Lista]
 - Justificativa: [Por que faz sentido]
 
-Opção C (Mínimo aceitável):
-- Termos: [Descrição completa]
+Opçêo C (Mínimo aceitável):
+- Termos: [Descriçêo completa]
 - Benefícios para eles: [Lista]
 - Justificativa: [Por que faz sentido]
 
-GESTÃO DE IMPASSE:
+GESTêO DE IMPASSE:
 
 Se chegarem a impasse:
 
 Tática 1: Ampliar o bolo
-- Adicionar: [Novos elementos à negociação]
+- Adicionar: [Novos elementos à negociaçêo]
 - Criar valor: [Como]
 
 Tática 2: Mudar o foco
@@ -5080,19 +5080,19 @@ Tática 2: Mudar o foco
 
 Tática 3: Pausa estratégica
 - Quando: [Critérios]
-- Duração: [Tempo]
+- Duraçêo: [Tempo]
 - Objetivo: [O que espera alcançar]
 
 FECHAMENTO:
 
-Sinais de que estão prontos:
+Sinais de que estêo prontos:
 - [Sinal 1]
 - [Sinal 2]
 - [Sinal 3]
 
 Técnica de fechamento:
 - [Nome da técnica]
-- Como aplicar: [Descrição]
+- Como aplicar: [Descriçêo]
 
 Resumo do acordo:
 - Revisar: [Todos os pontos]
@@ -5106,13 +5106,13 @@ Imediato (24h):
 - Próximos passos: [Ações e responsáveis]
 
 Curto prazo (1 semana):
-- Formalização: [Contrato/Documento]
-- Início de implementação: [Primeiras ações]
+- Formalizaçêo: [Contrato/Documento]
+- Início de implementaçêo: [Primeiras ações]
 
-PREPARAÇÃO PSICOLÓGICA:
+PREPARAÇêO PSICOLÓGICA:
 
 Mindset:
-- Foco em: [Interesses, não posições]
+- Foco em: [Interesses, nêo posições]
 - Lembrar: [Relacionamento de longo prazo]
 - Evitar: [Ego, emocionalidade]
 
@@ -5122,22 +5122,22 @@ Se ficarem emocionais:
 
 Se você ficar emocional:
 - Sinal de alerta: [Reconhecer quando]
-- Ação: [Pausa, respiro, etc.]
+- Açêo: [Pausa, respiro, etc.]
 
 FORMATO DE SAÍDA:
 - One-pager com objetivos e limites
 - Matriz de concessões
-- Scripts de argumentação
-- Checklist de preparação
+- Scripts de argumentaçêo
+- Checklist de preparaçêo
 ```
 
-**Por que funciona:** Preparação reduz ansiedade, múltiplas opções dão flexibilidade, foco em interesses facilita acordo.
+**Por que funciona:** Preparaçêo reduz ansiedade, múltiplas opções dêo flexibilidade, foco em interesses facilita acordo.
 
 ---
 
 ### Prompt 59: Feedback Construtivo (1-on-1)
 
-**Lógica:** Situação-Comportamento-Impacto + Ação futura.
+**Lógica:** Situaçêo-Comportamento-Impacto + Açêo futura.
 
 ```
 Prepare conversa de feedback:
@@ -5147,16 +5147,16 @@ Pessoa: [Nome e cargo]
 Tipo de feedback: [Positivo/Construtivo/Misto]
 Objetivo: [Reforçar/Corrigir/Desenvolver]
 
-PREPARAÇÃO:
+PREPARAÇêO:
 
-Situação específica:
-- O que: [Descrição factual do que aconteceu]
+Situaçêo específica:
+- O que: [Descriçêo factual do que aconteceu]
 - Quando: [Data/Contexto]
 - Onde: [Contexto]
 
 Comportamento observado:
-- Ação específica: [O que a pessoa fez ou não fez]
-- Observável: [Fatos, não interpretações]
+- Açêo específica: [O que a pessoa fez ou nêo fez]
+- Observável: [Fatos, nêo interpretações]
 
 Impacto:
 - No trabalho: [Consequência específica]
@@ -5168,36 +5168,36 @@ ESTRUTURA DA CONVERSA:
 
 ABERTURA (2-3 minutos):
 - Agradecer disponibilidade
-- Estabelecer tom: "Quero conversar sobre [situação] porque 
+- Estabelecer tom: "Quero conversar sobre [situaçêo] porque 
   me importo com seu desenvolvimento"
-- Pedir permissão: "Posso compartilhar minha perspectiva?"
+- Pedir permissêo: "Posso compartilhar minha perspectiva?"
 
 FEEDBACK PRINCIPAL (5-7 minutos):
 
 Se POSITIVO:
-"Na [situação], quando você [comportamento específico], 
+"Na [situaçêo], quando você [comportamento específico], 
 o impacto foi [resultado positivo]. Isso demonstra 
 [qualidade/habilidade]. Gostaria de ver mais disso em 
 [contexto futuro]."
 
 Exemplo:
-"Na apresentação para o cliente X na semana passada, quando 
-você antecipou a objeção sobre preço e preparou aquela 
-comparação de ROI, o impacto foi que fechamos o negócio 
+"Na apresentaçêo para o cliente X na semana passada, quando 
+você antecipou a objeçêo sobre preço e preparou aquela 
+comparaçêo de ROI, o impacto foi que fechamos o negócio 
 no mesmo dia. Isso demonstra sua capacidade de pensar 
 estrategicamente. Gostaria de ver você aplicar essa 
 abordagem em todas as apresentações importantes."
 
 Se CONSTRUTIVO:
-"Na [situação], quando você [comportamento específico], 
+"Na [situaçêo], quando você [comportamento específico], 
 o impacto foi [consequência negativa]. Isso me preocupa 
-porque [razão]. Gostaria de entender sua perspectiva e 
+porque [razêo]. Gostaria de entender sua perspectiva e 
 trabalharmos juntos em [melhoria]."
 
 Exemplo:
-"Na reunião de equipe de ontem, quando você interrompeu 
+"Na reuniêo de equipe de ontem, quando você interrompeu 
 Ana três vezes enquanto ela apresentava, o impacto foi 
-que ela ficou visivelmente desconfortável e não conseguiu 
+que ela ficou visivelmente desconfortável e nêo conseguiu 
 concluir seus pontos. Isso me preocupa porque precisamos 
 de um ambiente onde todos se sintam seguros para contribuir. 
 Gostaria de entender o que estava acontecendo para você 
@@ -5208,22 +5208,22 @@ ESCUTA ATIVA (5-10 minutos):
 - Ouvir sem interromper
 - Fazer perguntas abertas:
   * "O que estava acontecendo para você?"
-  * "Como você viu a situação?"
+  * "Como você viu a situaçêo?"
   * "O que você acha que poderia ter sido diferente?"
 
-EXPLORAÇÃO CONJUNTA (5 minutos):
+EXPLORAÇêO CONJUNTA (5 minutos):
 - "O que você acha que podemos fazer diferente?"
 - Oferecer sugestões se necessário
-- Buscar compromisso com ação específica
+- Buscar compromisso com açêo específica
 
-PLANO DE AÇÃO (3-5 minutos):
+PLANO DE AÇêO (3-5 minutos):
 
-Ação 1:
+Açêo 1:
 - O que: [Comportamento específico a adotar/evitar]
 - Quando: [Próxima oportunidade]
 - Como medir: [Indicador de sucesso]
 
-Ação 2:
+Açêo 2:
 [Repetir estrutura]
 
 Suporte oferecido:
@@ -5240,7 +5240,7 @@ LINGUAGEM A USAR:
 Frases efetivas:
 ✓ "Eu observei que..."
 ✓ "O impacto que isso teve foi..."
-✓ "Minha preocupação é..."
+✓ "Minha preocupaçêo é..."
 ✓ "O que você acha?"
 ✓ "Como posso apoiar?"
 
@@ -5251,11 +5251,11 @@ Frases a evitar:
 ✗ "O problema com você é..."
 ✗ "Você deveria..."
 
-PREPARAÇÃO PARA REAÇÕES:
+PREPARAÇêO PARA REAÇÕES:
 
 Se ficarem defensivos:
-- Reconhecer emoção: "Vejo que isso te incomodou"
-- Reafirmar intenção: "Meu objetivo é te ajudar a crescer"
+- Reconhecer emoçêo: "Vejo que isso te incomodou"
+- Reafirmar intençêo: "Meu objetivo é te ajudar a crescer"
 - Voltar aos fatos: "Vamos focar no que aconteceu"
 
 Se negarem:
@@ -5275,16 +5275,16 @@ Se emocionarem:
 FOLLOW-UP:
 
 1 semana depois:
-- Check-in informal: "Como está indo com [ação acordada]?"
+- Check-in informal: "Como está indo com [açêo acordada]?"
 - Observar mudanças
 - Reforçar progresso
 
 1 mês depois:
-- Reunião formal de follow-up
+- Reuniêo formal de follow-up
 - Avaliar progresso
 - Ajustar plano se necessário
 
-DOCUMENTAÇÃO:
+DOCUMENTAÇêO:
 
 Para seus registros:
 - Data da conversa
@@ -5292,30 +5292,30 @@ Para seus registros:
 - Ações acordadas
 - Timeline de follow-up
 
-NÃO documentar (a menos que seja performance formal):
+NêO documentar (a menos que seja performance formal):
 - Detalhes emocionais
 - Especulações
 - Informações confidenciais compartilhadas
 
 FORMATO DE SAÍDA:
 - Roteiro de conversa
-- Notas de preparação
+- Notas de preparaçêo
 - Plano de follow-up
 ```
 
-**Por que funciona:** Estrutura SBI (Situação-Comportamento-Impacto) é objetiva, escuta ativa engaja, plano de ação dá clareza.
+**Por que funciona:** Estrutura SBI (Situaçêo-Comportamento-Impacto) é objetiva, escuta ativa engaja, plano de açêo dá clareza.
 
 ---
 
-### Prompt 60: Comunicação de Mudança Organizacional
+### Prompt 60: Comunicaçêo de Mudança Organizacional
 
-**Lógica:** Contexto → Mudança → Razão → Impacto → Próximos Passos.
+**Lógica:** Contexto → Mudança → Razêo → Impacto → Próximos Passos.
 
 ```
-Crie comunicação de mudança organizacional:
+Crie comunicaçêo de mudança organizacional:
 
 MUDANÇA:
-Tipo: [Reestruturação/Novo processo/Mudança de liderança/etc.]
+Tipo: [Reestruturaçêo/Novo processo/Mudança de liderança/etc.]
 Escopo: [Quem é afetado]
 Timeline: [Quando acontece]
 Magnitude: [Grande/Média/Pequena]
@@ -5337,9 +5337,9 @@ Assunto/Título:
 [Claro e direto sobre a mudança]
 
 Parágrafo 1 - Contexto (Por quê agora):
-- Situação atual: [Descrição]
-- Necessidade de mudança: [Razão estratégica]
-- Alinhamento com visão: [Conexão com objetivos maiores]
+- Situaçêo atual: [Descriçêo]
+- Necessidade de mudança: [Razêo estratégica]
+- Alinhamento com visêo: [Conexêo com objetivos maiores]
 
 Exemplo:
 "Nos últimos 18 meses, crescemos de 50 para 150 pessoas. 
@@ -5347,16 +5347,16 @@ Esse crescimento trouxe oportunidades incríveis, mas também
 revelou que nossa estrutura atual está limitando nossa 
 capacidade de escalar eficientemente. Para continuarmos 
 crescendo e servindo melhor nossos clientes, precisamos 
-evoluir nossa organização."
+evoluir nossa organizaçêo."
 
 Parágrafo 2 - A Mudança (O quê):
-- Descrição clara: [O que está mudando]
+- Descriçêo clara: [O que está mudando]
 - Escopo: [Quem/O que é afetado]
 - Timeline: [Quando]
 
 Seja específico e factual. Evite eufemismos.
 
-Parágrafo 3 - Razão (Por quê):
+Parágrafo 3 - Razêo (Por quê):
 - Benefício 1: [Para a empresa]
 - Benefício 2: [Para os clientes]
 - Benefício 3: [Para os colaboradores]
@@ -5366,17 +5366,17 @@ Conecte ao "what's in it for me" de cada grupo.
 Parágrafo 4 - Impacto (Como afeta você):
 
 Para [Grupo 1]:
-- Mudança específica: [Descrição]
-- O que permanece igual: [Descrição]
+- Mudança específica: [Descriçêo]
+- O que permanece igual: [Descriçêo]
 - Suporte disponível: [Recursos]
 
 Para [Grupo 2]:
 [Repetir estrutura]
 
 Parágrafo 5 - Próximos Passos:
-- Passo 1: [Ação] - [Data]
-- Passo 2: [Ação] - [Data]
-- Passo 3: [Ação] - [Data]
+- Passo 1: [Açêo] - [Data]
+- Passo 2: [Açêo] - [Data]
+- Passo 3: [Açêo] - [Data]
 
 Parágrafo 6 - Suporte e Perguntas:
 - Como obter mais informações: [Canal]
@@ -5386,13 +5386,13 @@ Parágrafo 6 - Suporte e Perguntas:
 Parágrafo 7 - Fechamento:
 - Reconhecer dificuldade (se aplicável)
 - Reafirmar confiança na equipe
-- Visão positiva do futuro
+- Visêo positiva do futuro
 
-Tom: Honesto, empático, confiante mas não arrogante
+Tom: Honesto, empático, confiante mas nêo arrogante
 
-CASCATA DE COMUNICAÇÃO:
+CASCATA DE COMUNICAÇêO:
 
-Ordem de comunicação:
+Ordem de comunicaçêo:
 1. [Grupo]: [Quando] - [Como] - [Por quem]
 2. [Grupo]: [Quando] - [Como] - [Por quem]
 3. [Grupo]: [Quando] - [Como] - [Por quem]
@@ -5404,16 +5404,16 @@ CANAIS POR MENSAGEM:
 All-hands meeting:
 - Quando: [Data/Hora]
 - Quem apresenta: [Nome]
-- Duração: [Minutos]
+- Duraçêo: [Minutos]
 - Estrutura:
-  * Apresentação: [15 min]
+  * Apresentaçêo: [15 min]
   * Q&A: [30 min]
   * Breakouts por equipe: [15 min]
 
 Email:
-- Enviado: [Quando em relação ao all-hands]
+- Enviado: [Quando em relaçêo ao all-hands]
 - De: [Quem]
-- Conteúdo: [Versão escrita completa]
+- Conteúdo: [Versêo escrita completa]
 
 Reuniões de equipe:
 - Conduzidas por: [Gestores]
@@ -5445,7 +5445,7 @@ Talking points:
 - [Ponto 1]
 - [Ponto 2]
 
-PREPARAÇÃO DE LÍDERES:
+PREPARAÇêO DE LÍDERES:
 
 Briefing para gestores (antes do anúncio geral):
 - Contexto completo
@@ -5455,12 +5455,12 @@ Briefing para gestores (antes do anúncio geral):
 - Como lidar com reações
 
 Toolkit para gestores:
-- Script de reunião de equipe
+- Script de reuniêo de equipe
 - FAQ expandido
 - Recursos de suporte
 - Quem contatar para dúvidas
 
-GESTÃO DE RESISTÊNCIA:
+GESTêO DE RESISTÊNCIA:
 
 Resistência esperada:
 - [Grupo/Pessoa]: [Tipo de resistência]
@@ -5478,9 +5478,9 @@ Sentimento:
 - Frequência: [Semanal nas primeiras 4 semanas]
 - Perguntas-chave: [Lista]
 
-Adoção:
-- Métrica 1: [Indicador de adoção]
-- Métrica 2: [Indicador de adoção]
+Adoçêo:
+- Métrica 1: [Indicador de adoçêo]
+- Métrica 2: [Indicador de adoçêo]
 - Meta: [Valor]
 
 Feedback:
@@ -5490,7 +5490,7 @@ Feedback:
 COMUNICAÇÕES DE FOLLOW-UP:
 
 Semana 1:
-- Atualização: [Progresso]
+- Atualizaçêo: [Progresso]
 - Responder: [Perguntas mais frequentes]
 - Reforçar: [Mensagem principal]
 
@@ -5508,17 +5508,17 @@ FORMATO DE SAÍDA:
 - Comunicado principal
 - FAQ completo
 - Toolkit para gestores
-- Timeline de comunicação
+- Timeline de comunicaçêo
 - Plano de monitoramento
 ```
 
-**Por que funciona:** Comunicação em cascata respeita hierarquia, FAQ antecipa dúvidas, follow-up sustenta mudança.
+**Por que funciona:** Comunicaçêo em cascata respeita hierarquia, FAQ antecipa dúvidas, follow-up sustenta mudança.
 
 ---
 
 ### Prompt 61: Pitch de Vendas (Elevator Pitch)
 
-**Lógica:** Problema → Solução → Diferencial → CTA em 30-60 segundos.
+**Lógica:** Problema → Soluçêo → Diferencial → CTA em 30-60 segundos.
 
 ```
 Crie elevator pitch:
@@ -5526,33 +5526,33 @@ Crie elevator pitch:
 CONTEXTO:
 Produto/Serviço: [Nome]
 Público: [Avatar]
-Situação: [Networking/Investidor/Cliente/Parceiro]
+Situaçêo: [Networking/Investidor/Cliente/Parceiro]
 Tempo: [30/60/90 segundos]
 
 ESTRUTURA (60 segundos):
 
 Gancho (5 segundos):
-Pergunta provocativa OU Estatística surpreendente OU Afirmação ousada
+Pergunta provocativa OU Estatística surpreendente OU Afirmaçêo ousada
 
 Exemplos:
 - "Você sabia que 70% das empresas perdem clientes por falta 
-  de follow-up, não por preço?"
+  de follow-up, nêo por preço?"
 - "E se você pudesse reduzir seu tempo de vendas pela metade?"
 - "Nós ajudamos empresas a transformar dados em decisões em 
   tempo real."
 
 Problema (15 segundos):
 - Dor específica do público
-- Consequência de não resolver
+- Consequência de nêo resolver
 - Relacionável e urgente
 
 Exemplo:
 "Equipes de vendas B2B gastam 60% do tempo em tarefas 
 administrativas - emails, agendamentos, follow-ups - 
 deixando apenas 40% para realmente vender. Isso significa 
-perder deals e não bater metas."
+perder deals e nêo bater metas."
 
-Solução (20 segundos):
+Soluçêo (20 segundos):
 - O que você faz em 1 frase
 - Como funciona (alto nível)
 - Benefício principal
@@ -5565,7 +5565,7 @@ automaticamente. Resultado: vendedores focam 100% em vender."
 
 Diferencial (10 segundos):
 - O que te torna único
-- Por que não é apenas "mais um"
+- Por que nêo é apenas "mais um"
 
 Exemplo:
 "Diferente de ferramentas genéricas, nossa IA aprende com 
@@ -5589,27 +5589,27 @@ Exemplos:
 
 VERSÕES POR CONTEXTO:
 
-Versão Networking (30 segundos):
-[Gancho + Problema + Solução + CTA]
+Versêo Networking (30 segundos):
+[Gancho + Problema + Soluçêo + CTA]
 
-Versão Investidor (90 segundos):
-[Gancho + Problema + Solução + Mercado + Tração + CTA]
+Versêo Investidor (90 segundos):
+[Gancho + Problema + Soluçêo + Mercado + Traçêo + CTA]
 
-Versão Cliente (60 segundos):
-[Gancho + Problema + Solução + Diferencial + Prova + CTA]
+Versêo Cliente (60 segundos):
+[Gancho + Problema + Soluçêo + Diferencial + Prova + CTA]
 
 ADAPTAÇÕES:
 
 Se perguntarem "O que você faz?":
-"[Solução em 1 frase]. Basicamente, [analogia simples]."
+"[Soluçêo em 1 frase]. Basicamente, [analogia simples]."
 
 Exemplo:
 "Criamos assistentes de IA para equipes de vendas. 
 Basicamente, é como ter um assistente pessoal para cada 
-vendedor, mas que nunca dorme e custa uma fração do preço."
+vendedor, mas que nunca dorme e custa uma fraçêo do preço."
 
 Se tiverem pouco tempo:
-"[Gancho] + [Solução] + [CTA]"
+"[Gancho] + [Soluçêo] + [CTA]"
 
 Exemplo:
 "Equipes de vendas perdem 60% do tempo com admin. Nós 
@@ -5630,7 +5630,7 @@ Palavras a evitar:
 ✗ Disruptivo
 ✗ Único no mundo
 ✗ Melhor
-✗ Jargão técnico
+✗ Jargêo técnico
 
 Analogias efetivas:
 "É como [conceito familiar] para [seu contexto]"
@@ -5644,7 +5644,7 @@ PRÁTICA:
 Grave-se:
 - Cronometrar
 - Assistir
-- Identificar: Pausas, "ãh", velocidade
+- Identificar: Pausas, "êh", velocidade
 
 Teste com:
 - Alguém do público-alvo
@@ -5656,18 +5656,18 @@ Refine baseado em:
 - Momento que perdem interesse
 - O que gera mais "conte-me mais"
 
-VARIAÇÕES POR OBJEÇÃO:
+VARIAÇÕES POR OBJEÇêO:
 
 Se disserem "Já temos algo assim":
 "Entendo. A diferença é que [diferencial específico]. 
 Por exemplo, [caso concreto]."
 
-Se disserem "Não tenho orçamento":
+Se disserem "Nêo tenho orçamento":
 "Faz sentido. Posso perguntar: quanto você estima que 
 [problema] está custando hoje? Porque nossos clientes 
 geralmente veem ROI em [tempo]."
 
-Se disserem "Não é prioridade agora":
+Se disserem "Nêo é prioridade agora":
 "Entendo perfeitamente. Posso te enviar [recurso útil] 
 para quando for o momento? E ficar em contato?"
 
@@ -5684,7 +5684,7 @@ Imediatamente após:
 
 1 semana depois:
 - Check-in com valor adicional
-- Não apenas "seguindo up"
+- Nêo apenas "seguindo up"
 
 FORMATO DE SAÍDA:
 - Script de 30s, 60s, 90s
@@ -5693,7 +5693,7 @@ FORMATO DE SAÍDA:
 - Plano de follow-up
 ```
 
-**Por que funciona:** Estrutura clara mantém foco, gancho prende atenção, CTA específico facilita próximo passo.
+**Por que funciona:** Estrutura clara mantém foco, gancho prende atençêo, CTA específico facilita próximo passo.
 
 ---
 
@@ -5707,8 +5707,8 @@ Crie relatório executivo:
 CONTEXTO:
 Tópico: [Assunto do relatório]
 Audiência: [Quem vai ler]
-Objetivo: [Informar/Recomendar/Solicitar decisão]
-Extensão: [Páginas]
+Objetivo: [Informar/Recomendar/Solicitar decisêo]
+Extensêo: [Páginas]
 
 ESTRUTURA:
 
@@ -5717,7 +5717,7 @@ CAPA:
 - Subtítulo: [Contexto adicional]
 - Data: [Data do relatório]
 - Autor(es): [Nome(s)]
-- Classificação: [Confidencial/Interno/Público]
+- Classificaçêo: [Confidencial/Interno/Público]
 
 SUMÁRIO EXECUTIVO (1 página):
 
@@ -5727,11 +5727,11 @@ Por que este relatório existe agora
 Parágrafo 2 - Descoberta Principal (2-3 frases):
 O achado mais importante em 1 frase + contexto
 
-Parágrafo 3 - Recomendação (2-3 frases):
-Ação recomendada + razão principal
+Parágrafo 3 - Recomendaçêo (2-3 frases):
+Açêo recomendada + razêo principal
 
 Parágrafo 4 - Impacto (2-3 frases):
-O que acontece se seguir recomendação vs. não seguir
+O que acontece se seguir recomendaçêo vs. nêo seguir
 
 Números-chave:
 - [Métrica 1]: [Valor]
@@ -5739,7 +5739,7 @@ Números-chave:
 - [Métrica 3]: [Valor]
 
 Regra de ouro: Executivo deve poder ler só esta página 
-e tomar decisão informada
+e tomar decisêo informada
 
 ÍNDICE:
 1. Contexto e Objetivos
@@ -5750,10 +5750,10 @@ e tomar decisão informada
 6. Próximos Passos
 7. Apêndices
 
-SEÇÃO 1: CONTEXTO E OBJETIVOS (1 página):
+SEÇêO 1: CONTEXTO E OBJETIVOS (1 página):
 
 Background:
-- Situação atual: [Descrição]
+- Situaçêo atual: [Descriçêo]
 - Histórico relevante: [Contexto]
 - Por que agora: [Urgência/Oportunidade]
 
@@ -5764,26 +5764,26 @@ Objetivos do relatório:
 
 Escopo:
 - Incluído: [O que foi analisado]
-- Não incluído: [O que ficou de fora e por quê]
+- Nêo incluído: [O que ficou de fora e por quê]
 
-SEÇÃO 2: METODOLOGIA (0.5 página):
+SEÇêO 2: METODOLOGIA (0.5 página):
 
 Abordagem:
-- [Método 1]: [Descrição breve]
-- [Método 2]: [Descrição breve]
+- [Método 1]: [Descriçêo breve]
+- [Método 2]: [Descriçêo breve]
 
 Fontes de dados:
 - [Fonte 1]: [Período/Tamanho]
 - [Fonte 2]: [Período/Tamanho]
 
 Limitações:
-- [Limitação 1]: [Impacto]
-- [Limitação 2]: [Impacto]
+- [Limitaçêo 1]: [Impacto]
+- [Limitaçêo 2]: [Impacto]
 
-SEÇÃO 3: DESCOBERTAS (2-3 páginas):
+SEÇêO 3: DESCOBERTAS (2-3 páginas):
 
 Descoberta 1: [Título]
-- Descrição: [O que foi encontrado]
+- Descriçêo: [O que foi encontrado]
 - Dados: [Números/Gráficos]
 - Significância: [Por que importa]
 
@@ -5798,11 +5798,11 @@ Formato:
 - Gráfico/Visual para cada
 - Máximo 5-7 descobertas principais
 
-SEÇÃO 4: ANÁLISE (1-2 páginas):
+SEÇêO 4: ANÁLISE (1-2 páginas):
 
 Padrões identificados:
-- [Padrão 1]: [Descrição e implicação]
-- [Padrão 2]: [Descrição e implicação]
+- [Padrêo 1]: [Descriçêo e implicaçêo]
+- [Padrêo 2]: [Descriçêo e implicaçêo]
 
 Causas raiz:
 - [Causa 1]: [Evidência]
@@ -5815,57 +5815,57 @@ Implicações:
 
 Riscos:
 - Se agir: [Riscos]
-- Se não agir: [Riscos]
+- Se nêo agir: [Riscos]
 
 Oportunidades:
 - Curto prazo: [Lista]
 - Longo prazo: [Lista]
 
-SEÇÃO 5: RECOMENDAÇÕES (1-2 páginas):
+SEÇêO 5: RECOMENDAÇÕES (1-2 páginas):
 
-Recomendação 1: [Título]
-- Ação: [O que fazer especificamente]
-- Razão: [Por que]
+Recomendaçêo 1: [Título]
+- Açêo: [O que fazer especificamente]
+- Razêo: [Por que]
 - Impacto esperado: [Resultado]
 - Recursos necessários: [Pessoas/Orçamento/Tempo]
 - Timeline: [Quando]
 - Prioridade: [Alta/Média/Baixa]
 - Responsável sugerido: [Quem]
 
-Recomendação 2: [Título]
+Recomendaçêo 2: [Título]
 [Repetir estrutura]
 
-Recomendação 3: [Título]
+Recomendaçêo 3: [Título]
 [Repetir estrutura]
 
-Matriz de priorização:
+Matriz de priorizaçêo:
 
-| Recomendação | Impacto | Esforço | Prioridade |
+| Recomendaçêo | Impacto | Esforço | Prioridade |
 |--------------|---------|---------|------------|
 | [Rec 1] | Alto | Baixo | Alta |
 | [Rec 2] | Alto | Alto | Média |
 | [Rec 3] | Médio | Baixo | Média |
 
-SEÇÃO 6: PRÓXIMOS PASSOS (1 página):
+SEÇêO 6: PRÓXIMOS PASSOS (1 página):
 
 Imediato (próximos 30 dias):
-- [ ] [Ação]: [Responsável] - [Data]
-- [ ] [Ação]: [Responsável] - [Data]
+- [ ] [Açêo]: [Responsável] - [Data]
+- [ ] [Açêo]: [Responsável] - [Data]
 
 Curto prazo (30-90 dias):
-- [ ] [Ação]: [Responsável] - [Data]
-- [ ] [Ação]: [Responsável] - [Data]
+- [ ] [Açêo]: [Responsável] - [Data]
+- [ ] [Açêo]: [Responsável] - [Data]
 
 Médio prazo (90+ dias):
-- [ ] [Ação]: [Responsável] - [Data]
+- [ ] [Açêo]: [Responsável] - [Data]
 
 Decisões necessárias:
-- [Decisão 1]: [Quem decide] - [Prazo]
-- [Decisão 2]: [Quem decide] - [Prazo]
+- [Decisêo 1]: [Quem decide] - [Prazo]
+- [Decisêo 2]: [Quem decide] - [Prazo]
 
 Acompanhamento:
 - Frequência: [Semanal/Mensal]
-- Formato: [Reunião/Email/Dashboard]
+- Formato: [Reuniêo/Email/Dashboard]
 - Métricas: [KPIs a monitorar]
 
 APÊNDICES:
@@ -5882,7 +5882,7 @@ Apêndice C: Referências
 Apêndice D: Glossário
 - [Termos técnicos]
 
-FORMATAÇÃO:
+FORMATAÇêO:
 
 Hierarquia visual:
 - Título: 18pt, negrito
@@ -5909,16 +5909,16 @@ Tabelas:
 CHECKLIST DE QUALIDADE:
 
 Clareza:
-- [ ] Jargão explicado ou eliminado
-- [ ] Siglas definidas na primeira menção
+- [ ] Jargêo explicado ou eliminado
+- [ ] Siglas definidas na primeira mençêo
 - [ ] Gráficos auto-explicativos
 
-Concisão:
-- [ ] Cada seção necessária
-- [ ] Sem repetição
+Concisêo:
+- [ ] Cada seçêo necessária
+- [ ] Sem repetiçêo
 - [ ] Sumário executivo standalone
 
-Ação:
+Açêo:
 - [ ] Recomendações específicas
 - [ ] Responsáveis identificados
 - [ ] Prazos realistas
@@ -5930,20 +5930,20 @@ Credibilidade:
 
 FORMATO DE SAÍDA:
 - Documento Word/PDF
-- Apresentação de slides (versão resumida)
-- One-pager (para distribuição rápida)
+- Apresentaçêo de slides (versêo resumida)
+- One-pager (para distribuiçêo rápida)
 ```
 
-**Por que funciona:** Sumário executivo permite leitura rápida, estrutura lógica facilita navegação, recomendações acionáveis.
+**Por que funciona:** Sumário executivo permite leitura rápida, estrutura lógica facilita navegaçêo, recomendações acionáveis.
 
 ---
 
-### Prompt 63: Comunicação de Resultados (OKRs/Metas)
+### Prompt 63: Comunicaçêo de Resultados (OKRs/Metas)
 
 **Lógica:** Objetivo → Progresso → Insights → Ajustes → Próximos Passos.
 
 ```
-Crie comunicação de resultados:
+Crie comunicaçêo de resultados:
 
 CONTEXTO:
 Período: [Q1/Q2/Mês/Ano]
@@ -5959,31 +5959,31 @@ Mensagem principal (1 frase):
 
 Exemplos:
 - "Superamos nossa meta de receita em 23%, alcançando R$ 2.1M no Q2."
-- "Lançamos 3 das 5 features planejadas, com adoção 40% acima do esperado."
+- "Lançamos 3 das 5 features planejadas, com adoçêo 40% acima do esperado."
 
 Tom:
 - Se bateu meta: Celebratório mas humilde
-- Se não bateu: Honesto mas construtivo
+- Se nêo bateu: Honesto mas construtivo
 
 RESULTADOS POR OBJETIVO:
 
 OBJETIVO 1: [Nome do objetivo]
 Meta: [Meta definida]
 Resultado: [Resultado alcançado]
-Status: ✅ Atingido / ⚠️ Parcial / ❌ Não atingido
+Status: ✅ Atingido / ⚠️ Parcial / ❌ Nêo atingido
 
 Key Results:
 
-KR 1.1: [Descrição]
+KR 1.1: [Descriçêo]
 - Meta: [Valor]
 - Resultado: [Valor]
 - % Atingido: [Percentual]
 - Status: [Ícone]
 
-KR 1.2: [Descrição]
+KR 1.2: [Descriçêo]
 [Repetir estrutura]
 
-KR 1.3: [Descrição]
+KR 1.3: [Descriçêo]
 [Repetir estrutura]
 
 Destaques:
@@ -6000,7 +6000,7 @@ OBJETIVO 2: [Nome]
 OBJETIVO 3: [Nome]
 [Repetir estrutura completa]
 
-VISÃO GERAL:
+VISêO GERAL:
 
 Scorecard:
 | Objetivo | Meta | Resultado | % | Status |
@@ -6014,17 +6014,17 @@ Taxa de sucesso geral: [X]% dos KRs atingidos
 INSIGHTS E APRENDIZADOS:
 
 O que funcionou bem:
-1. [Insight 1]: [Descrição e por quê]
-2. [Insight 2]: [Descrição e por quê]
-3. [Insight 3]: [Descrição e por quê]
+1. [Insight 1]: [Descriçêo e por quê]
+2. [Insight 2]: [Descriçêo e por quê]
+3. [Insight 3]: [Descriçêo e por quê]
 
-O que não funcionou:
-1. [Insight 1]: [Descrição e por quê]
-2. [Insight 2]: [Descrição e por quê]
+O que nêo funcionou:
+1. [Insight 1]: [Descriçêo e por quê]
+2. [Insight 2]: [Descriçêo e por quê]
 
 Surpresas (positivas ou negativas):
-- [Surpresa 1]: [Descrição e implicação]
-- [Surpresa 2]: [Descrição e implicação]
+- [Surpresa 1]: [Descriçêo e implicaçêo]
+- [Surpresa 2]: [Descriçêo e implicaçêo]
 
 Mudanças de contexto:
 - [Mudança 1]: [Como afetou resultados]
@@ -6036,9 +6036,9 @@ História 1: [Título]
 [Narrativa curta de um resultado específico e seu impacto]
 
 Exemplo:
-"Quando lançamos a feature de integração com Slack, esperávamos 
+"Quando lançamos a feature de integraçêo com Slack, esperávamos 
 100 ativações no primeiro mês. Alcançamos 340. Descobrimos que 
-nossos usuários estavam pedindo isso há meses em fóruns que não 
+nossos usuários estavam pedindo isso há meses em fóruns que nêo 
 monitorávamos. Isso nos ensinou a importância de escuta ativa 
 em múltiplos canais."
 
@@ -6048,11 +6048,11 @@ História 2: [Título]
 RECONHECIMENTOS:
 
 Destaques individuais:
-- [Nome]: [Contribuição específica]
-- [Nome]: [Contribuição específica]
+- [Nome]: [Contribuiçêo específica]
+- [Nome]: [Contribuiçêo específica]
 
 Destaques de equipe:
-- [Equipe]: [Realização]
+- [Equipe]: [Realizaçêo]
 
 Agradecimentos especiais:
 - [Para quem/Por quê]
@@ -6063,7 +6063,7 @@ Baseado nos resultados, estamos ajustando:
 
 Ajuste 1:
 - O que: [Mudança específica]
-- Por quê: [Razão baseada em dados]
+- Por quê: [Razêo baseada em dados]
 - Impacto esperado: [Resultado]
 
 Ajuste 2:
@@ -6082,7 +6082,7 @@ OBJETIVO 2: [Nome]
 OBJETIVO 3: [Nome]
 [Repetir]
 
-Mudanças em relação ao período anterior:
+Mudanças em relaçêo ao período anterior:
 - [Mudança 1]: [Justificativa]
 - [Mudança 2]: [Justificativa]
 
@@ -6097,7 +6097,7 @@ PERGUNTAS E FEEDBACK:
 
 - Dúvidas: [Canal/Email]
 - Feedback sobre processo: [Como enviar]
-- Próxima revisão: [Data]
+- Próxima revisêo: [Data]
 
 FECHAMENTO:
 
@@ -6107,18 +6107,18 @@ energizando para próximo período]
 
 Exemplo:
 "Este foi um trimestre desafiador mas transformador. Cada 
-meta batida representa horas de trabalho dedicado, colaboração 
-e resiliência. E cada meta não atingida nos ensinou algo 
+meta batida representa horas de trabalho dedicado, colaboraçêo 
+e resiliência. E cada meta nêo atingida nos ensinou algo 
 valioso que já estamos aplicando. Obrigado a cada um de vocês. 
 Vamos com tudo para o Q3!"
 
 FORMATOS POR CANAL:
 
 Email:
-- Versão completa acima
+- Versêo completa acima
 - Anexar: Dashboard visual
 
-Apresentação (All-hands):
+Apresentaçêo (All-hands):
 - 10-15 slides
 - Mais visual, menos texto
 - Tempo para Q&A
@@ -6142,31 +6142,31 @@ Gráfico 1: Progresso por objetivo
 
 Gráfico 2: Tendência temporal
 - Tipo: Linha
-- Mostrar: Evolução dos KRs ao longo do período
+- Mostrar: Evoluçêo dos KRs ao longo do período
 
-Gráfico 3: Distribuição de status
+Gráfico 3: Distribuiçêo de status
 - Tipo: Pizza ou Donut
-- Mostrar: % de KRs atingidos/parciais/não atingidos
+- Mostrar: % de KRs atingidos/parciais/nêo atingidos
 
 FORMATO DE SAÍDA:
 - Email completo
-- Apresentação de slides
+- Apresentaçêo de slides
 - Dashboard visual
-- One-pager para impressão
+- One-pager para impressêo
 ```
 
 **Por que funciona:** Transparência constrói confiança, insights orientam futuro, reconhecimentos motivam equipe.
 
 ---
 
-### Prompt 64: Comunicação Assíncrona (Equipes Remotas)
+### Prompt 64: Comunicaçêo Assíncrona (Equipes Remotas)
 
-**Lógica:** Contexto → Pedido → Razão → Prazo → Facilitação.
+**Lógica:** Contexto → Pedido → Razêo → Prazo → Facilitaçêo.
 
 ```
-Crie comunicação assíncrona efetiva:
+Crie comunicaçêo assíncrona efetiva:
 
-TIPO: [Pedido/Atualização/Decisão/Feedback]
+TIPO: [Pedido/Atualizaçêo/Decisêo/Feedback]
 CANAL: [Email/Slack/Notion/Loom]
 URGÊNCIA: [Alta/Média/Baixa]
 
@@ -6175,17 +6175,17 @@ PRINCÍPIOS:
 1. Contexto suficiente (ninguém precisa perguntar "por quê?")
 2. Pedido claro (ninguém precisa perguntar "o que você quer?")
 3. Prazo explícito (ninguém precisa perguntar "quando?")
-4. Facilitação (tornar fácil responder/agir)
+4. Facilitaçêo (tornar fácil responder/agir)
 
 ESTRUTURA PARA PEDIDO:
 
 Assunto/Título:
-[Ação] + [Tópico] + [Prazo se urgente]
+[Açêo] + [Tópico] + [Prazo se urgente]
 
 Exemplos:
-- "[Decisão necessária] Aprovação de orçamento Q3 - até sexta"
+- "[Decisêo necessária] Aprovaçêo de orçamento Q3 - até sexta"
 - "[Input solicitado] Feedback em proposta de design - até 15/05"
-- "[FYI] Atualização sobre projeto X - nenhuma ação necessária"
+- "[FYI] Atualizaçêo sobre projeto X - nenhuma açêo necessária"
 
 Corpo:
 
@@ -6193,15 +6193,15 @@ TL;DR (Too Long; Didn't Read):
 [Resumo em 1-2 frases do que você precisa]
 
 Exemplo:
-"Preciso de aprovação para contratar 2 desenvolvedores adicionais 
-para o projeto Y. Decisão necessária até sexta para começarmos 
+"Preciso de aprovaçêo para contratar 2 desenvolvedores adicionais 
+para o projeto Y. Decisêo necessária até sexta para começarmos 
 as entrevistas na próxima semana."
 
 Contexto:
 [Background necessário para entender o pedido]
 
 Estrutura:
-- Situação atual: [Descrição]
+- Situaçêo atual: [Descriçêo]
 - O que mudou: [Gatilho para este pedido]
 - Por que agora: [Urgência]
 
@@ -6211,16 +6211,16 @@ Pedido específico:
 [O que exatamente você precisa]
 
 Use formato de checklist se aplicável:
-- [ ] [Ação 1]
-- [ ] [Ação 2]
-- [ ] [Ação 3]
+- [ ] [Açêo 1]
+- [ ] [Açêo 2]
+- [ ] [Açêo 3]
 
 Prazo:
 - Ideal: [Data/Hora]
 - Limite: [Data/Hora]
-- Por quê este prazo: [Razão]
+- Por quê este prazo: [Razêo]
 
-Facilitação:
+Facilitaçêo:
 [Tornar fácil para a pessoa responder]
 
 Exemplos:
@@ -6230,17 +6230,17 @@ Exemplos:
 
 Opções (se aplicável):
 
-Opção A: [Descrição]
+Opçêo A: [Descriçêo]
 Prós: [Lista]
 Contras: [Lista]
-Minha recomendação: [Sim/Não e por quê]
+Minha recomendaçêo: [Sim/Nêo e por quê]
 
-Opção B: [Descrição]
+Opçêo B: [Descriçêo]
 [Repetir estrutura]
 
 Próximos passos:
 - Se aprovado: [O que acontece]
-- Se não aprovado: [Alternativa]
+- Se nêo aprovado: [Alternativa]
 
 Perguntas antecipadas:
 
@@ -6250,13 +6250,13 @@ R: [Resposta]
 P: [Pergunta provável 2]
 R: [Resposta]
 
-ESTRUTURA PARA ATUALIZAÇÃO:
+ESTRUTURA PARA ATUALIZAÇêO:
 
 Assunto:
-[Projeto/Tópico] - Atualização [Período]
+[Projeto/Tópico] - Atualizaçêo [Período]
 
 TL;DR:
-[Status geral em 1 frase + ação necessária se houver]
+[Status geral em 1 frase + açêo necessária se houver]
 
 Progresso:
 ✅ Completado:
@@ -6272,53 +6272,53 @@ Progresso:
 - [Item 2]: [Quando]
 
 Bloqueios:
-❌ [Bloqueio 1]: [Descrição] - [Ajuda necessária]
+❌ [Bloqueio 1]: [Descriçêo] - [Ajuda necessária]
 
-Se não houver bloqueios: "Nenhum bloqueio no momento. ✅"
+Se nêo houver bloqueios: "Nenhum bloqueio no momento. ✅"
 
 Métricas (se aplicável):
 - [Métrica 1]: [Valor] ([Tendência])
 - [Métrica 2]: [Valor] ([Tendência])
 
 Decisões necessárias:
-- [Decisão 1]: [Contexto] - [Prazo]
+- [Decisêo 1]: [Contexto] - [Prazo]
 
-Se não houver: "Nenhuma decisão necessária. Seguindo conforme planejado."
+Se nêo houver: "Nenhuma decisêo necessária. Seguindo conforme planejado."
 
-Próxima atualização: [Data]
+Próxima atualizaçêo: [Data]
 
-ESTRUTURA PARA DECISÃO:
+ESTRUTURA PARA DECISêO:
 
 Assunto:
-[Decisão necessária] [Tópico] - [Prazo]
+[Decisêo necessária] [Tópico] - [Prazo]
 
 TL;DR:
-[Decisão necessária em 1 frase]
+[Decisêo necessária em 1 frase]
 
 Background:
 [Contexto mínimo necessário]
 
-Decisão:
+Decisêo:
 [Pergunta específica que precisa ser respondida]
 
-Critérios de decisão:
+Critérios de decisêo:
 1. [Critério 1]: [Peso/Importância]
 2. [Critério 2]: [Peso/Importância]
 3. [Critério 3]: [Peso/Importância]
 
 Opções:
 
-Opção 1: [Nome]
-- Descrição: [Resumo]
+Opçêo 1: [Nome]
+- Descriçêo: [Resumo]
 - Prós: [Lista]
 - Contras: [Lista]
-- Score nos critérios: [Avaliação]
+- Score nos critérios: [Avaliaçêo]
 
-Opção 2: [Nome]
+Opçêo 2: [Nome]
 [Repetir estrutura]
 
-Recomendação:
-[Sua recomendação] porque [razão principal]
+Recomendaçêo:
+[Sua recomendaçêo] porque [razêo principal]
 
 Como decidir:
 - Responder neste thread com sua escolha
@@ -6327,7 +6327,7 @@ Como decidir:
 
 Prazo: [Data/Hora]
 
-Se não houver decisão até [prazo], vou proceder com [opção padrão]
+Se nêo houver decisêo até [prazo], vou proceder com [opçêo padrêo]
 
 BOAS PRÁTICAS:
 
@@ -6341,7 +6341,7 @@ Tagging:
 - Use @channel com parcimônia
 - Explique por que está mencionando
 
-Formatação:
+Formataçêo:
 - Use **negrito** para ênfase
 - Use `código` para termos técnicos
 - Use > quote para citações
@@ -6350,26 +6350,26 @@ Formatação:
 Vídeo assíncrono (Loom):
 
 Quando usar:
-- Explicação complexa
-- Demonstração de tela
+- Explicaçêo complexa
+- Demonstraçêo de tela
 - Feedback visual
 
 Estrutura:
 - Intro (10s): O que você vai mostrar
-- Conteúdo (2-5 min): Demonstração/Explicação
+- Conteúdo (2-5 min): Demonstraçêo/Explicaçêo
 - Recap (10s): Resumir + próximos passos
 
-Dica: Adicionar timestamps na descrição
+Dica: Adicionar timestamps na descriçêo
 
-Documentação:
+Documentaçêo:
 
 Sempre linkar para:
 - Contexto adicional
 - Decisões anteriores
 - Dados de suporte
 
-Criar se não existir:
-- Doc de decisão
+Criar se nêo existir:
+- Doc de decisêo
 - RFC (Request for Comments)
 - ADR (Architecture Decision Record)
 
@@ -6385,7 +6385,7 @@ Clareza:
 Respeito:
 - [ ] Estou facilitando a resposta?
 - [ ] O prazo é razoável?
-- [ ] Estou assumindo boa intenção?
+- [ ] Estou assumindo boa intençêo?
 
 Eficiência:
 - [ ] Isso precisa ser síncrono?
@@ -6395,8 +6395,8 @@ Eficiência:
 FORMATO DE SAÍDA:
 - Template de email
 - Template de Slack
-- Template de atualização
-- Template de decisão
+- Template de atualizaçêo
+- Template de decisêo
 - Guia de boas práticas
 ```
 
@@ -6404,17 +6404,17 @@ FORMATO DE SAÍDA:
 
 ---
 
-### Prompt 65: Comunicação de Limites (Dizer Não)
+### Prompt 65: Comunicaçêo de Limites (Dizer Nêo)
 
 **Lógica:** Agradecer → Explicar → Oferecer alternativa → Reafirmar relacionamento.
 
 ```
-Crie comunicação para declinar pedido:
+Crie comunicaçêo para declinar pedido:
 
 CONTEXTO:
 Pedido: [O que foi solicitado]
 Solicitante: [Quem pediu]
-Razão para declinar: [Por que não pode aceitar]
+Razêo para declinar: [Por que nêo pode aceitar]
 Relacionamento: [Gestor/Colega/Cliente/Parceiro]
 
 ESTRUTURA:
@@ -6427,22 +6427,22 @@ Exemplos:
 - "Agradeço a confiança em me incluir em [oportunidade]."
 - "Fico honrado com o convite para [pedido]."
 
-Tom: Genuíno, não automático
+Tom: Genuíno, nêo automático
 
-Explicação - Razão (2-3 frases):
+Explicaçêo - Razêo (2-3 frases):
 Ser honesto mas respeitoso
 
 Estrutura:
-"Infelizmente, não poderei [aceitar/participar/fazer] porque 
-[razão específica]. [Contexto adicional se necessário]. 
+"Infelizmente, nêo poderei [aceitar/participar/fazer] porque 
+[razêo específica]. [Contexto adicional se necessário]. 
 [Impacto se você aceitasse]."
 
-Exemplos por razão:
+Exemplos por razêo:
 
 Falta de tempo:
-"Infelizmente, não poderei assumir este projeto porque estou 
+"Infelizmente, nêo poderei assumir este projeto porque estou 
 comprometido com [prioridades atuais] até [data]. Aceitar 
-agora significaria não conseguir entregar a qualidade que 
+agora significaria nêo conseguir entregar a qualidade que 
 você merece."
 
 Fora do escopo:
@@ -6453,9 +6453,9 @@ com alguém especializado em [área específica]."
 Conflito de interesses:
 "Infelizmente, tenho um compromisso anterior com [cliente/projeto] 
 que cria um conflito de interesses. Minha integridade profissional 
-não me permite aceitar ambos."
+nêo me permite aceitar ambos."
 
-Não se alinha com prioridades:
+Nêo se alinha com prioridades:
 "Estou focando meus esforços em [área específica] este ano, e 
 este projeto, embora interessante, me desviaria desse foco."
 
@@ -6469,20 +6469,20 @@ Timing diferente:
 em [data]."
 
 Escopo reduzido:
-"Não posso fazer [escopo completo], mas poderia ajudar com 
+"Nêo posso fazer [escopo completo], mas poderia ajudar com 
 [parte específica]."
 
-Indicação:
+Indicaçêo:
 "Conheço [nome] que seria perfeito para isso. Posso fazer 
-uma introdução?"
+uma introduçêo?"
 
 Recurso alternativo:
-"Não posso fazer pessoalmente, mas posso compartilhar 
+"Nêo posso fazer pessoalmente, mas posso compartilhar 
 [recurso/template/contato] que pode ajudar."
 
-Se não houver alternativa viável:
+Se nêo houver alternativa viável:
 "Gostaria de poder ajudar de outra forma, mas no momento 
-não consigo identificar uma alternativa que agregaria valor."
+nêo consigo identificar uma alternativa que agregaria valor."
 
 Fechamento - Reafirmar (1 frase):
 Manter porta aberta e relacionamento positivo
@@ -6491,7 +6491,7 @@ Exemplos:
 - "Espero que possamos colaborar em futuras oportunidades."
 - "Conte comigo para [área onde você pode ajudar]."
 - "Desejo muito sucesso com [projeto]."
-- "Fico à disposição para [forma específica de ajudar]."
+- "Fico à disposiçêo para [forma específica de ajudar]."
 
 VARIAÇÕES POR CONTEXTO:
 
@@ -6500,7 +6500,7 @@ Para gestor:
 "[Nome], obrigado por pensar em mim para [projeto].
 
 Analisando minha carga atual e as prioridades que discutimos 
-na nossa última 1-on-1, não conseguiria assumir isso sem 
+na nossa última 1-on-1, nêo conseguiria assumir isso sem 
 comprometer [projeto prioritário] ou [prazo importante].
 
 Se for crítico, posso [alternativa - ex: adiar X, delegar Y]. 
@@ -6515,14 +6515,14 @@ Para cliente:
 
 Infelizmente, minha agenda está completamente comprometida até 
 [data] com projetos já em andamento. Aceitar agora significaria 
-não conseguir entregar o nível de qualidade e atenção que você 
-merece e que é padrão no meu trabalho.
+nêo conseguir entregar o nível de qualidade e atençêo que você 
+merece e que é padrêo no meu trabalho.
 
 Posso recomendar [nome], que é excelente em [área] e está 
 disponível. Alternativamente, se puder esperar até [data], 
 adoraria conversar sobre como podemos trabalhar juntos.
 
-Agradeço a compreensão e espero que possamos colaborar no 
+Agradeço a compreensêo e espero que possamos colaborar no 
 futuro próximo."
 
 Para colega:
@@ -6530,7 +6530,7 @@ Para colega:
 "[Nome], obrigado por pensar em mim para [pedido]!
 
 Estou super focado em [projeto atual] nas próximas [semanas] 
-e não conseguiria dar a atenção que isso merece.
+e nêo conseguiria dar a atençêo que isso merece.
 
 [Alternativa específica - ex: "Posso te ajudar com [parte menor]?" 
 ou "Já conversou com [pessoa]? Ela seria ótima nisso."]
@@ -6544,7 +6544,7 @@ Estabelecer limite claro:
 "[Nome], agradeço os convites para [tipo de pedido]. 
 
 Preciso ser honesto: meu foco este ano está em [prioridade], 
-então não conseguirei participar de [tipo de atividade] com 
+entêo nêo conseguirei participar de [tipo de atividade] com 
 a frequência que você precisa.
 
 Prefiro ser transparente agora para que você possa contar com 
@@ -6556,14 +6556,14 @@ QUANDO O PEDIDO É INADEQUADO:
 
 Ser firme mas respeitoso:
 
-"Agradeço o contato, mas [pedido] não é algo que faço/ofereço.
+"Agradeço o contato, mas [pedido] nêo é algo que faço/ofereço.
 
-[Breve explicação se apropriado].
+[Breve explicaçêo se apropriado].
 
 [Alternativa se houver, ou simplesmente:] Desejo sucesso na 
 sua busca."
 
-Não se justificar excessivamente. "Não" é uma frase completa.
+Nêo se justificar excessivamente. "Nêo" é uma frase completa.
 
 ERROS A EVITAR:
 
@@ -6571,19 +6571,19 @@ ERROS A EVITAR:
 "Desculpa, desculpa, me sinto péssimo, mas..."
 
 ✅ Melhor:
-"Obrigado pelo convite. Infelizmente não poderei porque..."
+"Obrigado pelo convite. Infelizmente nêo poderei porque..."
 
 ❌ Mentiras ou desculpas vagas:
-"Estou muito ocupado" (quando não está)
+"Estou muito ocupado" (quando nêo está)
 
 ✅ Melhor:
-Razão honesta ou "Não se alinha com minhas prioridades atuais"
+Razêo honesta ou "Nêo se alinha com minhas prioridades atuais"
 
-❌ Deixar porta aberta quando não quer:
-"Talvez no futuro..." (quando sabe que não)
+❌ Deixar porta aberta quando nêo quer:
+"Talvez no futuro..." (quando sabe que nêo)
 
 ✅ Melhor:
-Ser honesto ou simplesmente não mencionar futuro
+Ser honesto ou simplesmente nêo mencionar futuro
 
 ❌ Aceitar por culpa e depois se arrepender:
 "Tá bom, eu faço..." (resmungando internamente)
@@ -6596,22 +6596,22 @@ FOLLOW-UP:
 Se insistirem:
 
 "Entendo que é importante para você. Minha resposta permanece 
-a mesma por [razão]. [Reforçar alternativa se houver]."
+a mesma por [razêo]. [Reforçar alternativa se houver]."
 
-Ser firme mas educado. Não precisa se justificar repetidamente.
+Ser firme mas educado. Nêo precisa se justificar repetidamente.
 
 Se ficarem chateados:
 
-Não se desculpar pela sua decisão, mas reconhecer sentimento:
+Nêo se desculpar pela sua decisêo, mas reconhecer sentimento:
 
-"Entendo que isso pode ser frustrante. [Reafirmar razão brevemente]. 
+"Entendo que isso pode ser frustrante. [Reafirmar razêo brevemente]. 
 Espero que compreenda."
 
 FORMATO DE SAÍDA:
-- Template por tipo de relação
+- Template por tipo de relaçêo
 - Scripts para situações comuns
 - Frases prontas para usar
-- Guia de quando/como dizer não
+- Guia de quando/como dizer nêo
 ```
 
 **Por que funciona:** Honestidade constrói respeito, alternativas mostram boa vontade, firmeza estabelece limites saudáveis.
@@ -6620,23 +6620,23 @@ FORMATO DE SAÍDA:
 
 *[Continuarei com as categorias 6-8 nos próximos prompts...]*
 
-## CATEGORIA 6: Educação e Aprendizado
+## CATEGORIA 6: Educaçêo e Aprendizado
 
-### Prompt 66: Explicação de Conceito Complexo (Método Feynman)
+### Prompt 66: Explicaçêo de Conceito Complexo (Método Feynman)
 
-**Lógica:** Simplificar sem perder essência, usar analogias, testar compreensão.
+**Lógica:** Simplificar sem perder essência, usar analogias, testar compreensêo.
 
 ```
 Explique conceito complexo usando Técnica Feynman:
 
 CONCEITO: [Nome do conceito]
 PÚBLICO: [Nível de conhecimento]
-OBJETIVO: [Compreensão/Aplicação/Memorização]
+OBJETIVO: [Compreensêo/Aplicaçêo/Memorizaçêo]
 
-ETAPA 1: EXPLICAÇÃO SIMPLES (Como para uma criança de 12 anos)
+ETAPA 1: EXPLICAÇêO SIMPLES (Como para uma criança de 12 anos)
 
 Defina em 1 frase simples:
-[Conceito] é [definição usando linguagem cotidiana]
+[Conceito] é [definiçêo usando linguagem cotidiana]
 
 Exemplo:
 "Blockchain é como um caderno compartilhado que todo mundo 
@@ -6645,7 +6645,7 @@ escrito."
 
 Expanda em 2-3 parágrafos:
 - Use apenas palavras simples
-- Evite jargão técnico
+- Evite jargêo técnico
 - Se usar termo técnico, explique imediatamente
 
 ETAPA 2: ANALOGIA
@@ -6655,78 +6655,78 @@ Escolha analogia familiar:
 
 Exemplo:
 "Blockchain é como um livro de registros público em uma praça 
-da cidade. Cada vez que alguém faz uma transação, um escriba 
+da cidade. Cada vez que alguém faz uma transaçêo, um escriba 
 anota na frente de todos. Todos podem ver o livro, mas ninguém 
 pode arrancar páginas ou mudar o que foi escrito. E há cópias 
-do livro em várias cidades, então se alguém tentar falsificar 
+do livro em várias cidades, entêo se alguém tentar falsificar 
 uma, as outras cópias provam que está errado."
 
 Limites da analogia:
-"Esta analogia funciona para entender [aspecto], mas não 
+"Esta analogia funciona para entender [aspecto], mas nêo 
 captura [aspecto que é diferente]."
 
 ETAPA 3: EXEMPLO CONCRETO
 
-Situação do mundo real:
-[Descrição de aplicação prática passo a passo]
+Situaçêo do mundo real:
+[Descriçêo de aplicaçêo prática passo a passo]
 
 Exemplo:
 "Imagine que você quer enviar R$ 100 para um amigo em outro 
 país. Com blockchain:
 
-1. Você anuncia publicamente: 'Quero enviar R$ 100 para João'
+1. Você anuncia publicamente: 'Quero enviar R$ 100 para Joêo'
 2. Computadores ao redor do mundo verificam se você tem R$ 100
-3. Se sim, eles registram a transação
+3. Se sim, eles registram a transaçêo
 4. Esse registro é adicionado ao 'caderno' e nunca pode ser apagado
-5. João recebe os R$ 100
+5. Joêo recebe os R$ 100
 
 Nenhum banco intermediou. Nenhuma taxa alta. Nenhum atraso."
 
 ETAPA 4: IDENTIFICAR LACUNAS
 
-Perguntas que você não conseguiu responder simplesmente:
+Perguntas que você nêo conseguiu responder simplesmente:
 1. [Pergunta]: [Por que foi difícil explicar]
 2. [Pergunta]: [Por que foi difícil explicar]
 
-Isso indica: [Áreas onde você precisa aprofundar compreensão]
+Isso indica: [Áreas onde você precisa aprofundar compreensêo]
 
 ETAPA 5: SIMPLIFICAR AINDA MAIS
 
-Revise a explicação e:
-- Elimine jargão remanescente
+Revise a explicaçêo e:
+- Elimine jargêo remanescente
 - Encurte frases longas
 - Adicione mais exemplos onde ficou abstrato
 
-Versão ultra-simplificada (Tweet de 280 caracteres):
+Versêo ultra-simplificada (Tweet de 280 caracteres):
 [Conceito em 1 frase ultra-concisa]
 
 ETAPA 6: ESTRUTURA DE ENSINO
 
-Introdução (Gancho):
+Introduçêo (Gancho):
 [Pergunta provocativa ou fato surpreendente]
 
 Exemplo:
 "Você confiaria em um estranho para guardar todo seu dinheiro? 
-Provavelmente não. Mas é exatamente isso que fazemos com bancos. 
-E se houvesse uma forma de não precisar confiar em ninguém?"
+Provavelmente nêo. Mas é exatamente isso que fazemos com bancos. 
+E se houvesse uma forma de nêo precisar confiar em ninguém?"
 
-Corpo (Explicação):
-[Usar estrutura acima - definição, analogia, exemplo]
+Corpo (Explicaçêo):
+[Usar estrutura acima - definiçêo, analogia, exemplo]
 
-Conclusão (Aplicação):
+Conclusêo (Aplicaçêo):
 "Agora que você entende [conceito], pode ver como isso se 
-aplica em [situações]. Próximo passo: [ação ou aprendizado]."
+aplica em [situações]. Próximo passo: [açêo ou aprendizado]."
 
 ELEMENTOS VISUAIS SUGERIDOS:
 
-Diagrama 1: [Descrição]
+Diagrama 1: [Descriçêo]
 - Mostrar: [O que visualizar]
 - Objetivo: [O que facilita entender]
 
-Diagrama 2: [Descrição]
+Diagrama 2: [Descriçêo]
 [Repetir]
 
-VERIFICAÇÃO DE COMPREENSÃO:
+VERIFICAÇêO DE COMPREENSêO:
 
 Perguntas para fazer ao aluno:
 
@@ -6745,10 +6745,10 @@ Nível 4 (Analisar):
 ERROS COMUNS A EVITAR:
 
 Erro 1: [Equívoco comum]
-Correção: [Explicação correta]
+Correçêo: [Explicaçêo correta]
 
 Erro 2: [Equívoco comum]
-Correção: [Explicação correta]
+Correçêo: [Explicaçêo correta]
 
 APROFUNDAMENTO (Para quem quer saber mais):
 
@@ -6763,13 +6763,13 @@ Recursos adicionais:
 - [Artigo/Vídeo/Livro 2]
 
 FORMATO DE SAÍDA:
-- Explicação em camadas
+- Explicaçêo em camadas
 - Analogias visuais
 - Exemplos práticos
-- Perguntas de verificação
+- Perguntas de verificaçêo
 ```
 
-**Por que funciona:** Simplificação força compreensão profunda, analogias criam pontes cognitivas, exemplos tornam concreto.
+**Por que funciona:** Simplificaçêo força compreensêo profunda, analogias criam pontes cognitivas, exemplos tornam concreto.
 
 ---
 
@@ -6777,52 +6777,52 @@ FORMATO DE SAÍDA:
 
 ### Prompts 67-100 (Resumo Estruturado)
 
-**CATEGORIA 6: Educação e Aprendizado (67-75)**
+**CATEGORIA 6: Educaçêo e Aprendizado (67-75)**
 
-67. **Plano de Estudo Personalizado** - Avaliação → Objetivos → Cronograma → Recursos
-68. **Flashcards Efetivos (Spaced Repetition)** - Pergunta → Resposta → Contexto → Revisão
-69. **Resumo de Livro/Artigo** - Tese → Argumentos → Evidências → Aplicação
-70. **Criação de Quiz/Avaliação** - Objetivos → Questões por nível → Feedback
+67. **Plano de Estudo Personalizado** - Avaliaçêo → Objetivos → Cronograma → Recursos
+68. **Flashcards Efetivos (Spaced Repetition)** - Pergunta → Resposta → Contexto → Revisêo
+69. **Resumo de Livro/Artigo** - Tese → Argumentos → Evidências → Aplicaçêo
+70. **Criaçêo de Quiz/Avaliaçêo** - Objetivos → Questões por nível → Feedback
 71. **Roteiro de Aula/Workshop** - Objetivos → Atividades → Timing → Materiais
 72. **Feedback Pedagógico** - Pontos fortes → Áreas de melhoria → Próximos passos
-73. **Curadoria de Recursos** - Critérios → Fontes → Organização → Atualização
-74. **Explicação com Storytelling** - Narrativa → Lição → Aplicação
-75. **Gamificação de Aprendizado** - Mecânicas → Recompensas → Progressão
+73. **Curadoria de Recursos** - Critérios → Fontes → Organizaçêo → Atualizaçêo
+74. **Explicaçêo com Storytelling** - Narrativa → Liçêo → Aplicaçêo
+75. **Gamificaçêo de Aprendizado** - Mecânicas → Recompensas → Progressêo
 
 **CATEGORIA 7: Criatividade e Brainstorming (76-85)**
 
-76. **Sessão de Brainstorming Estruturada** - Divergir → Convergir → Refinar
-77. **Geração de Ideias (SCAMPER)** - Substituir → Combinar → Adaptar → Modificar → Propor → Eliminar → Reverter
+76. **Sessêo de Brainstorming Estruturada** - Divergir → Convergir → Refinar
+77. **Geraçêo de Ideias (SCAMPER)** - Substituir → Combinar → Adaptar → Modificar → Propor → Eliminar → Reverter
 78. **Naming (Nomes/Marcas)** - Atributos → Associações → Variações → Teste
-79. **Criação de Personagens** - Background → Personalidade → Motivações → Arco
-80. **Worldbuilding (Construção de Mundo)** - Geografia → História → Cultura → Regras
-81. **Plot/Narrativa** - Premissa → Estrutura → Conflitos → Resolução
-82. **Conceito Visual** - Mood → Paleta → Elementos → Composição
+79. **Criaçêo de Personagens** - Background → Personalidade → Motivações → Arco
+80. **Worldbuilding (Construçêo de Mundo)** - Geografia → História → Cultura → Regras
+81. **Plot/Narrativa** - Premissa → Estrutura → Conflitos → Resoluçêo
+82. **Conceito Visual** - Mood → Paleta → Elementos → Composiçêo
 83. **Slogan/Tagline** - Atributos de marca → Variações → Teste → Refinamento
-84. **Inovação de Produto** - Problema → Soluções → Prototipagem → Validação
-85. **Remix/Mashup de Conceitos** - Conceito A + Conceito B → Síntese → Aplicação
+84. **Inovaçêo de Produto** - Problema → Soluções → Prototipagem → Validaçêo
+85. **Remix/Mashup de Conceitos** - Conceito A + Conceito B → Síntese → Aplicaçêo
 
 **CATEGORIA 8: Técnicas Avançadas (86-100)**
 
-86. **Prompt com Cadeia de Raciocínio Complexa** - Decomposição → Análise → Síntese
+86. **Prompt com Cadeia de Raciocínio Complexa** - Decomposiçêo → Análise → Síntese
 87. **Prompt Multi-Persona** - Perspectiva 1 → Perspectiva 2 → Síntese
-88. **Prompt com Auto-Crítica** - Geração → Avaliação → Refinamento
+88. **Prompt com Auto-Crítica** - Geraçêo → Avaliaçêo → Refinamento
 89. **Prompt com Restrições Criativas** - Limitações → Soluções dentro das restrições
-90. **Prompt para Debate/Argumentação** - Tese → Antítese → Síntese
-91. **Prompt para Análise de Cenários** - Cenário A → Cenário B → Comparação
-92. **Prompt para Extração de Dados Estruturados** - Schema → Parsing → Validação
-93. **Prompt para Geração de Código** - Especificação → Implementação → Testes
-94. **Prompt para Revisão de Código** - Análise → Sugestões → Refatoração
-95. **Prompt para Documentação Técnica** - Estrutura → Conteúdo → Exemplos
-96. **Prompt para Troubleshooting** - Sintomas → Diagnóstico → Solução
-97. **Prompt para Otimização** - Baseline → Análise → Melhorias
-98. **Prompt para Tradução Contextual** - Texto → Contexto → Adaptação cultural
-99. **Prompt para Moderação de Conteúdo** - Critérios → Análise → Decisão
-100. **Meta-Prompt (Criação de Prompts)** - Objetivo → Estrutura → Refinamento
+90. **Prompt para Debate/Argumentaçêo** - Tese → Antítese → Síntese
+91. **Prompt para Análise de Cenários** - Cenário A → Cenário B → Comparaçêo
+92. **Prompt para Extraçêo de Dados Estruturados** - Schema → Parsing → Validaçêo
+93. **Prompt para Geraçêo de Código** - Especificaçêo → Implementaçêo → Testes
+94. **Prompt para Revisêo de Código** - Análise → Sugestões → Refatoraçêo
+95. **Prompt para Documentaçêo Técnica** - Estrutura → Conteúdo → Exemplos
+96. **Prompt para Troubleshooting** - Sintomas → Diagnóstico → Soluçêo
+97. **Prompt para Otimizaçêo** - Baseline → Análise → Melhorias
+98. **Prompt para Traduçêo Contextual** - Texto → Contexto → Adaptaçêo cultural
+99. **Prompt para Moderaçêo de Conteúdo** - Critérios → Análise → Decisêo
+100. **Meta-Prompt (Criaçêo de Prompts)** - Objetivo → Estrutura → Refinamento
 
 ---
 
-## 🎯 Conclusão
+## 🎯 Conclusêo
 
 Este guia apresentou **100 prompts essenciais** extraídos e sintetizados de 159 tópicos sobre Engenharia de Prompt Avançada.
 
@@ -6837,7 +6837,7 @@ Este guia apresentou **100 prompts essenciais** extraídos e sintetizados de 159
 ### 🎓 Como Usar Este Guia
 
 1. **Iniciantes:** Comece pelos Métodos Fundamentais (1-15)
-2. **Intermediários:** Explore Criação de Conteúdo e Marketing (16-45)
+2. **Intermediários:** Explore Criaçêo de Conteúdo e Marketing (16-45)
 3. **Avançados:** Domine Análise, Técnicas Avançadas (46-100)
 
 ### 💡 Próximos Passos
@@ -6853,7 +6853,7 @@ Este guia apresentou **100 prompts essenciais** extraídos e sintetizados de 159
 **✨ Desenvolvido por Manus**  
 *A partir de análise profunda de materiais sobre Prompt Engineering Avançado*
 
-**Versão 1.0 — Outubro 2025**
+**Versêo 1.0 — Outubro 2025**
 
 ---
 

@@ -737,9 +737,9 @@ Problema: el modelo puede usar un formato incoherente`,
 "Extrae la información en formato JSON:
 
 Ejemplo 1:
-Bio: "João Santos es CEO de StartupX desde hace 3 años"
+Bio: "Joêo Santos es CEO de StartupX desde hace 3 años"
 {
-  "nome": "João Santos",
+  "nome": "Joêo Santos",
   "cargo": "CEO",
   "empresa": "StartupX"
 }
@@ -781,7 +781,7 @@ Ahora clasifica:
 
         casosDeUso: [
             {
-                area: 'Formatação',
+                area: 'Formataçêo',
                 aplicacao: 'Estructuras específicas',
                 detalhes: 'JSON, XML, templates customizados - mostre o formato exato'
             },
@@ -980,7 +980,7 @@ Recomendación: lanzar una versión beta AHORA para los primeros usuarios + una 
                 detalhes: 'El razonamiento paso a paso permite identificar dónde está el problema'
             },
             {
-                area: 'Educação',
+                area: 'Educaçêo',
                 aplicacao: 'Explicar conceitos',
                 detalhes: 'Mostrar el razonamiento enseña, no solo responde'
             }
@@ -1122,7 +1122,7 @@ Analiza el aumento del 20% en el precio del producto."
 
         casosDeUso: [
             {
-                area: 'Educação',
+                area: 'Educaçêo',
                 aplicacao: 'Ajustar el nivel de explicación',
                 detalhes: 'Role de «profesor» + nivel del estudiante = explicación adecuada'
             },
@@ -1187,7 +1187,7 @@ Analiza el aumento del 20% en el precio del producto."
         exemplos: [],
         casosDeUso: [
             {
-                area: 'Comunicação',
+                area: 'Comunicaçêo',
                 aplicacao: 'Emails e mensagens',
                 detalhes: 'El contexto sobre el público, la situación y el objetivo mejora el tono y la relevancia'
             },
@@ -1243,7 +1243,7 @@ Analiza el aumento del 20% en el precio del producto."
                 detalhes: 'Soluciones profundas en lugar de respuestas superficiales'
             },
             {
-                area: 'Educação',
+                area: 'Educaçêo',
                 aplicacao: 'Ensino complexo',
                 detalhes: 'Explicaciones multidimensionales adaptadas al aprendiz'
             }
@@ -1268,7 +1268,7 @@ Analiza el aumento del 20% en el precio del producto."
         exemplos: [],
         casosDeUso: [
             {
-                area: 'Automação',
+                area: 'Automaçêo',
                 aplicacao: 'Creación de prompts',
                 detalhes: 'IA faz perguntas e cria prompt perfeito'
             },
@@ -1333,7 +1333,7 @@ Analiza el aumento del 20% en el precio del producto."
                 detalhes: 'Validar la estructura antes de generar el contenido completo'
             },
             {
-                area: 'Otimização',
+                area: 'Otimizaçêo',
                 aplicacao: 'Reducción de latencia',
                 detalhes: 'Respuestas más rápidas en 2 pasos'
             }
@@ -1363,7 +1363,7 @@ Analiza el aumento del 20% en el precio del producto."
                 detalhes: 'Narrativas, guiones y juegos con personas profundas'
             },
             {
-                area: 'Simulação',
+                area: 'Simulaçêo',
                 aplicacao: 'Especialistas realistas',
                 detalhes: 'Consultores con experiencia, valores y estilos únicos'
             }
@@ -1393,7 +1393,7 @@ Analiza el aumento del 20% en el precio del producto."
                 detalhes: 'Textos auténticos que generan interés'
             },
             {
-                area: 'Comunicação',
+                area: 'Comunicaçêo',
                 aplicacao: 'Emails e mensagens',
                 detalhes: 'Tom natural e conversacional'
             }
@@ -1842,7 +1842,7 @@ Resultado: Ideas creativas, diversas e inesperadas.`,
                 detalhes: 'Temperature: 0.8-1.0 para creatividad y originalidad'
             },
             {
-                area: 'Sumarização',
+                area: 'Sumarizaçêo',
                 aplicacao: 'Resúmenes de documentos',
                 detalhes: 'Temperature: 0.3, Max Tokens ajustado al tamaño deseado'
             }
@@ -1896,14 +1896,14 @@ Resultado: Ideas creativas, diversas e inesperadas.`,
             {
                 titulo: 'Ejemplo 1: Forzar el formato JSON',
                 contexto: 'Garantizar que la respuesta siempre sea JSON válido',
-                semDecomposicao: `User: Extrae el nombre, la edad y la ciudad de este texto: "João tiene 30 años y vive en São Paulo"
+                semDecomposicao: `User: Extrae el nombre, la edad y la ciudad de este texto: "Joêo tiene 30 años y vive en Sêo Paulo"
 
 Problema: el modelo puede responder en texto libre, lo que dificulta el análisis`,
-                comDecomposicao: `User: Extrae el nombre, la edad y la ciudad de este texto: "João tiene 30 años y vive en São Paulo". Devuelve el resultado en JSON.
+                comDecomposicao: `User: Extrae el nombre, la edad y la ciudad de este texto: "Joêo tiene 30 años y vive en Sêo Paulo". Devuelve el resultado en JSON.
 Assistant: {
-  "nome": "João",
+  "nome": "Joêo",
   "idade": 30,
-  "cidade": "São Paulo"
+  "cidade": "Sêo Paulo"
 }`,
                 resultado: 'JSON válido garantizado'
             }

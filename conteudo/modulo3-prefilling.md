@@ -45,7 +45,7 @@ Prós:
 - Forçar Chain-of-Thought
 - Aplicar templates específicos
 
-## Implementação API
+## Implementaçêo API
 ```python
 response = client.messages.create(
     model="claude-3-5-sonnet",
@@ -56,5 +56,5 @@ response = client.messages.create(
 )
 ```
 
-## Conclusão
+## Conclusêo
 Prefilling dá controle direto sobre como a resposta inicia, garantindo formato e tom consistentes.

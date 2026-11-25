@@ -1,25 +1,25 @@
 # Ajuste de Parâmetros de Modelo
 
-## Introdução
+## Introduçêo
 
 O **ajuste de parâmetros** permite controlar o comportamento do modelo **além do texto do prompt**. Enquanto o prompt define "o que" você quer, os parâmetros controlam "como" o modelo gera a resposta.
 
-Parâmetros como temperature, top-p, max tokens, e penalties oferecem **fine-tuning entre criatividade e precisão**, entre determinismo e aleatoriedade.
+Parâmetros como temperature, top-p, max tokens, e penalties oferecem **fine-tuning entre criatividade e precisêo**, entre determinismo e aleatoriedade.
 
-Dominar parâmetros é essencial para obter resultados consistentes e otimizados em produção.
+Dominar parâmetros é essencial para obter resultados consistentes e otimizados em produçêo.
 
 ---
 
 ## Por que Parâmetros Importam?
 
-### O Prompt Não é Tudo
+### O Prompt Nêo é Tudo
 
 Mesmo com um prompt perfeito, parâmetros incorretos podem arruinar o output:
 
 - **Análise de dados com temperature alta** → respostas inconsistentes
 - **Brainstorming com temperature baixa** → ideias genéricas e previsíveis
 - **Max tokens muito baixo** → resposta cortada no meio
-- **Penalties mal configuradas** → repetição ou diversidade excessiva
+- **Penalties mal configuradas** → repetiçêo ou diversidade excessiva
 
 ### Casos de Uso Diferentes = Parâmetros Diferentes
 
@@ -55,13 +55,13 @@ Próximas palavras possíveis:
 **Temperature modifica essas probabilidades:**
 
 **Temperature = 0.0 (Determinístico)**
-- Sempre escolhe a opção mais provável
+- Sempre escolhe a opçêo mais provável
 - 100% previsível
 - Sem aleatoriedade
 
 **Temperature = 0.5 (Equilibrado)**
 - Probabilidades ajustadas moderadamente
-- Mix de previsibilidade e variação
+- Mix de previsibilidade e variaçêo
 
 **Temperature = 1.0 (Alta criatividade)**
 - Probabilidades achatadas
@@ -79,9 +79,9 @@ Próximas palavras possíveis:
 - ✅ Ideal para tarefas com resposta "certa"
 
 **Quando usar:**
-- Código e programação
+- Código e programaçêo
 - Análise de dados
-- Tarefas factuais (tradução, extração)
+- Tarefas factuais (traduçêo, extraçêo)
 - Matemática e lógica
 - Quando precisa repetibilidade
 
@@ -103,10 +103,10 @@ Temperature 0.0 (segunda vez):
 **Características:**
 - ✅ Equilíbrio entre criatividade e consistência
 - ✅ Respostas variadas mas sensatas
-- ✅ Boa para conversação natural
+- ✅ Boa para conversaçêo natural
 
 **Quando usar:**
-- Conversação geral
+- Conversaçêo geral
 - Explicações e tutoriais
 - Conteúdo educacional
 - Atendimento ao cliente
@@ -135,15 +135,15 @@ Temperature 0.5 (2ª vez):
 - ⚠️ Maior risco de "nonsense"
 
 **Quando usar:**
-- Brainstorming e ideação
+- Brainstorming e ideaçêo
 - Escrita criativa (histórias, poesia)
-- Geração de nomes/títulos
+- Geraçêo de nomes/títulos
 - Quando diversidade é prioridade
 - Explorações criativas
 
 **Exemplo:**
 ```
-Prompt: "Crie nome para app de meditação."
+Prompt: "Crie nome para app de meditaçêo."
 
 Temperature 0.9:
 - "Respiro Sereno"
@@ -152,8 +152,8 @@ Temperature 0.9:
 - "Zen Pulse"
 
 Temperature 0.2:
-- "App de Meditação"
-- "Meditação Guiada"
+- "App de Meditaçêo"
+- "Meditaçêo Guiada"
 - "Medita Fácil"  [nomes óbvios/genéricos]
 ```
 
@@ -161,7 +161,7 @@ Temperature 0.2:
 
 ### 2. Top-P / Nucleus Sampling (0.0 - 1.0)
 
-**O que faz:** Controla a **diversidade de tokens** considerados durante a geração.
+**O que faz:** Controla a **diversidade de tokens** considerados durante a geraçêo.
 
 #### Como Funciona
 
@@ -219,9 +219,9 @@ Considera tokens 1-5 (soma 98%)
 
 **Importante:** Temperature e Top-P têm efeitos similares.
 
-**Recomendação:**
-- Ajuste **UM** deles, não ambos simultaneamente
-- Padrão comum: Top-P fixo (0.9-1.0), variar Temperature
+**Recomendaçêo:**
+- Ajuste **UM** deles, nêo ambos simultaneamente
+- Padrêo comum: Top-P fixo (0.9-1.0), variar Temperature
 - OU: Temperature fixa (0.7), variar Top-P
 
 ---
@@ -234,7 +234,7 @@ Considera tokens 1-5 (soma 98%)
 
 - Define número máximo de tokens no output
 - Modelo para quando atinge o limite (pode cortar no meio!)
-- Não garante que vai usar tudo (pode terminar antes)
+- Nêo garante que vai usar tudo (pode terminar antes)
 
 ---
 
@@ -243,7 +243,7 @@ Considera tokens 1-5 (soma 98%)
 **Respostas Curtas (50-150 tokens)**
 ```
 Use quando:
-- Respostas tipo "sim/não" com justificativa
+- Respostas tipo "sim/nêo" com justificativa
 - Resumos de 2-3 frases
 - Descriptions curtas
 ```
@@ -261,7 +261,7 @@ Use quando:
 Use quando:
 - Artigos e conteúdo extenso
 - Análises profundas
-- Documentação
+- Documentaçêo
 - Código complexo
 ```
 
@@ -275,15 +275,15 @@ Max Tokens: 50
 Prompt: "Escreva tutorial completo de Git"
 
 Output:
-"Git é um sistema de controle de versão. Para começar,
+"Git é um sistema de controle de versêo. Para começar,
 instale usando..."  [CORTADO]
 ```
 
-**Solução:** Sempre deixe margem (se precisa 100, configure 150).
+**Soluçêo:** Sempre deixe margem (se precisa 100, configure 150).
 
 ---
 
-**Problema 2: Não Considerar Prompt + Output**
+**Problema 2: Nêo Considerar Prompt + Output**
 ```
 Context Window: 4000 tokens
 Prompt: 3900 tokens
@@ -292,7 +292,7 @@ Max Tokens: 500
 Resultado: ERRO (3900 + 500 > 4000)
 ```
 
-**Solução:** Max Tokens ≤ (Context Window - Prompt Tokens - Margem)
+**Soluçêo:** Max Tokens ≤ (Context Window - Prompt Tokens - Margem)
 
 ---
 
@@ -302,9 +302,9 @@ Resultado: ERRO (3900 + 500 > 4000)
 
 #### Como Funciona
 
-- **0.0:** Sem penalização (padrão)
+- **0.0:** Sem penalizaçêo (padrêo)
 - **Positivo (0.1 - 1.0):** Encoraja diversidade de tópicos
-- **Negativo:** Encoraja repetição de tópicos (raramente útil)
+- **Negativo:** Encoraja repetiçêo de tópicos (raramente útil)
 
 #### Quando Usar
 
@@ -329,7 +329,7 @@ Presence Penalty = 0.0:
 
 Presence Penalty = 0.6:
 1. Marketing de conteúdo
-2. SEO e otimização
+2. SEO e otimizaçêo
 3. Email marketing
 4. Social media ads
 5. Influencer partnerships
@@ -344,9 +344,9 @@ Presence Penalty = 0.6:
 
 #### Como Funciona
 
-- **0.0:** Sem penalização
-- **Positivo (0.1 - 1.0):** Reduz repetição de palavras
-- **Negativo:** Encoraja repetição (raramente útil)
+- **0.0:** Sem penalizaçêo
+- **Positivo (0.1 - 1.0):** Reduz repetiçêo de palavras
+- **Negativo:** Encoraja repetiçêo (raramente útil)
 
 #### Quando Usar
 
@@ -368,14 +368,14 @@ O produto superou expectativas."
 Frequency Penalty = 0.5:
 "O produto é ótimo. A qualidade impressiona.
 Este item superou expectativas."
-[variação vocabular]
+[variaçêo vocabular]
 ```
 
 ---
 
 ## Parâmetros por Caso de Uso
 
-### Código e Programação
+### Código e Programaçêo
 
 ```json
 {
@@ -408,8 +408,8 @@ Este item superou expectativas."
 ```
 
 **Rationale:**
-- Temperature baixa: Precisão e consistência
-- Max tokens médio: Análises estruturadas mas não excessivas
+- Temperature baixa: Precisêo e consistência
+- Max tokens médio: Análises estruturadas mas nêo excessivas
 - Frequency penalty baixa: Evita repetir mesmos números/termos
 
 ---
@@ -448,11 +448,11 @@ Este item superou expectativas."
 **Rationale:**
 - Temperature alta: Máxima criatividade
 - Penalties altas: Força diversidade de ideias
-- Max tokens médio: Lista de ideias, não ensaios
+- Max tokens médio: Lista de ideias, nêo ensaios
 
 ---
 
-### Conversação / Chatbot
+### Conversaçêo / Chatbot
 
 ```json
 {
@@ -465,19 +465,19 @@ Este item superou expectativas."
 ```
 
 **Rationale:**
-- Temperature média: Natural mas não muito aleatório
+- Temperature média: Natural mas nêo muito aleatório
 - Max tokens baixo: Respostas conversacionais e concisas
 - Penalties leves: Alguma variedade sem perder foco
 
 ---
 
-## Experimentação e Otimização
+## Experimentaçêo e Otimizaçêo
 
 ### Processo de Ajuste
 
 **Step 1: Baseline**
 ```
-Comece com valores padrão:
+Comece com valores padrêo:
 - Temperature: 0.7
 - Top-P: 1.0
 - Max Tokens: adequado à tarefa
@@ -501,9 +501,9 @@ Se necessário, ajuste penalties:
 - Falta diversidade de tópicos? → Aumente presence penalty
 ```
 
-**Step 4: Validação**
+**Step 4: Validaçêo**
 ```
-Teste configuração final em 5-10 exemplos
+Teste configuraçêo final em 5-10 exemplos
 Verifique consistência e qualidade
 ```
 
@@ -514,21 +514,21 @@ Verifique consistência e qualidade
 **Metodologia:**
 
 1. **Defina métrica de sucesso**
-   - Precisão
+   - Precisêo
    - Criatividade
    - Aderência a guidelines
-   - Satisfação do usuário
+   - Satisfaçêo do usuário
 
 2. **Teste variações**
    ```
-   Configuração A: Temperature 0.3
-   Configuração B: Temperature 0.7
+   Configuraçêo A: Temperature 0.3
+   Configuraçêo B: Temperature 0.7
 
    Rode cada uma em 20 prompts idênticos
    ```
 
 3. **Compare resultados**
-   - Qual configuração ganha na métrica?
+   - Qual configuraçêo ganha na métrica?
    - Há trade-offs?
    - Diferença é significativa?
 
@@ -546,11 +546,11 @@ Mudar temperature, top-p, e penalties ao mesmo tempo
 → Impossível saber o que causou melhoria ou piora
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 Ajuste UM parâmetro por vez
 Valide o efeito
-Só então ajuste o próximo
+Só entêo ajuste o próximo
 ```
 
 ---
@@ -567,7 +567,7 @@ Só então ajuste o próximo
 Output: "5.461" ❌ (resposta correta: 5.461... ou talvez cria algo errado)
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 Tarefas com resposta certa = Temperature ≤ 0.3
 ```
@@ -584,7 +584,7 @@ Prompt: "Escreva tutorial completo de React"
 Output cortado no meio da frase...
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 Sempre adicione 30-50% de margem ao max tokens estimado
 ```
@@ -597,19 +597,19 @@ Sempre adicione 30-50% de margem ao max tokens estimado
 ```
 Max Tokens: 4000 (sempre)
 Mesmo quando resposta só precisa de 100 tokens
-→ Paga por tokens não usados
+→ Paga por tokens nêo usados
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 Ajuste max tokens ao esperado para cada task
 Monitore tokens realmente usados
-Otimize configuração
+Otimize configuraçêo
 ```
 
 ---
 
-### ❌ Erro 5: Configuração Única para Tudo
+### ❌ Erro 5: Configuraçêo Única para Tudo
 
 **Problema:**
 ```
@@ -622,7 +622,7 @@ Usar mesmos parâmetros para:
 Resultados subótimos em todos
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 Crie PROFILES de parâmetros:
 - profile_code = {temperature: 0.0, ...}
@@ -632,7 +632,7 @@ Crie PROFILES de parâmetros:
 
 ---
 
-## Implementação Prática
+## Implementaçêo Prática
 
 ### Exemplo em Python (API Claude)
 
@@ -663,7 +663,7 @@ def brainstorm_ideas(prompt):
     return response.content[0].text
 
 # Uso
-code = generate_code("Crie função Python para ordenar lista")
+code = generate_code("Crie funçêo Python para ordenar lista")
 ideas = brainstorm_ideas("10 nomes para app de fitness")
 ```
 
@@ -711,7 +711,7 @@ def generate(prompt, profile="analysis"):
 
 ## Monitoramento e Métricas
 
-### O que Monitorar em Produção
+### O que Monitorar em Produçêo
 
 1. **Token Usage**
    ```
@@ -723,13 +723,13 @@ def generate(prompt, profile="analysis"):
 2. **Qualidade de Output**
    ```
    - Taxa de outputs truncados
-   - Taxa de regeneração necessária
-   - Satisfação do usuário
+   - Taxa de regeneraçêo necessária
+   - Satisfaçêo do usuário
    ```
 
 3. **Performance**
    ```
-   - Latência por configuração
+   - Latência por configuraçêo
    - Success rate
    ```
 
@@ -760,7 +760,7 @@ def generate(prompt, profile="analysis"):
 
 ### Leituras
 
-- 📖 Documentação oficial da API (OpenAI, Anthropic, etc.)
+- 📖 Documentaçêo oficial da API (OpenAI, Anthropic, etc.)
 - 🎓 "Temperature in Language Models" research papers
 - 📊 Benchmarks de parâmetros por task type
 - 🔬 Experimentos da comunidade (GitHub, papers)
@@ -789,23 +789,23 @@ def generate(prompt, profile="analysis"):
 
 5. **Fine-tune vencedor** ajustando penalties se necessário
 
-6. **Documente** a configuração ideal para referência
+6. **Documente** a configuraçêo ideal para referência
 
 ---
 
-## Conclusão
+## Conclusêo
 
-Parâmetros são ferramentas poderosas para controlar comportamento do LLM além do prompt. Dominar parâmetros permite:
+Parâmetros sêo ferramentas poderosas para controlar comportamento do LLM além do prompt. Dominar parâmetros permite:
 
 - ✅ Resultados mais consistentes
-- ✅ Otimização para cada caso de uso
+- ✅ Otimizaçêo para cada caso de uso
 - ✅ Economia de custo (max tokens otimizado)
 - ✅ Melhor experiência do usuário
 
 **Lembre-se:**
-- Parâmetros NÃO substituem prompts bem escritos
+- Parâmetros NêO substituem prompts bem escritos
 - Ajuste um parâmetro por vez
 - Documente configurações que funcionam
-- Monitore em produção
+- Monitore em produçêo
 
 **Próximo passo:** Crie sua biblioteca de parameter profiles para casos de uso comuns. Você ganhará velocidade e consistência!

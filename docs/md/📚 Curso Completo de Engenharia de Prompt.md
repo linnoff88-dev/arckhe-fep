@@ -1,5 +1,5 @@
 # 📚 Curso Completo de Engenharia de Prompt
-## Da Fundamentação à Engenharia de Agentes
+## Da Fundamentaçêo à Engenharia de Agentes
 
 **Desenvolvido por Manus**
 
@@ -12,8 +12,8 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 ### Arquivos Principais
 
 1. **CURSO_ENGENHARIA_PROMPT.md**
-   - Apresentação geral do curso
-   - Visão geral da estrutura
+   - Apresentaçêo geral do curso
+   - Visêo geral da estrutura
    - Como usar os materiais
    - Referências e recursos
 
@@ -21,7 +21,7 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
    - Arquitetura pedagógica completa
    - Detalhamento de todos os 8 módulos
    - Objetivos de aprendizado
-   - Carga horária e progressão
+   - Carga horária e progressêo
 
 3. **curso_conteudo.md**
    - Conteúdo teórico completo dos 8 módulos
@@ -39,8 +39,8 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 ### Materiais Visuais
 
 5. **diagrams/**
-   - `course_progression.png` - Progressão visual dos 8 módulos
-   - `prompt_evolution.png` - Evolução de prompts básicos a agentes
+   - `course_progression.png` - Progressêo visual dos 8 módulos
+   - `prompt_evolution.png` - Evoluçêo de prompts básicos a agentes
    - `react_loop.png` - Diagrama do loop agêntico ReAct
    - `rag_architecture.png` - Arquitetura completa de um sistema RAG
 
@@ -49,7 +49,7 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 ## 🎯 Estrutura do Curso
 
 ### Módulo 1: Fundamentos de Engenharia de Prompt (4-6h)
-- Introdução aos LLMs
+- Introduçêo aos LLMs
 - O que é Engenharia de Prompt
 - Anatomia de um prompt efetivo
 - Primeiros passos práticos
@@ -59,14 +59,14 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 - Few-Shot Prompting
 - Chain of Thought (CoT)
 - Role Prompting
-- Formatação e estruturação
+- Formataçêo e estruturaçêo
 
 ### Módulo 3: Técnicas Intermediárias (8-10h)
 - Instruções negativas
 - Prefilling e controle de saída
-- Decomposição de tarefas
+- Decomposiçêo de tarefas
 - Encadeamento de prompts (Chaining)
-- Método de importação
+- Método de importaçêo
 - Ajuste de parâmetros
 
 ### Módulo 4: Técnicas Avançadas (10-12h)
@@ -84,7 +84,7 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 - RAG (Retrieval-Augmented Generation)
 
 ### Módulo 6: Agentes de IA - Fundamentos (10-12h)
-- Introdução aos agentes de IA
+- Introduçêo aos agentes de IA
 - Ferramentas (Tools) para agentes
 - Model Context Protocol (MCP)
 - Memória e estado em agentes
@@ -93,13 +93,13 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 ### Módulo 7: Agentes Avançados e Skills (10-12h)
 - Claude Skills (Agent Skills)
 - Extended Thinking
-- Agentes de automação
+- Agentes de automaçêo
 - Agentes de voz (Voice AI)
 - Sistemas multi-agente
 
 ### Módulo 8: Masterclasses (12-15h)
 - Masterclass 1: Engenharia de Contexto Avançada
-- Masterclass 2: Prompt Engineering para Produção
+- Masterclass 2: Prompt Engineering para Produçêo
 - Masterclass 3: Construindo Agentes Robustos
 - Masterclass 4: O Futuro da Engenharia de Agentes
 
@@ -116,7 +116,7 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 
 ### Para Estudantes Autodidatas
 
-1. Comece lendo `CURSO_ENGENHARIA_PROMPT.md` para entender a visão geral
+1. Comece lendo `CURSO_ENGENHARIA_PROMPT.md` para entender a visêo geral
 2. Siga a ordem dos módulos em `curso_conteudo.md`
 3. Pratique com os exercícios de `curso_exercicios.md` após cada módulo
 4. Tente resolver os exercícios antes de consultar as soluções
@@ -124,7 +124,7 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 
 ### Ritmo Sugerido
 
-| Modalidade | Duração | Horas/Semana |
+| Modalidade | Duraçêo | Horas/Semana |
 |:-----------|:--------|:-------------|
 | Intensivo | 4-6 semanas | 15-20h |
 | Regular | 8-12 semanas | 7-10h |
@@ -138,9 +138,9 @@ Este pacote contém todos os materiais necessários para um curso completo e abr
 
 ---
 
-## 🎓 Certificação (Sugestão)
+## 🎓 Certificaçêo (Sugestêo)
 
-Para obter certificação, o aluno deve:
+Para obter certificaçêo, o aluno deve:
 - Completar 80% dos exercícios práticos
 - Entregar os 3 projetos finais das masterclasses
 - Atingir 70% de acurácia nas avaliações
@@ -156,9 +156,9 @@ Para obter certificação, o aluno deve:
 
 ---
 
-## 📝 Notas de Versão
+## 📝 Notas de Versêo
 
-**Versão 1.0 - Outubro 2025**
+**Versêo 1.0 - Outubro 2025**
 - Lançamento inicial do curso completo
 - 8 módulos progressivos
 - 4 masterclasses especializadas

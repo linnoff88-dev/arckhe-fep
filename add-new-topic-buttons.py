@@ -20,10 +20,10 @@ with open(iniciante_file, 'r', encoding='utf-8') as f:
 new_topic_contextualizacao = '''
                             <li class="flex items-start">
                                 <button class="topic-button text-left w-full hover:text-emerald-700 font-medium text-gray-800 transition-colors flex items-center">
-                                    <span class="mr-2">🎯</span> Contextualização Efetiva
+                                    <span class="mr-2">🎯</span> Contextualizaçêo Efetiva
                                 </button>
                                 <div class="topic-explanation hidden ml-6 mt-2 p-3 bg-emerald-50 rounded-lg border-l-4 border-emerald-500">
-                                    <p class="text-sm"><strong>O que é:</strong> Fornecer informações de background (público, situação, objetivo, restrições) que orientam a resposta do modelo.</p>
+                                    <p class="text-sm"><strong>O que é:</strong> Fornecer informações de background (público, situaçêo, objetivo, restrições) que orientam a resposta do modelo.</p>
                                     <p class="text-sm mt-2"><strong>Por que usar:</strong> Contexto transforma prompts genéricos em específicos e úteis.</p>
                                     <p class="text-sm mt-2"><strong>Exemplo:</strong> "Contexto: Sou iniciante em Python. Explique funções" → Resposta adaptada ao nível.</p>
                                     <div class="flex gap-2 mt-3">
@@ -39,7 +39,7 @@ new_topic_contextualizacao = '''
                                 </div>
                             </li>'''
 
-# Encontrar o ponto de inserção (após role prompting)
+# Encontrar o ponto de inserçêo (após role prompting)
 pattern_role = r'(<li class="flex items-start">.*?🎭.*?Role Prompting.*?</li>)'
 match = re.search(pattern_role, content, re.DOTALL)
 
@@ -48,7 +48,7 @@ if match:
     content = content[:insertion_point] + new_topic_contextualizacao + content[insertion_point:]
     print("[OK] Adicionado contextualizacao em nivel-iniciante.html")
 else:
-    print("[ERRO] Não encontrei ponto de inserção para contextualizacao")
+    print("[ERRO] Nêo encontrei ponto de inserçêo para contextualizacao")
 
 # Salvar
 with open(iniciante_file, 'w', encoding='utf-8') as f:
@@ -69,7 +69,7 @@ new_topic_refinamento = '''
                                             <span class="text-2xl mr-3">🔄</span>
                                             <div class="flex-1">
                                                 <h4 class="font-semibold text-gray-900">Refinamento Iterativo</h4>
-                                                <p class="text-sm text-gray-600 mt-1">Melhorar prompts através de ciclos de tentativa, avaliação e ajuste.</p>
+                                                <p class="text-sm text-gray-600 mt-1">Melhorar prompts através de ciclos de tentativa, avaliaçêo e ajuste.</p>
                                             </div>
                                         </div>
                                         <div class="ml-11 flex gap-2">
@@ -84,7 +84,7 @@ new_topic_refinamento = '''
                                         </div>
                                     </li>'''
 
-# Encontrar o ponto de inserção (após formatting)
+# Encontrar o ponto de inserçêo (após formatting)
 pattern_formatting = r'(<li class="mb-4">.*?🏗️.*?Formatting.*?</li>)'
 match = re.search(pattern_formatting, content, re.DOTALL)
 
@@ -93,7 +93,7 @@ if match:
     content = content[:insertion_point] + new_topic_refinamento + content[insertion_point:]
     print("[OK] Adicionado refinamento em nivel-tecnico.html")
 else:
-    print("[ERRO] Não encontrei ponto de inserção para refinamento")
+    print("[ERRO] Nêo encontrei ponto de inserçêo para refinamento")
 
 # Salvar
 with open(tecnico_file, 'w', encoding='utf-8') as f:

@@ -2,24 +2,24 @@
 
 ## O Que É
 
-RAG (Retrieval-Augmented Generation) é uma arquitetura que combina LLMs com sistemas de busca em bases de conhecimento externas. Em vez de confiar apenas no conhecimento interno do modelo (parametric knowledge), RAG primeiro busca informações relevantes em documentos, databases ou APIs, e então usa essas informações como contexto para gerar respostas fundamentadas em dados reais.
+RAG (Retrieval-Augmented Generation) é uma arquitetura que combina LLMs com sistemas de busca em bases de conhecimento externas. Em vez de confiar apenas no conhecimento interno do modelo (parametric knowledge), RAG primeiro busca informações relevantes em documentos, databases ou APIs, e entêo usa essas informações como contexto para gerar respostas fundamentadas em dados reais.
 
 ## Por Que Usar
 
 **Benefícios:**
-- **Informação Atualizada**: Dados além do training cutoff do modelo
-- **Conhecimento Específico**: Acesso a documentação proprietária, interna
-- **Redução de Alucinações**: Respostas baseadas em fontes verificáveis
+- **Informaçêo Atualizada**: Dados além do training cutoff do modelo
+- **Conhecimento Específico**: Acesso a documentaçêo proprietária, interna
+- **Reduçêo de Alucinações**: Respostas baseadas em fontes verificáveis
 - **Citabilidade**: Pode citar fontes exatas
 - **Escalabilidade de Conhecimento**: Adicionar novos dados sem retreinar modelo
-- **Privacy**: Dados sensíveis não precisam estar no modelo
+- **Privacy**: Dados sensíveis nêo precisam estar no modelo
 
 **Quando usar:**
 - Customer support com base de conhecimento grande
-- Q&A sobre documentação técnica
+- Q&A sobre documentaçêo técnica
 - Análise de documentos corporativos
 - Research assistants
-- Sistemas que precisam de informação sempre atualizada
+- Sistemas que precisam de informaçêo sempre atualizada
 
 ## Como Funciona
 
@@ -92,7 +92,7 @@ Instructions:
 
 ## Exemplos Práticos
 
-### Exemplo 1: Documentação Técnica Q&A
+### Exemplo 1: Documentaçêo Técnica Q&A
 
 ```python
 from langchain.embeddings import OpenAIEmbeddings
@@ -113,7 +113,7 @@ qa_chain = RetrievalQA.from_chain_type(
 )
 
 # Query
-question = "Como configurar autenticação OAuth2 na API?"
+question = "Como configurar autenticaçêo OAuth2 na API?"
 answer = qa_chain.run(question)
 print(answer)
 ```
@@ -241,22 +241,22 @@ reranked = cross_encoder.rerank(query, candidates, top_k=5)
 1. **Chunking Strategy**: 500-1000 tokens por chunk com overlap de 10-20%
 2. **Metadata is Gold**: Store source, date, author, category
 3. **Hybrid Search**: Combine semantic + keyword para melhor recall
-4. **Reranking**: Segunda passagem melhora precisão significativamente
+4. **Reranking**: Segunda passagem melhora precisêo significativamente
 5. **Cache Results**: Cache embeddings e retrieved docs
-6. **Monitor Relevance**: Track se docs retrieved são realmente úteis
+6. **Monitor Relevance**: Track se docs retrieved sêo realmente úteis
 
 ## Erros Comuns
 
 ### ❌ Erro 1: Chunks Muito Pequenos ou Grandes
 Muito pequeno: falta contexto. Muito grande: ruído.
 
-### ✅ Solução
+### ✅ Soluçêo
 Test 300-1500 tokens, veja o que funciona para seu domínio.
 
-### ❌ Erro 2: Não Usar Metadata
-Perder informação valiosa de contexto.
+### ❌ Erro 2: Nêo Usar Metadata
+Perder informaçêo valiosa de contexto.
 
-### ✅ Solução
+### ✅ Soluçêo
 ```python
 chunk.metadata = {
     "source": "manual.pdf",
@@ -267,9 +267,9 @@ chunk.metadata = {
 ```
 
 ### ❌ Erro 3: Retrieval Pobre = Resposta Pobre
-LLM só é tão bom quanto o que você dá para ele.
+LLM só é têo bom quanto o que você dá para ele.
 
-### ✅ Solução
+### ✅ Soluçêo
 Invista tempo otimizando retrieval: embeddings, reranking, hybrid search.
 
 ## Recursos Adicionais
@@ -278,8 +278,8 @@ Invista tempo otimizando retrieval: embeddings, reranking, hybrid search.
 - **LlamaIndex**: Especializado em RAG e data indexing
 - **Pinecone Learning Center**: Tutoriais de vector search
 - **"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"**: Paper original
-- **Weaviate Blog**: Case studies de RAG em produção
+- **Weaviate Blog**: Case studies de RAG em produçêo
 
 ---
 
-**Resumo**: RAG é a arquitetura padrão para LLMs que precisam de conhecimento específico, atualizado ou verificável. Combina o melhor de search systems e generation models para respostas fundamentadas e citáveis.
+**Resumo**: RAG é a arquitetura padrêo para LLMs que precisam de conhecimento específico, atualizado ou verificável. Combina o melhor de search systems e generation models para respostas fundamentadas e citáveis.

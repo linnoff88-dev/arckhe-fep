@@ -2,15 +2,15 @@
 
 ## O Que É
 
-Voice AI e Multimodal Agents são sistemas que integram capacidades de voz (speech-to-text, text-to-speech) com LLMs multimodais para criar experiências conversacionais ricas que processam e geram múltiplos tipos de mídia: voz, texto, imagens e até vídeo.
+Voice AI e Multimodal Agents sêo sistemas que integram capacidades de voz (speech-to-text, text-to-speech) com LLMs multimodais para criar experiências conversacionais ricas que processam e geram múltiplos tipos de mídia: voz, texto, imagens e até vídeo.
 
 **Componentes principais:**
 
 1. **Speech-to-Text (STT)**: Transcreve áudio em texto
 2. **LLM Multimodal**: Processa texto, imagens, áudio
 3. **Text-to-Speech (TTS)**: Sintetiza fala natural
-4. **Visão Computacional**: Analisa imagens/vídeo em tempo real
-5. **Orquestração**: Gerencia fluxo entre modalidades
+4. **Visêo Computacional**: Analisa imagens/vídeo em tempo real
+5. **Orquestraçêo**: Gerencia fluxo entre modalidades
 
 **Exemplo de fluxo:**
 ```
@@ -22,17 +22,17 @@ Usuário fala → STT → Texto → Claude (multimodal) → Texto de resposta �
 ### Vantagens de Agentes de Voz
 
 1. **Acessibilidade**
-   - Mãos livres (enquanto dirige, cozinha, etc.)
+   - Mêos livres (enquanto dirige, cozinha, etc.)
    - Pessoas com deficiências visuais ou motoras
-   - Maior inclusão
+   - Maior inclusêo
 
 2. **Naturalidade**
    - Conversas mais humanas
-   - Menos fricção que digitar
+   - Menos fricçêo que digitar
    - Melhor para contextos móveis
 
 3. **Contexto Rico**
-   - Entonação revela intenção
+   - Entonaçêo revela intençêo
    - Processamento simultâneo de ambiente (câmera + voz)
    - Interações mais complexas
 
@@ -44,14 +44,14 @@ Usuário fala → STT → Texto → Claude (multimodal) → Texto de resposta �
 ### Quando Usar
 
 **✅ Use Voice/Multimodal quando:**
-- Usuário está em movimento ou mãos ocupadas
+- Usuário está em movimento ou mêos ocupadas
 - Contexto visual é crucial (ex: "o que é isso?")
-- Interação natural é prioritária
+- Interaçêo natural é prioritária
 - Acessibilidade é importante
 
 **❌ Use apenas texto quando:**
 - Privacidade é crítica (voz pode ser ouvida)
-- Precisão textual é necessária (código, comandos)
+- Precisêo textual é necessária (código, comandos)
 - Ambiente é ruidoso
 - Latência deve ser mínima
 
@@ -71,7 +71,7 @@ Usuário fala → STT → Texto → Claude (multimodal) → Texto de resposta �
       │ (áudio)
       ↓
 ┌─────────────────┐
-│ STT (Whisper)   │ ← Transcrição
+│ STT (Whisper)   │ ← Transcriçêo
 └─────┬───────────┘
       │ (texto)
       ↓
@@ -102,7 +102,7 @@ Usuário fala → STT → Texto → Claude (multimodal) → Texto de resposta �
 - **Deepgram**: Ultra-baixa latência (ideal para conversações)
 
 **2. LLM Multimodal:**
-- **Claude Sonnet/Opus**: Melhor visão + raciocínio
+- **Claude Sonnet/Opus**: Melhor visêo + raciocínio
 - **GPT-4 Vision**: Alternativa competente
 - **Gemini Pro Vision**: Bom custo-benefício
 
@@ -129,9 +129,9 @@ class VoiceAssistant:
 
     def listen(self):
         """Captura áudio e transcreve"""
-        audio_file = self.record_audio()  # Implementação omitida
+        audio_file = self.record_audio()  # Implementaçêo omitida
 
-        # Transcrição com Whisper
+        # Transcriçêo com Whisper
         with open(audio_file, "rb") as f:
             transcript = self.openai_client.audio.transcriptions.create(
                 model="whisper-1",
@@ -197,7 +197,7 @@ assistant = VoiceAssistant()
 assistant.run()
 ```
 
-### Exemplo 2: Agente Multimodal (Voz + Visão)
+### Exemplo 2: Agente Multimodal (Voz + Visêo)
 
 ```python
 import base64
@@ -226,7 +226,7 @@ class MultimodalAssistant:
         if image_input.endswith(".png"):
             image_media_type = "image/png"
 
-        # 3. Enviar para Claude com visão
+        # 3. Enviar para Claude com visêo
         response = self.client.messages.create(
             model="claude-opus-4-20250514",
             max_tokens=2048,
@@ -252,7 +252,7 @@ class MultimodalAssistant:
         return response.content[0].text
 
     def transcribe(self, audio_file):
-        # Implementação STT
+        # Implementaçêo STT
         ...
 
 # Uso: "O que você vê nesta imagem?"
@@ -264,15 +264,15 @@ result = assistant.process_with_vision(
 print(result)
 ```
 
-### Exemplo 3: Assistente Médico com Visão
+### Exemplo 3: Assistente Médico com Visêo
 
 ```python
 class MedicalAssistant:
     """
     Assistente que:
-    1. Ouve descrição de sintomas
-    2. Vê foto de ferimento/erupção cutânea
-    3. Fornece orientação inicial (não diagnóstico!)
+    1. Ouve descriçêo de sintomas
+    2. Vê foto de ferimento/erupçêo cutânea
+    3. Fornece orientaçêo inicial (nêo diagnóstico!)
     """
 
     def __init__(self):
@@ -290,10 +290,10 @@ class MedicalAssistant:
             model="claude-opus-4-20250514",
             max_tokens=2000,
             system="""Você é um assistente médico. Baseado em sintomas
-            verbais e imagem visual, forneça orientação inicial.
+            verbais e imagem visual, forneça orientaçêo inicial.
 
             IMPORTANTE:
-            - Não faça diagnósticos definitivos
+            - Nêo faça diagnósticos definitivos
             - Sempre sugira consultar profissional
             - Identifique sinais de urgência
             """,
@@ -314,7 +314,7 @@ class MedicalAssistant:
                     },
                     {
                         "type": "text",
-                        "text": "Qual a orientação inicial?"
+                        "text": "Qual a orientaçêo inicial?"
                     }
                 ]
             }]
@@ -376,7 +376,7 @@ class InteractiveTutor:
 
         explanation = response.content[0].text
 
-        # Explicação em voz
+        # Explicaçêo em voz
         self.speak(explanation)
 
         return explanation
@@ -387,11 +387,11 @@ class InteractiveTutor:
 ### 1. **Assistente de Cozinha**
 
 **Cenário:**
-- Usuário está cozinhando (mãos sujas/ocupadas)
+- Usuário está cozinhando (mêos sujas/ocupadas)
 - Pergunta: "Como corto cebola em cubos?"
 - Sistema mostra vídeo E explica verbalmente passo a passo
 
-**Implementação:**
+**Implementaçêo:**
 ```python
 class CookingAssistant:
     def help_cook(self, voice_question, current_ingredient_photo=None):
@@ -408,16 +408,16 @@ class CookingAssistant:
 - Pergunta: "O que é isso?"
 - Sistema identifica visualmente E narra história
 
-**Diferencial:** Combina visão (identifica monumento) + conhecimento (Claude) + narrativa (TTS)
+**Diferencial:** Combina visêo (identifica monumento) + conhecimento (Claude) + narrativa (TTS)
 
 ### 3. **Suporte Técnico Visual**
 
 **Cenário:**
 - Cliente liga com problema técnico
 - Envia foto da tela de erro
-- Atendente (IA) VÊ o erro E explica solução verbalmente
+- Atendente (IA) VÊ o erro E explica soluçêo verbalmente
 
-**Vantagem:** Reduz fricção ("clique no botão azul" → IA vê onde está)
+**Vantagem:** Reduz fricçêo ("clique no botêo azul" → IA vê onde está)
 
 ### 4. **Personal Trainer Virtual**
 
@@ -427,7 +427,7 @@ class CookingAssistant:
 - IA corrige em tempo real via voz: "Abaixe mais o quadril"
 
 **Componentes:**
-- Visão: Análise de postura
+- Visêo: Análise de postura
 - Voz: Feedback imediato
 - Conhecimento: Biomecânica correta
 
@@ -441,14 +441,14 @@ class CookingAssistant:
 
 ## Dicas Práticas
 
-### 1. **Otimização de Latência**
+### 1. **Otimizaçêo de Latência**
 
 **Problema:** Voice AI precisa ser rápido ou fica artificial.
 
 **Soluções:**
 
 ```python
-# A) Streaming de áudio (não espera áudio completo)
+# A) Streaming de áudio (nêo espera áudio completo)
 async def stream_transcription(audio_stream):
     async for chunk in audio_stream:
         partial_text = await stt.transcribe_chunk(chunk)
@@ -456,7 +456,7 @@ async def stream_transcription(audio_stream):
 
 # B) Respostas em chunks
 def stream_response(text):
-    # Não espera Claude terminar toda resposta para começar TTS
+    # Nêo espera Claude terminar toda resposta para começar TTS
     async for chunk in claude.stream(prompt):
         tts.speak_async(chunk)  # Fala enquanto Claude ainda pensa
 ```
@@ -468,7 +468,7 @@ def stream_response(text):
 
 **Total ideal:** < 3s do fim da fala do usuário até início da resposta
 
-### 2. **Gestão de Interrupções**
+### 2. **Gestêo de Interrupções**
 
 ```python
 class InterruptibleAssistant:
@@ -495,7 +495,7 @@ class InterruptibleAssistant:
             self.stop_speaking = True  # Para de falar
 ```
 
-### 3. **Detecção de Intenção de Fala**
+### 3. **Detecçêo de Intençêo de Fala**
 
 ```python
 # VAD - Voice Activity Detection
@@ -531,7 +531,7 @@ class ContextualVoiceAgent:
 ### 5. **Síntese de Voz Expressiva**
 
 ```python
-# ElevenLabs permite controlar emoção
+# ElevenLabs permite controlar emoçêo
 from elevenlabs import generate, Voice, VoiceSettings
 
 def speak_with_emotion(text, emotion="neutral"):
@@ -541,7 +541,7 @@ def speak_with_emotion(text, emotion="neutral"):
     )
 
     if emotion == "excited":
-        settings.stability = 0.3  # Mais variação
+        settings.stability = 0.3  # Mais variaçêo
 
     audio = generate(
         text=text,
@@ -559,7 +559,7 @@ def speak_with_emotion(text, emotion="neutral"):
 transcription = whisper.transcribe(audio)  # "Cachorro latindo" → comando?
 ```
 
-### ✅ Solução: Pre-processamento de Áudio
+### ✅ Soluçêo: Pre-processamento de Áudio
 
 ```python
 import noisereduce as nr
@@ -590,7 +590,7 @@ transcription = whisper.transcribe(clean)
 # Usuário perde interesse esperando TTS terminar
 ```
 
-### ✅ Solução: Prompts para Concisão
+### ✅ Soluçêo: Prompts para Concisêo
 
 ```python
 system_prompt = """Você é assistente de VOZ.
@@ -610,15 +610,15 @@ def make_voice_friendly(text):
     return text
 ```
 
-### ❌ Erro 3: Não Validar Imagens
+### ❌ Erro 3: Nêo Validar Imagens
 
 **Problema:**
 ```python
 # Usuário envia imagem borrada/escura
-# Claude não consegue analisar mas tenta
+# Claude nêo consegue analisar mas tenta
 ```
 
-### ✅ Solução: Validação de Qualidade
+### ✅ Soluçêo: Validaçêo de Qualidade
 
 ```python
 from PIL import Image
@@ -627,7 +627,7 @@ import numpy as np
 def validate_image(image_path):
     img = Image.open(image_path)
 
-    # Check 1: Resolução mínima
+    # Check 1: Resoluçêo mínima
     if img.size[0] < 200 or img.size[1] < 200:
         return False, "Imagem muito pequena. Tire foto mais próxima."
 
@@ -636,7 +636,7 @@ def validate_image(image_path):
     brightness = np.mean(img_array)
 
     if brightness < 30:
-        return False, "Imagem muito escura. Aumente iluminação."
+        return False, "Imagem muito escura. Aumente iluminaçêo."
 
     # Check 3: Blur detection
     variance = cv2.Laplacian(img_array, cv2.CV_64F).var()
@@ -656,10 +656,10 @@ if not valid:
 
 **Problema:**
 ```python
-# 10s entre pergunta e resposta → frustração
+# 10s entre pergunta e resposta → frustraçêo
 ```
 
-### ✅ Solução: Pipeline Assíncrono
+### ✅ Soluçêo: Pipeline Assíncrono
 
 ```python
 import asyncio
@@ -695,7 +695,7 @@ async def low_latency_assistant(audio_input):
 - [Google Cloud TTS](https://cloud.google.com/text-to-speech)
 
 **Multimodal:**
-- [Claude Vision](https://docs.anthropic.com/claude/docs/vision) - Visão + raciocínio
+- [Claude Vision](https://docs.anthropic.com/claude/docs/vision) - Visêo + raciocínio
 - [GPT-4 Vision](https://platform.openai.com/docs/guides/vision)
 
 ### Tutoriais e Exemplos

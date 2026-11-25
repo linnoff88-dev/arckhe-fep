@@ -1,10 +1,10 @@
-# Contextualização Efetiva
+# Contextualizaçêo Efetiva
 
-## O que é Contextualização?
+## O que é Contextualizaçêo?
 
-**Contextualizar** é fornecer informações de background que orientam a resposta do modelo na direção certa.
+**Contextualizar** é fornecer informações de background que orientam a resposta do modelo na direçêo certa.
 
-Pense assim: LLMs são extremamente capazes, mas não sabem **quem você é**, **onde você está**, **o que você já tentou**, ou **o que você realmente precisa** - a menos que você conte.
+Pense assim: LLMs sêo extremamente capazes, mas nêo sabem **quem você é**, **onde você está**, **o que você já tentou**, ou **o que você realmente precisa** - a menos que você conte.
 
 ---
 
@@ -16,19 +16,19 @@ Pense assim: LLMs são extremamente capazes, mas não sabem **quem você é**, *
 Explique o que é deploy.
 ```
 
-**Possível resposta:** Explicação genérica misturando deploy de apps, infraestrutura, DevOps, CI/CD...
+**Possível resposta:** Explicaçêo genérica misturando deploy de apps, infraestrutura, DevOps, CI/CD...
 
 ---
 
 ### Exemplo com Contexto
 
 ```
-Contexto: Sou iniciante em programação, acabei de fazer meu primeiro site em HTML/CSS e quero colocá-lo online.
+Contexto: Sou iniciante em programaçêo, acabei de fazer meu primeiro site em HTML/CSS e quero colocá-lo online.
 
 Explique o que é deploy.
 ```
 
-**Resposta agora:** Explicação focada em hospedagem básica (Netlify, GitHub Pages), linguagem simples, passos práticos.
+**Resposta agora:** Explicaçêo focada em hospedagem básica (Netlify, GitHub Pages), linguagem simples, passos práticos.
 
 ---
 
@@ -73,20 +73,20 @@ Público: CEO sem background técnico
 
 Explique o que é inteligência artificial.
 ```
-→ "IA é tecnologia que automatiza decisões complexas e reconhecimento de padrões, permitindo redução de custos operacionais e novos modelos de receita..."
+→ "IA é tecnologia que automatiza decisões complexas e reconhecimento de padrões, permitindo reduçêo de custos operacionais e novos modelos de receita..."
 
 ---
 
-### 2. Contexto de Situação
+### 2. Contexto de Situaçêo
 
 **Qual a circunstância ou cenário atual?**
 
 ```
-Situação: Estou em entrevista de emprego para vaga de engenheiro
+Situaçêo: Estou em entrevista de emprego para vaga de engenheiro
 
 vs.
 
-Situação: Estou debugando código em produção que está falhando
+Situaçêo: Estou debugando código em produçêo que está falhando
 ```
 
 **Impacto:**
@@ -100,19 +100,19 @@ Situação: Estou debugando código em produção que está falhando
 
 **Entrevista:**
 ```
-Situação: Estou em entrevista técnica, me perguntaram "Qual seu maior defeito?"
+Situaçêo: Estou em entrevista técnica, me perguntaram "Qual seu maior defeito?"
 
 Como devo responder?
 ```
-→ Resposta estratégica sobre growth mindset, vulnerabilidade calculada, exemplo de superação
+→ Resposta estratégica sobre growth mindset, vulnerabilidade calculada, exemplo de superaçêo
 
-**Produção falhando:**
+**Produçêo falhando:**
 ```
-Situação: API em produção retornando 500, afetando 10k usuários agora
+Situaçêo: API em produçêo retornando 500, afetando 10k usuários agora
 
 Como debugar rapidamente?
 ```
-→ Checklist de troubleshooting urgente: logs, rollback, monitoramento, comunicação
+→ Checklist de troubleshooting urgente: logs, rollback, monitoramento, comunicaçêo
 
 ---
 
@@ -125,13 +125,13 @@ Objetivo: Aprender o conceito para prova
 
 vs.
 
-Objetivo: Implementar em produção amanhã
+Objetivo: Implementar em produçêo amanhê
 ```
 
 **Impacto:**
 - Muda profundidade (teoria vs. prático)
 - Muda foco (conceitos vs. código)
-- Muda entregável (explicação vs. tutorial)
+- Muda entregável (explicaçêo vs. tutorial)
 
 ---
 
@@ -139,11 +139,11 @@ Objetivo: Implementar em produção amanhã
 
 **Para prova:**
 ```
-Objetivo: Preciso explicar REST APIs em prova de faculdade amanhã
+Objetivo: Preciso explicar REST APIs em prova de faculdade amanhê
 
 Explique REST APIs.
 ```
-→ Definição acadêmica, princípios (stateless, client-server, etc.), exemplos teóricos
+→ Definiçêo acadêmica, princípios (stateless, client-server, etc.), exemplos teóricos
 
 **Para implementar:**
 ```
@@ -162,7 +162,7 @@ Explique REST APIs.
 ```
 Restrições:
 - Precisa rodar em servidor antigo (Python 2.7)
-- Não posso instalar bibliotecas novas
+- Nêo posso instalar bibliotecas novas
 - Máximo 50 linhas de código
 ```
 
@@ -177,30 +177,30 @@ Restrições:
 
 ```
 Contexto de restrições:
-- Backend já existe em PHP, não podemos mudar
+- Backend já existe em PHP, nêo podemos mudar
 - Orçamento máximo: R$ 500/mês
 - Precisa funcionar em IE11 (legado corporativo)
 
-Sugira solução de autenticação para novo produto SaaS.
+Sugira soluçêo de autenticaçêo para novo produto SaaS.
 ```
 
-→ Solução considera tecnologias compatíveis com PHP, serviços acessíveis, polyfills para IE11
+→ Soluçêo considera tecnologias compatíveis com PHP, serviços acessíveis, polyfills para IE11
 
 ---
 
-## Template Universal de Contextualização
+## Template Universal de Contextualizaçêo
 
 Use este template para qualquer pergunta:
 
 ```
 CONTEXTO:
 - Público: [Quem vai usar/ler]
-- Situação: [Cenário atual]
+- Situaçêo: [Cenário atual]
 - Objetivo: [O que você quer alcançar]
 - Restrições: [Limitações, se houver]
 
 PEDIDO:
-[Sua solicitação específica]
+[Sua solicitaçêo específica]
 ```
 
 ---
@@ -211,13 +211,13 @@ PEDIDO:
 ```
 Como melhorar performance do meu app?
 ```
-→ Resposta genérica sobre cache, otimização de queries, CDN, etc.
+→ Resposta genérica sobre cache, otimizaçêo de queries, CDN, etc.
 
 **Com contexto:**
 ```
 CONTEXTO:
 - Público: Eu (desenvolvedor fullstack junior)
-- Situação: App React + Node.js com 500 usuários diários, carregamento de dashboard lento (5-8 segundos)
+- Situaçêo: App React + Node.js com 500 usuários diários, carregamento de dashboard lento (5-8 segundos)
 - Objetivo: Reduzir tempo de carregamento para menos de 2 segundos até fim do mês
 - Restrições: Sem orçamento para infraestrutura nova, posso dedicar 2 dias ao fix
 
@@ -227,9 +227,9 @@ Como melhorar performance do dashboard?
 
 → Resposta focada, priorizada, acionável:
 1. Identifique queries N+1 (provável culpado - rápido de fix)
-2. Implemente paginação no backend (1 dia de trabalho)
+2. Implemente paginaçêo no backend (1 dia de trabalho)
 3. Lazy load de componentes React (meio dia)
-4. Medição antes/depois com ferramentas gratuitas
+4. Mediçêo antes/depois com ferramentas gratuitas
 
 ---
 
@@ -267,7 +267,7 @@ Como ler e processar este arquivo?
 ### ❌ Excessivo
 
 ```
-Contexto: Sou desenvolvedor há 3 anos, trabalho em startup de fintech com 20 funcionários em São Paulo, uso MacBook Pro M1 com 16GB RAM, trabalho remoto às terças e quintas, meu time tem 2 pessoas, usamos Jira e Slack, meu café favorito é expresso, acordei às 7h hoje, tomei café da manhã às 7:30...
+Contexto: Sou desenvolvedor há 3 anos, trabalho em startup de fintech com 20 funcionários em Sêo Paulo, uso MacBook Pro M1 com 16GB RAM, trabalho remoto às terças e quintas, meu time tem 2 pessoas, usamos Jira e Slack, meu café favorito é expresso, acordei às 7h hoje, tomei café da manhê às 7:30...
 
 Como ler arquivo CSV em Python?
 ```
@@ -277,7 +277,7 @@ Como ler arquivo CSV em Python?
 
 ## Quando Contexto é CRÍTICO
 
-Contexto não é sempre necessário. Priorize quando:
+Contexto nêo é sempre necessário. Priorize quando:
 
 ### 1. ✅ Tarefa Ambígua
 
@@ -300,13 +300,13 @@ Contexto não é sempre necessário. Priorize quando:
 ### 3. ✅ Expertise Específica Necessária
 
 ```
-"Como tratar erro de autenticação"
+"Como tratar erro de autenticaçêo"
 ```
 → Web app? Mobile? API? Que tipo de auth? Que erro exato?
 
 ---
 
-### 4. ✅ Decisão Entre Alternativas
+### 4. ✅ Decisêo Entre Alternativas
 
 ```
 "Devo usar PostgreSQL ou MongoDB?"
@@ -332,15 +332,15 @@ Escreva email para cliente sobre atraso.
 ```
 Contexto:
 - Cliente: Empresa Fortune 500, contrato de $100k/ano
-- Situação: Atrasamos entrega 2 semanas (prometi sexta, será próxima quinta)
+- Situaçêo: Atrasamos entrega 2 semanas (prometi sexta, será próxima quinta)
 - Relacionamento: Segundo atraso em 6 meses (relacionamento já tenso)
 - Objetivo: Manter contrato, rebuild trust
-- Tom: Profissional, assume responsabilidade, propõe compensação
+- Tom: Profissional, assume responsabilidade, propõe compensaçêo
 
 Escreva email explicando atraso.
 ```
 
-**Resultado:** Email profissional, acknowledgment claro, propõe compensação concreta (desconto, entrega de feature adicional), plano de ação com milestones, tom de accountability
+**Resultado:** Email profissional, acknowledgment claro, propõe compensaçêo concreta (desconto, entrega de feature adicional), plano de açêo com milestones, tom de accountability
 
 ---
 
@@ -351,7 +351,7 @@ Escreva email explicando atraso.
 Código dá erro "null pointer exception", como resolver?
 ```
 
-**Resultado:** Explicação genérica sobre null pointer, sugestões vagas
+**Resultado:** Explicaçêo genérica sobre null pointer, sugestões vagas
 
 ---
 
@@ -361,23 +361,23 @@ Contexto:
 - Linguagem: Java 11
 - Framework: Spring Boot
 - Erro: NullPointerException em UserService.java linha 47
-- Cenário: Ocorre apenas quando usuário não tem email cadastrado
+- Cenário: Ocorre apenas quando usuário nêo tem email cadastrado
 - Código linha 47: `user.getEmail().toLowerCase()`
-- Tentei: Já validei que user não é null, mas user.getEmail() pode retornar null
+- Tentei: Já validei que user nêo é null, mas user.getEmail() pode retornar null
 
 Como fix com null safety?
 ```
 
-**Resultado:** Solução específica com Optional<>, exemplo de código, explica padrão Java moderno, sugere validação no DTO
+**Resultado:** Soluçêo específica com Optional<>, exemplo de código, explica padrêo Java moderno, sugere validaçêo no DTO
 
 ---
 
-## ✅ Checklist de Contextualização
+## ✅ Checklist de Contextualizaçêo
 
 Antes de enviar prompt importante, verifique:
 
 - [ ] **Especifiquei quem é o público-alvo?**
-- [ ] **Expliquei a situação/cenário atual?**
+- [ ] **Expliquei a situaçêo/cenário atual?**
 - [ ] **Deixei claro qual meu objetivo?**
 - [ ] **Mencionei restrições/limitações relevantes?**
 - [ ] **Forneci detalhes técnicos quando necessário?**
@@ -392,7 +392,7 @@ Antes de enviar prompt importante, verifique:
 
 Pegue este prompt vago:
 ```
-Como aprender programação?
+Como aprender programaçêo?
 ```
 
 Adicione contexto considerando:
@@ -434,7 +434,7 @@ CONTEXTO TÉCNICO:
 - Tentei: [soluções que já testei]
 
 PROBLEMA:
-[Descrição específica]
+[Descriçêo específica]
 
 OBJETIVO:
 [Resultado desejado]
@@ -448,16 +448,16 @@ Salve como template reutilizável.
 
 ### Dica 1: Contexto Incremental
 
-Não precisa fornecer TUDO de uma vez. Comece mínimo, adicione se necessário:
+Nêo precisa fornecer TUDO de uma vez. Comece mínimo, adicione se necessário:
 
 ```
-Iteração 1: "Como fazer autenticação em app web?"
+Iteraçêo 1: "Como fazer autenticaçêo em app web?"
 Modelo: [Resposta genérica OAuth, JWT, etc.]
 
-Iteração 2: "Contexto: App React + Node.js, preciso autenticação simples para MVP, sem OAuth. Como fazer?"
-Modelo: [Resposta focada em JWT com implementação básica]
+Iteraçêo 2: "Contexto: App React + Node.js, preciso autenticaçêo simples para MVP, sem OAuth. Como fazer?"
+Modelo: [Resposta focada em JWT com implementaçêo básica]
 
-Iteração 3: "Como armazenar JWT no client de forma segura?"
+Iteraçêo 3: "Como armazenar JWT no client de forma segura?"
 Modelo: [Resposta específica sobre httpOnly cookies vs localStorage]
 ```
 
@@ -491,31 +491,31 @@ How to implement responsive navigation menu?
 
 ---
 
-### Dica 3: Contexto Negativo (O que NÃO fazer)
+### Dica 3: Contexto Negativo (O que NêO fazer)
 
-Às vezes é útil especificar o que você **não** quer:
+Às vezes é útil especificar o que você **nêo** quer:
 
 ```
-Contexto: Iniciante absoluto em programação
+Contexto: Iniciante absoluto em programaçêo
 
 Explique funções em JavaScript.
 
-NÃO mencione:
+NêO mencione:
 - Closures ou scope avançado
-- Arrow functions (ainda não aprendi)
-- Conceitos de programação funcional
-- Jargão técnico sem explicação
+- Arrow functions (ainda nêo aprendi)
+- Conceitos de programaçêo funcional
+- Jargêo técnico sem explicaçêo
 ```
 
 ---
 
 ## 🎓 Resumo
 
-**Contextualização em 3 Passos:**
+**Contextualizaçêo em 3 Passos:**
 
-1. **Identifique o GAP**: O que o modelo não sabe sobre você/situação?
-2. **Forneça o MÍNIMO necessário**: Público + Situação + Objetivo (+ Restrições se relevante)
-3. **Teste e Refine**: Se resposta não é ideal, adicione contexto missing
+1. **Identifique o GAP**: O que o modelo nêo sabe sobre você/situaçêo?
+2. **Forneça o MÍNIMO necessário**: Público + Situaçêo + Objetivo (+ Restrições se relevante)
+3. **Teste e Refine**: Se resposta nêo é ideal, adicione contexto missing
 
 **Regra de Ouro:**
 > "Quanto mais específico o contexto, mais útil a resposta."

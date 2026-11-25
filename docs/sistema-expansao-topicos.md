@@ -1,7 +1,7 @@
-# 📚 Documentação: Sistema de Expansão de Tópicos
+# 📚 Documentaçêo: Sistema de Expansêo de Tópicos
 
 ## 📋 Índice
-1. [Visão Geral](#visão-geral)
+1. [Visêo Geral](#visêo-geral)
 2. [Arquitetura](#arquitetura)
 3. [Estrutura HTML](#estrutura-html)
 4. [JavaScript](#javascript)
@@ -12,12 +12,12 @@
 
 ---
 
-## 🎯 Visão Geral
+## 🎯 Visêo Geral
 
-O sistema de expansão de tópicos permite que os usuários cliquem em um título/botão para revelar conteúdo adicional oculto. É uma solução leve, acessível e sem dependências externas.
+O sistema de expansêo de tópicos permite que os usuários cliquem em um título/botêo para revelar conteúdo adicional oculto. É uma soluçêo leve, acessível e sem dependências externas.
 
 **Características:**
-- ✅ Implementação vanilla (HTML + CSS + JS puro)
+- ✅ Implementaçêo vanilla (HTML + CSS + JS puro)
 - ✅ Comportamento accordion (fecha outros ao abrir um)
 - ✅ Animações suaves com Tailwind
 - ✅ Responsivo e acessível
@@ -43,10 +43,10 @@ O sistema de expansão de tópicos permite que os usuários cliquem em um títul
 └─────────────────────────────────────┘
 ```
 
-### Fluxo de Interação
+### Fluxo de Interaçêo
 
 ```
-1. Usuário clica no botão
+1. Usuário clica no botêo
       ↓
 2. JavaScript detecta o clique
       ↓
@@ -67,7 +67,7 @@ O sistema de expansão de tópicos permite que os usuários cliquem em um títul
 
 ```html
 <li class="topic-item" data-topic="identificador-unico">
-    <!-- Botão Clicável -->
+    <!-- Botêo Clicável -->
     <button class="topic-button w-full text-left hover:text-blue-600 transition-colors">
         <span class="mr-2">📋</span> Título do Tópico
     </button>
@@ -75,16 +75,16 @@ O sistema de expansão de tópicos permite que os usuários cliquem em um títul
     <!-- Conteúdo Expansível (inicialmente oculto) -->
     <div class="topic-explanation hidden ml-6 mt-2 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
         <p class="text-sm">
-            <strong>O que é:</strong> Descrição breve do conceito.
+            <strong>O que é:</strong> Descriçêo breve do conceito.
         </p>
         <p class="text-sm mt-2">
             <strong>Por que usar:</strong> Benefícios e casos de uso.
         </p>
         <p class="text-sm mt-2">
-            <strong>Exemplo:</strong> Exemplo prático de aplicação.
+            <strong>Exemplo:</strong> Exemplo prático de aplicaçêo.
         </p>
 
-        <!-- Botões de Ação (Opcional) -->
+        <!-- Botões de Açêo (Opcional) -->
         <div class="mt-3 grid grid-cols-2 gap-2">
             <button class="ver-detalhes-btn px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-colors">
                 📖 Ver Modal
@@ -102,7 +102,7 @@ O sistema de expansão de tópicos permite que os usuários cliquem em um títul
 | Classe | Propósito |
 |--------|-----------|
 | `topic-item` | Container principal do tópico |
-| `topic-button` | Botão clicável que expande/contrai |
+| `topic-button` | Botêo clicável que expande/contrai |
 | `topic-explanation` | Conteúdo que será expandido |
 | `hidden` | Classe Tailwind que oculta o elemento (`display: none`) |
 
@@ -116,7 +116,7 @@ O sistema de expansão de tópicos permite que os usuários cliquem em um títul
 
 ### Código Principal
 
-**Localização:** `script.js` linhas 257-278
+**Localizaçêo:** `script.js` linhas 257-278
 
 ```javascript
 // Toggle topic explanations
@@ -128,7 +128,7 @@ document.addEventListener('click', function(e) {
         const explanation = topicItem.querySelector('.topic-explanation');
 
         if (explanation) {
-            // Toggle (mostra/esconde) a explicação
+            // Toggle (mostra/esconde) a explicaçêo
             explanation.classList.toggle('hidden');
 
             // COMPORTAMENTO ACCORDION: Fecha outras explicações abertas
@@ -148,8 +148,8 @@ document.addEventListener('click', function(e) {
 ### Como Funciona
 
 1. **Event Delegation**: Um único listener no `document` captura todos os cliques
-2. **`e.target.closest('.topic-button')`**: Verifica se o clique foi em um botão de tópico
-3. **Navegação DOM**: Sobe para `.topic-item`, depois encontra `.topic-explanation`
+2. **`e.target.closest('.topic-button')`**: Verifica se o clique foi em um botêo de tópico
+3. **Navegaçêo DOM**: Sobe para `.topic-item`, depois encontra `.topic-explanation`
 4. **Toggle**: Adiciona/remove classe `hidden`
 5. **Accordion**: Fecha outros tópicos abertos no mesmo módulo
 
@@ -157,7 +157,7 @@ document.addEventListener('click', function(e) {
 
 - ✅ **Performance**: Um único event listener para todos os botões
 - ✅ **Dinâmico**: Funciona com elementos adicionados depois do carregamento
-- ✅ **Simples**: Não requer bibliotecas externas
+- ✅ **Simples**: Nêo requer bibliotecas externas
 - ✅ **Manutenível**: Código limpo e fácil de entender
 
 ---
@@ -174,7 +174,7 @@ document.addEventListener('click', function(e) {
 
 **Classes Tailwind:**
 - `hidden` - Oculta o elemento
-- `ml-6` - Margem esquerda (indentação)
+- `ml-6` - Margem esquerda (indentaçêo)
 - `mt-2` - Margem superior
 - `p-3` - Padding interno
 - `bg-blue-50` - Fundo azul claro
@@ -196,7 +196,7 @@ document.addEventListener('click', function(e) {
     list-style: none;
 }
 
-/* Botão do tópico */
+/* Botêo do tópico */
 .topic-button {
     width: 100%;
     text-align: left;
@@ -271,7 +271,7 @@ Crie uma lista com a estrutura de tópicos:
             📋 Primeiro Tópico
         </button>
         <div class="topic-explanation hidden">
-            <p><strong>Descrição:</strong> Explicação do primeiro tópico.</p>
+            <p><strong>Descriçêo:</strong> Explicaçêo do primeiro tópico.</p>
         </div>
     </li>
 
@@ -280,7 +280,7 @@ Crie uma lista com a estrutura de tópicos:
             🔗 Segundo Tópico
         </button>
         <div class="topic-explanation hidden">
-            <p><strong>Descrição:</strong> Explicação do segundo tópico.</p>
+            <p><strong>Descriçêo:</strong> Explicaçêo do segundo tópico.</p>
         </div>
     </li>
 </ul>
@@ -368,7 +368,7 @@ Abra o arquivo HTML no navegador e clique nos botões para verificar se funciona
                 ❓ O que é JavaScript?
             </button>
             <div class="topic-explanation hidden">
-                <p>JavaScript é uma linguagem de programação usada para criar páginas web interativas.</p>
+                <p>JavaScript é uma linguagem de programaçêo usada para criar páginas web interativas.</p>
             </div>
         </li>
 
@@ -603,7 +603,7 @@ document.addEventListener('click', function(e) {
 
 ## 📚 Referências
 
-- **Localização no Projeto:**
+- **Localizaçêo no Projeto:**
   - HTML: `nivel-tecnico.html` (linhas 151-290)
   - JavaScript: `script.js` (linhas 257-278)
 
@@ -621,6 +621,6 @@ Este sistema é parte do projeto FEP (Engenharia de Prompt) e pode ser reutiliza
 
 ---
 
-**Última atualização:** 2025-11-04
-**Versão:** 1.0
+**Última atualizaçêo:** 2025-11-04
+**Versêo:** 1.0
 **Autor:** FEP Team

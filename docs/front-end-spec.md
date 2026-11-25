@@ -142,7 +142,7 @@ graph TD
 ```
 
 #### Edge Cases & Error Handling:
-- User unsure of level → "Não sabe por onde começar?" help section
+- User unsure of level → "Nêo sabe por onde começar?" help section
 - User wants to skip ahead → Warning about prerequisites but allow access
 - Broken content links → Graceful 404 with navigation back
 
@@ -249,7 +249,7 @@ graph TD
 - **Course Stats:**
   - "8 Módulos Completos"
   - "Exercícios Práticos"
-  - "Certificados de Conclusão"
+  - "Certificados de Conclusêo"
   - "100% Gratuito e Open Source"
 
 - **Footer:**

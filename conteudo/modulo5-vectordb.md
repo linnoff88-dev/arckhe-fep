@@ -2,14 +2,14 @@
 
 ## O Que É
 
-Vector Databases são bancos de dados otimizados para armazenar, indexar e buscar embeddings vetoriais de alta dimensão (tipicamente 768-1536 dimensões). Diferente de databases relacionais que fazem buscas exatas, vector databases performam similarity search - encontrando vetores "semanticamente próximos" ao vetor de consulta.
+Vector Databases sêo bancos de dados otimizados para armazenar, indexar e buscar embeddings vetoriais de alta dimensêo (tipicamente 768-1536 dimensões). Diferente de databases relacionais que fazem buscas exatas, vector databases performam similarity search - encontrando vetores "semanticamente próximos" ao vetor de consulta.
 
-São componentes fundamentais em arquiteturas RAG, sistemas de recomendação, e qualquer aplicação que precise encontrar informação similar por significado em vez de matches exatos de palavras.
+Sêo componentes fundamentais em arquiteturas RAG, sistemas de recomendaçêo, e qualquer aplicaçêo que precise encontrar informaçêo similar por significado em vez de matches exatos de palavras.
 
 ## Por Que Usar
 
 **Benefícios:**
-- **Semantic Search**: Busca por significado, não apenas keywords
+- **Semantic Search**: Busca por significado, nêo apenas keywords
 - **Escalabilidade**: Bilhões de vetores com latência baixa (< 100ms)
 - **Flexibilidade**: Embeddings de texto, imagem, áudio simultaneamente
 - **Metadata Filtering**: Combine similarity search com filtros tradicionais
@@ -17,10 +17,10 @@ São componentes fundamentais em arquiteturas RAG, sistemas de recomendação, e
 
 **Quando usar:**
 - RAG (Retrieval-Augmented Generation)
-- Semantic search em documentação
-- Sistemas de recomendação
-- Detecção de similaridade/duplicatas
-- Classificação zero-shot
+- Semantic search em documentaçêo
+- Sistemas de recomendaçêo
+- Detecçêo de similaridade/duplicatas
+- Classificaçêo zero-shot
 
 ## Como Funciona
 
@@ -294,7 +294,7 @@ results = index.query(
 1. **Escolha Dimensionalidade Certa**:
    - OpenAI Ada-002: 1536 dims
    - Sentence Transformers: 384-768 dims
-   - Maior não é sempre melhor (custo/performance)
+   - Maior nêo é sempre melhor (custo/performance)
 
 2. **Batch Operations**: Insert/update em batches de 100-1000
    ```python
@@ -318,13 +318,13 @@ results = index.query(
 # Tentando inserir vetor com 768 dims → ERRO
 ```
 
-### ✅ Solução
+### ✅ Soluçêo
 Sempre use mesmo embedding model para indexing e query.
 
-### ❌ Erro 2: Não Usar Metadata
+### ❌ Erro 2: Nêo Usar Metadata
 Perder contexto valioso.
 
-### ✅ Solução
+### ✅ Soluçêo
 Store tudo que pode ser útil depois:
 ```python
 metadata = {
@@ -339,7 +339,7 @@ metadata = {
 ### ❌ Erro 3: Ignorar Performance Tuning
 Aceitar configurações default sem otimizar.
 
-### ✅ Solução
+### ✅ Soluçêo
 Test e ajuste parâmetros de index para seu workload específico.
 
 ## Recursos Adicionais
@@ -352,4 +352,4 @@ Test e ajuste parâmetros de index para seu workload específico.
 
 ---
 
-**Resumo**: Vector Databases são infraestrutura essencial para aplicações modernas de LLM que precisam de semantic search. Escolha baseado em: managed vs self-hosted, escala necessária, orçamento, e features específicas do seu use case.
+**Resumo**: Vector Databases sêo infraestrutura essencial para aplicações modernas de LLM que precisam de semantic search. Escolha baseado em: managed vs self-hosted, escala necessária, orçamento, e features específicas do seu use case.

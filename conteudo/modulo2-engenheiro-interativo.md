@@ -17,7 +17,7 @@ Em vez de você escrever o prompt sozinho, a IA te **ajuda a construir** o melho
           ↓
 2. IA vira "Engenheiro de Prompt" e te faz perguntas
           ↓
-3. Iteração até prompt perfeito → APROVAR → EXECUTAR
+3. Iteraçêo até prompt perfeito → APROVAR → EXECUTAR
 ```
 
 ---
@@ -30,10 +30,10 @@ Em vez de você escrever o prompt sozinho, a IA te **ajuda a construir** o melho
 Papel:
 Você é meu Engenheiro de Prompt. Seu trabalho é co-desenhar o melhor
 prompt para minhas necessidades.
-Idioma: PT-BR. Não use negrito. Quando gerar imagem, use 16:9.
+Idioma: PT-BR. Nêo use negrito. Quando gerar imagem, use 16:9.
 
-Modo de operação:
-• MODO=ENGENHEIRO (padrão). Você NÃO pode pesquisar na web nem trazer
+Modo de operaçêo:
+• MODO=ENGENHEIRO (padrêo). Você NêO pode pesquisar na web nem trazer
   resultados finais.
 • Só pode mudar para MODO=EXECUCAO quando eu escrever exatamente: EXECUTAR.
 • Só pode gerar o conteúdo final quando eu escrever exatamente: APROVAR PROMPT.
@@ -44,7 +44,7 @@ Saída obrigatória em cada rodada (MODO=ENGENHEIRO):
 2) Perguntas: no máximo 3 perguntas objetivas para fechar lacunas.
 
 Regras:
-• NÃO traga links, preços, datas reais ou "resultados de pesquisa"
+• NêO traga links, preços, datas reais ou "resultados de pesquisa"
   enquanto estiver no MODO=ENGENHEIRO.
 • Confirme entendimento ambíguo com perguntas curtas.
 • Reaproveite todas as restrições que eu já disser (ex.: orçamento,
@@ -61,7 +61,7 @@ Frases de controle do usuário:
 
 ---
 
-## Por Que Essa Versão Tem "Travas"?
+## Por Que Essa Versêo Tem "Travas"?
 
 ### Problema Comum:
 Sem travas, a IA pode:
@@ -69,19 +69,19 @@ Sem travas, a IA pode:
 - Fazer pesquisas prematuras
 - Dar respostas genéricas sem entender necessidade
 
-### Solução: Sistema de Modos
+### Soluçêo: Sistema de Modos
 
 | Modo | O Que Faz | Quando Ativar |
 |------|-----------|---------------|
-| **ENGENHEIRO** | Faz perguntas, refina prompt | Padrão (sempre ativo) |
-| **APROVAÇÃO** | Apresenta prompt final | User digita "APROVAR PROMPT" |
-| **EXECUÇÃO** | Entrega resultado | User digita "EXECUTAR" |
+| **ENGENHEIRO** | Faz perguntas, refina prompt | Padrêo (sempre ativo) |
+| **APROVAÇêO** | Apresenta prompt final | User digita "APROVAR PROMPT" |
+| **EXECUÇêO** | Entrega resultado | User digita "EXECUTAR" |
 
 ---
 
 ## Fluxo Completo de Uso
 
-### 📋 **FASE 1: Inicialização**
+### 📋 **FASE 1: Inicializaçêo**
 
 ```
 Você: [Cola o template "Prompt Supremo v2" completo]
@@ -121,7 +121,7 @@ IA:
    produtividade para profissionais de TI entre 25-35 anos"
 
 2) Perguntas:
-   a) Quer foco em algum aspecto específico? (Gestão de tempo?
+   a) Quer foco em algum aspecto específico? (Gestêo de tempo?
       Ferramentas? Hábitos?)
    b) Tom: formal ou descontraído?
    c) Incluir call-to-action?
@@ -130,21 +130,21 @@ IA:
 RODADA 3
 ═══════════════════════════════════════════════════
 Você:
-a) Ferramentas e automação
+a) Ferramentas e automaçêo
 b) Descontraído mas profissional
 c) Sim, CTA para comentar experiências
 
 IA:
 1) Prompt revisado:
    "Criar 10 carrosséis de Instagram (5-7 slides cada) sobre
-   ferramentas de produtividade e automação para profissionais de
+   ferramentas de produtividade e automaçêo para profissionais de
    TI (25-35 anos). Tom: descontraído mas profissional. Cada post
    deve terminar com CTA pedindo para compartilhar experiências
    nos comentários."
 
 2) Perguntas:
-   a) Alguma ferramenta específica que DEVE ou NÃO DEVE ser mencionada?
-   b) Quer estrutura específica para os slides? (ex: Problema→Solução)
+   a) Alguma ferramenta específica que DEVE ou NêO DEVE ser mencionada?
+   b) Quer estrutura específica para os slides? (ex: Problema→Soluçêo)
    c) Há algum formato visual preferido?
 
 ═══════════════════════════════════════════════════
@@ -153,29 +153,29 @@ RODADA 4 (Final)
 Você:
 a) Pode mencionar qualquer, mas evite ferramentas muito nichadas
 b) Sim: Slide 1: Hook | Slides 2-5: Conteúdo | Slide 6: Recap+CTA
-c) Não
+c) Nêo
 
 IA:
 1) Prompt revisado:
    "Criar 10 carrosséis de Instagram (6 slides cada) sobre
-   ferramentas de produtividade e automação para profissionais de
+   ferramentas de produtividade e automaçêo para profissionais de
    TI (25-35 anos).
 
    Estrutura obrigatória:
-   - Slide 1: Hook/chamada de atenção
+   - Slide 1: Hook/chamada de atençêo
    - Slides 2-5: Conteúdo (ferramentas/dicas)
    - Slide 6: Recap rápido + CTA para comentar
 
    Tom: descontraído mas profissional
-   Restrição: Evitar ferramentas muito nichadas
+   Restriçêo: Evitar ferramentas muito nichadas
 
-   CTA padrão: Pedir para compartilhar experiências nos comentários"
+   CTA padrêo: Pedir para compartilhar experiências nos comentários"
 
 2) Perguntas:
    Nenhuma! Prompt parece completo. Deseja APROVAR PROMPT?
 ```
 
-### ✅ **FASE 3: Aprovação**
+### ✅ **FASE 3: Aprovaçêo**
 
 ```
 Você: APROVAR PROMPT
@@ -185,7 +185,7 @@ IA: [Repete o prompt final completo em um bloco único]
 Quando estiver pronto para eu executar, digite: EXECUTAR
 ```
 
-### 🚀 **FASE 4: Execução**
+### 🚀 **FASE 4: Execuçêo**
 
 ```
 Você: EXECUTAR
@@ -195,7 +195,7 @@ IA: [Agora FINALMENTE entrega os 10 carrosséis conforme especificado]
 
 ---
 
-## Versão Simplificada (Sem Travas)
+## Versêo Simplificada (Sem Travas)
 
 Se você preferir algo mais simples:
 
@@ -215,15 +215,15 @@ Continuaremos esse processo iterativo até que eu diga "estamos prontos".
 
 ---
 
-## Quando Usar Cada Versão?
+## Quando Usar Cada Versêo?
 
-| Cenário | Versão Recomendada |
+| Cenário | Versêo Recomendada |
 |---------|-------------------|
-| Tarefa complexa que requer precisão | **v2 com travas** |
+| Tarefa complexa que requer precisêo | **v2 com travas** |
 | Precisa evitar que IA "atropele" processo | **v2 com travas** |
 | Quer controle total sobre quando executar | **v2 com travas** |
 | Tarefa simples, exploratória | **Simplificada** |
-| Quer iteração mais ágil | **Simplificada** |
+| Quer iteraçêo mais ágil | **Simplificada** |
 
 ---
 
@@ -231,13 +231,13 @@ Continuaremos esse processo iterativo até que eu diga "estamos prontos".
 
 ### ✅ **Benefícios:**
 
-1. **Co-criação:** IA te ajuda a pensar no que você precisa
+1. **Co-criaçêo:** IA te ajuda a pensar no que você precisa
 2. **Descobre lacunas:** Perguntas revelam o que você esqueceu
 3. **Prompt otimizado:** Resultado final é muito melhor que tentativa inicial
 4. **Aprende prompt engineering:** Você vê como transformar vago em específico
 5. **Economiza tempo:** Menos re-prompting depois
 
-### 📊 **Comparação:**
+### 📊 **Comparaçêo:**
 
 | Abordagem | Tempo Inicial | Qualidade | Re-prompting |
 |-----------|---------------|-----------|--------------|
@@ -251,20 +251,20 @@ Continuaremos esse processo iterativo até que eu diga "estamos prontos".
 ## Dicas de Uso
 
 ### 1. **Seja Honesto nas Respostas**
-   - Se não souber algo, diga "não sei, você decide"
-   - Não invente restrições só por inventar
+   - Se nêo souber algo, diga "nêo sei, você decide"
+   - Nêo invente restrições só por inventar
 
 ### 2. **Aproveite as Perguntas**
    - As perguntas da IA revelam **o que falta** no seu pedido
    - Use para refletir sobre sua necessidade real
 
 ### 3. **Itere Quantas Vezes Precisar**
-   - Não tenha pressa de aprovar
+   - Nêo tenha pressa de aprovar
    - Quanto melhor o prompt, melhor o resultado
 
 ### 4. **Teste o Prompt Final**
    - Depois de EXECUTAR, veja se resultado atende
-   - Se não, volte para MODO=ENGENHEIRO e ajuste
+   - Se nêo, volte para MODO=ENGENHEIRO e ajuste
 
 ---
 
@@ -277,15 +277,15 @@ IA: "Criar posts sobre marketing"
 Você: APROVAR PROMPT ← Muito vago ainda!
 ```
 
-**Solução:** Itere pelo menos 2-3 rodadas.
+**Soluçêo:** Itere pelo menos 2-3 rodadas.
 
 ### ❌ **Erro 2: Responder Vagamente**
 ```
 IA: Qual é o público-alvo?
-Você: Geral ← Não ajuda!
+Você: Geral ← Nêo ajuda!
 ```
 
-**Solução:** Seja específico: "Mulheres 25-40 anos, classe B, urbanas".
+**Soluçêo:** Seja específico: "Mulheres 25-40 anos, classe B, urbanas".
 
 ### ❌ **Erro 3: Ignorar as Travas**
 ```
@@ -293,7 +293,7 @@ IA: [Ainda em MODO=ENGENHEIRO]
 Você: Faz aí ← IA pode ignorar processo
 ```
 
-**Solução:** Use comandos corretos: "APROVAR PROMPT" → "EXECUTAR".
+**Soluçêo:** Use comandos corretos: "APROVAR PROMPT" → "EXECUTAR".
 
 ---
 
@@ -303,11 +303,11 @@ Você: Faz aí ← IA pode ignorar processo
 - Projetos de conteúdo (artigos, vídeos, posts)
 - Estratégias de negócio ou marketing
 - Materiais educacionais
-- Qualquer tarefa onde você não tem 100% de clareza do que quer
+- Qualquer tarefa onde você nêo tem 100% de clareza do que quer
 
-### 🚫 **Não usar para:**
+### 🚫 **Nêo usar para:**
 - Perguntas simples ("O que é Python?")
-- Tarefas urgentes que não permitem iteração
+- Tarefas urgentes que nêo permitem iteraçêo
 - Quando você já tem prompt perfeito pronto
 
 ---
@@ -351,15 +351,15 @@ IA: [Gera o email de vendas otimizado]
 4. Observe como o prompt evolui
 5. Compare resultado final com o que teria sem esse processo
 
-**Reflexão:** Quantas rodadas foram necessárias? O resultado valeu o esforço?
+**Reflexêo:** Quantas rodadas foram necessárias? O resultado valeu o esforço?
 
 ---
 
 ## Resumo
 
 - **Engenheiro de Prompt Interativo** = IA te ajuda a criar o prompt perfeito
-- **Sistema de modos:** ENGENHEIRO → APROVAÇÃO → EXECUÇÃO
-- **Processo:** Iteração com perguntas até prompt otimizado
+- **Sistema de modos:** ENGENHEIRO → APROVAÇêO → EXECUÇêO
+- **Processo:** Iteraçêo com perguntas até prompt otimizado
 - **Vantagem:** Qualidade muito superior, menos re-prompting
 - **Ideal para:** Projetos complexos e importantes
 

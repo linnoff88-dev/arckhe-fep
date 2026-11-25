@@ -2,9 +2,9 @@
 
 ## O Que É
 
-Error Handling & Recovery em agentes de IA são estratégias e padrões para detectar, diagnosticar e se recuperar graciosamente de falhas durante execução. Em vez de crashar ou retornar outputs inválidos, agentes robustos antecipam problemas, implementam fallbacks e se auto-corrigem quando possível.
+Error Handling & Recovery em agentes de IA sêo estratégias e padrões para detectar, diagnosticar e se recuperar graciosamente de falhas durante execuçêo. Em vez de crashar ou retornar outputs inválidos, agentes robustos antecipam problemas, implementam fallbacks e se auto-corrigem quando possível.
 
-Essencial para sistemas de produção onde confiabilidade importa mais que performance perfeita.
+Essencial para sistemas de produçêo onde confiabilidade importa mais que performance perfeita.
 
 ## Por Que Usar
 
@@ -18,15 +18,15 @@ Essencial para sistemas de produção onde confiabilidade importa mais que perfo
 **Quando usar:**
 - Production systems com SLA
 - Multi-step workflows críticos
-- Tool calling com APIs externas não-confiáveis
-- Long-running tasks que não podem falhar no meio
+- Tool calling com APIs externas nêo-confiáveis
+- Long-running tasks que nêo podem falhar no meio
 - Customer-facing applications
 
 ## Tipos de Erros
 
 ### 1. LLM Errors
 - **Hallucination**: Inventar fatos
-- **Format Errors**: Output não segue formato esperado
+- **Format Errors**: Output nêo segue formato esperado
 - **Refusal**: Modelo se recusa a responder
 - **Timeout**: Response demora demais
 - **Rate Limit**: Too many requests
@@ -38,7 +38,7 @@ Essencial para sistemas de produção onde confiabilidade importa mais que perfo
 - **Resource Not Found**: Tentando acessar dado inexistente
 
 ### 3. Logic Errors
-- **Infinite Loops**: Agent stuck repetindo mesma ação
+- **Infinite Loops**: Agent stuck repetindo mesma açêo
 - **Goal Drift**: Agent perdeu o objetivo original
 - **Circular Dependencies**: Tasks dependem uns dos outros circ
 
@@ -389,4 +389,4 @@ class AgentMonitor:
 
 ---
 
-**Resumo**: Error Handling & Recovery transforma protótipos frágeis em sistemas production-ready. Retry strategies, validation, fallbacks e graceful degradation garantem que agents funcionem de forma confiável mesmo quando coisas dão errado.
+**Resumo**: Error Handling & Recovery transforma protótipos frágeis em sistemas production-ready. Retry strategies, validation, fallbacks e graceful degradation garantem que agents funcionem de forma confiável mesmo quando coisas dêo errado.

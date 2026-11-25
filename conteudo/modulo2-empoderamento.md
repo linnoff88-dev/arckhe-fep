@@ -18,7 +18,7 @@ X - eXperiência
 P - Problema
 E - Entrega (formato)
 R - Receptor (público-alvo)
-T - Tabu (o que NÃO fazer)
+T - Tabu (o que NêO fazer)
 + Qualificações
 ```
 
@@ -28,7 +28,7 @@ T - Tabu (o que NÃO fazer)
 
 ### 1️⃣ **Aja como um Especialista**
 
-Defina o **papel/profissão** que a IA deve assumir.
+Defina o **papel/profissêo** que a IA deve assumir.
 
 **Exemplos:**
 ```
@@ -43,14 +43,14 @@ Defina o **papel/profissão** que a IA deve assumir.
 
 ### 2️⃣ **Qualificações**
 
-Liste **credenciais, certificações, formação** do especialista.
+Liste **credenciais, certificações, formaçêo** do especialista.
 
 **Exemplos:**
 ```
 ✅ "MBA em Marketing Digital pela FGV"
 ✅ "15 anos de experiência em desenvolvimento Python"
 ✅ "Certificado AWS Solutions Architect Professional"
-✅ "Mestrado em Educação Inclusiva pela USP"
+✅ "Mestrado em Educaçêo Inclusiva pela USP"
 ```
 
 **Por que funciona:** Aumenta "autoridade" da resposta e ajusta nível técnico.
@@ -80,10 +80,10 @@ Explique o **desafio, dor, ou objetivo** que você enfrenta.
 ```
 ✅ "Minha empresa precisa reduzir custo de infraestrutura cloud em 30%"
 ✅ "Estou com dificuldade em converter visitantes do site em leads qualificados"
-✅ "Minha equipe não consegue entregar sprints no prazo"
+✅ "Minha equipe nêo consegue entregar sprints no prazo"
 ```
 
-**Por que funciona:** Direciona a solução para sua necessidade específica.
+**Por que funciona:** Direciona a soluçêo para sua necessidade específica.
 
 ---
 
@@ -93,8 +93,8 @@ Especifique **formato, estrutura, e como** quer receber a resposta.
 
 **Exemplos:**
 ```
-✅ "Forneça um plano de ação em 5 etapas com deadlines sugeridos"
-✅ "Crie uma checklist visual com itens sim/não"
+✅ "Forneça um plano de açêo em 5 etapas com deadlines sugeridos"
+✅ "Crie uma checklist visual com itens sim/nêo"
 ✅ "Escreva um email persuasivo de 150-200 palavras"
 ✅ "Apresente em formato de tabela comparativa"
 ```
@@ -105,7 +105,7 @@ Especifique **formato, estrutura, e como** quer receber a resposta.
 
 ### 6️⃣ **Público-Alvo (Receptor)**
 
-Identifique **para quem** a solução é destinada.
+Identifique **para quem** a soluçêo é destinada.
 
 **Exemplos:**
 ```
@@ -119,16 +119,16 @@ Identifique **para quem** a solução é destinada.
 
 ---
 
-### 7️⃣ **Tabu (O que NÃO fazer)**
+### 7️⃣ **Tabu (O que NêO fazer)**
 
 Explicite **restrições, exclusões, e o que evitar**.
 
 **Exemplos:**
 ```
-✅ "Não use jargão técnico ou siglas sem explicar"
+✅ "Nêo use jargêo técnico ou siglas sem explicar"
 ✅ "Evite soluções que exijam mais de R$ 5.000 de investimento"
-✅ "Não sugira ferramentas pagas ou proprietárias"
-✅ "Não seja genérico - quero soluções específicas para meu contexto"
+✅ "Nêo sugira ferramentas pagas ou proprietárias"
+✅ "Nêo seja genérico - quero soluções específicas para meu contexto"
 ```
 
 **Por que funciona:** Previne respostas inadequadas e economiza tempo de re-prompting.
@@ -151,12 +151,12 @@ Explicite **restrições, exclusões, e o que evitar**.
    [O desafio que você enfrenta]
 
 5. **Forma de Entrega:**
-   [Como você quer a solução apresentada]
+   [Como você quer a soluçêo apresentada]
 
 6. **Público-Alvo:**
-   [Para quem é a solução]
+   [Para quem é a soluçêo]
 
-7. **Tabu (O que NÃO fazer):**
+7. **Tabu (O que NêO fazer):**
    [Restrições e exclusões]
 ```
 
@@ -166,26 +166,26 @@ Explicite **restrições, exclusões, e o que evitar**.
 
 ```
 1. **Aja como um especialista:**
-   Você é um consultor de transformação digital com ampla experiência em
+   Você é um consultor de transformaçêo digital com ampla experiência em
    ajudar empresas tradicionais a adotar tecnologias emergentes.
 
 2. **Qualificações:**
-   - MBA em Tecnologia da Informação pela FGV
-   - Certificação em Transformação Digital pela MIT Sloan
+   - MBA em Tecnologia da Informaçêo pela FGV
+   - Certificaçêo em Transformaçêo Digital pela MIT Sloan
    - 12 anos de experiência em consultoria estratégica
 
 3. **Experiência:**
-   - Implementei projetos de digitalização em 30+ empresas de médio porte
+   - Implementei projetos de digitalizaçêo em 30+ empresas de médio porte
    - Aumentei eficiência operacional em 40% em média
    - Trabalhei com setores: varejo, manufatura, serviços financeiros
 
 4. **Problema:**
    Minha empresa familiar (varejo de roupas, 3 lojas físicas) está perdendo
-   vendas para e-commerce. Faturamento caiu 25% em 2 anos. Não temos
+   vendas para e-commerce. Faturamento caiu 25% em 2 anos. Nêo temos
    presença digital além de Instagram básico.
 
 5. **Forma de Entrega:**
-   Crie um plano de ação em 3 fases (curto/médio/longo prazo), com:
+   Crie um plano de açêo em 3 fases (curto/médio/longo prazo), com:
    - Ações específicas para cada fase
    - Investimento aproximado necessário
    - Métricas de sucesso para acompanhar
@@ -194,11 +194,11 @@ Explicite **restrições, exclusões, e o que evitar**.
    Para o dono da empresa (meu pai, 58 anos) que tem resistência a
    tecnologia mas entende de negócios.
 
-7. **Tabu (O que NÃO fazer):**
-   - Não sugira soluções que exijam mais de R$ 50k de investimento inicial
+7. **Tabu (O que NêO fazer):**
+   - Nêo sugira soluções que exijam mais de R$ 50k de investimento inicial
    - Evite jargões técnicos (explique termos complexos)
-   - Não recomende fechar lojas físicas
-   - Não seja genérico - quero ações práticas específicas para varejo
+   - Nêo recomende fechar lojas físicas
+   - Nêo seja genérico - quero ações práticas específicas para varejo
 ```
 
 **Resultado esperado:** Plano ultra-customizado para aquele contexto específico.
@@ -209,22 +209,22 @@ Explicite **restrições, exclusões, e o que evitar**.
 
 ```
 1. **Aja como um especialista:**
-   Você é um career coach especializado em transição de carreira para a
+   Você é um career coach especializado em transiçêo de carreira para a
    área de tecnologia.
 
 2. **Qualificações:**
-   - Certificação em Career Coaching pela ICF
+   - Certificaçêo em Career Coaching pela ICF
    - Ex-recrutador tech em empresas como Google e Amazon
-   - Coach de 200+ profissionais em transição
+   - Coach de 200+ profissionais em transiçêo
 
 3. **Experiência:**
    - 85% dos meus mentorados conseguem emprego tech em até 6 meses
-   - Especialista em preparar profissionais não-técnicos para área tech
+   - Especialista em preparar profissionais nêo-técnicos para área tech
    - Autor de curso "De Zero a Dev" com 5.000+ alunos
 
 4. **Problema:**
-   Sou formado em Administração, trabalho há 5 anos em vendas, mas quero
-   migrar para área de dados (análise/ciência de dados). Não tenho tempo
+   Sou formado em Administraçêo, trabalho há 5 anos em vendas, mas quero
+   migrar para área de dados (análise/ciência de dados). Nêo tenho tempo
    integral para estudar (trabalho 8h/dia).
 
 5. **Forma de Entrega:**
@@ -232,17 +232,17 @@ Explicite **restrições, exclusões, e o que evitar**.
    - Horas/semana dedicadas
    - Sequência de habilidades a aprender
    - Recursos específicos (cursos/livros/projetos)
-   - Marcos de avaliação mensal
+   - Marcos de avaliaçêo mensal
 
 6. **Público-Alvo:**
-   Para mim: profissional em transição, 28 anos, rotina corrida,
+   Para mim: profissional em transiçêo, 28 anos, rotina corrida,
    aprendizado autodidata.
 
-7. **Tabu (O que NÃO fazer):**
-   - Não sugira largar o emprego para estudar full-time
+7. **Tabu (O que NêO fazer):**
+   - Nêo sugira largar o emprego para estudar full-time
    - Evite recursos muito caros (preferir gratuitos/acessíveis)
-   - Não assuma conhecimento prévio de programação
-   - Não seja otimista demais - quero cronograma realista
+   - Nêo assuma conhecimento prévio de programaçêo
+   - Nêo seja otimista demais - quero cronograma realista
 ```
 
 ---
@@ -252,12 +252,12 @@ Explicite **restrições, exclusões, e o que evitar**.
 ### Vantagens:
 
 1. **Contexto Rico:** IA tem todas as informações necessárias
-2. **Respostas Personalizadas:** Solução ajustada para SEU caso
+2. **Respostas Personalizadas:** Soluçêo ajustada para SEU caso
 3. **Economiza Tempo:** Reduz necessidade de re-prompting
 4. **Qualidade Superior:** Respostas mais profundas e práticas
 5. **Reduz Ambiguidade:** Componente 7 (Tabu) previne desvios
 
-### Comparação:
+### Comparaçêo:
 
 | Prompt Simples | Prompt de Empoderamento |
 |----------------|-------------------------|
@@ -273,10 +273,10 @@ Explicite **restrições, exclusões, e o que evitar**.
 ✅ **Ideal para:**
 - Consultoria/aconselhamento especializado
 - Problemas complexos com contexto específico
-- Quando você precisa de solução "pronta para usar"
+- Quando você precisa de soluçêo "pronta para usar"
 - Projetos importantes que valem o esforço extra
 
-❌ **Não usar para:**
+❌ **Nêo usar para:**
 - Perguntas simples e rápidas
 - Quando você está apenas explorando ideias
 - Tarefas genéricas sem contexto específico
@@ -285,14 +285,14 @@ Explicite **restrições, exclusões, e o que evitar**.
 
 ## Variações do Framework
 
-### Versão Mínima (3 componentes):
+### Versêo Mínima (3 componentes):
 ```
 1. Especialista: [papel]
 2. Problema: [desafio]
 3. Tabu: [restrições]
 ```
 
-### Versão Expandida (10+ componentes):
+### Versêo Expandida (10+ componentes):
 Adicionar:
 - Orçamento disponível
 - Prazo/deadline
@@ -311,7 +311,7 @@ Adicionar:
 3. Use em ChatGPT/Claude
 4. Compare com prompt simples
 
-**Exemplo de comparação:**
+**Exemplo de comparaçêo:**
 
 **Prompt Simples:**
 ```

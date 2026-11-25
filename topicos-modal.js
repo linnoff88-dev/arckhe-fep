@@ -6,12 +6,12 @@
     const closeModalBtn = document.getElementById('closeModal');
     const closeModalFooterBtn = document.getElementById('closeModalBtn');
 
-    // Função para abrir o modal e popular com dados do tópico
+    // Funçêo para abrir o modal e popular com dados do tópico
     async function abrirModal(topicoKey) {
         const topico = topicosData[topicoKey];
 
         if (!topico) {
-            console.error('Tópico não encontrado:', topicoKey);
+            console.error('Tópico nêo encontrado:', topicoKey);
             return;
         }
 
@@ -21,7 +21,7 @@
         document.getElementById('modalNivel').textContent = topico.nivel;
         document.getElementById('modalModulo').textContent = topico.modulo;
 
-        // Preencher introdução
+        // Preencher introduçêo
         document.getElementById('modalIntroducao').textContent = topico.introducao;
 
         // Preencher conteúdo completo
@@ -34,7 +34,7 @@
 
             try {
                 const response = await fetch(topico.conteudoArquivo);
-                if (!response.ok) throw new Error('Arquivo não encontrado');
+                if (!response.ok) throw new Error('Arquivo nêo encontrado');
 
                 const markdownText = await response.text();
 
@@ -44,7 +44,7 @@
                 console.error('Erro ao carregar conteúdo:', error);
                 conteudoCompleto.innerHTML = `
                     <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded">
-                        <p class="text-red-800"><strong>Erro:</strong> Não foi possível carregar o conteúdo. ${error.message}</p>
+                        <p class="text-red-800"><strong>Erro:</strong> Nêo foi possível carregar o conteúdo. ${error.message}</p>
                     </div>
                 `;
             }
@@ -73,13 +73,13 @@
         document.body.style.overflow = 'hidden'; // Prevenir scroll da página
     }
 
-    // Função para fechar o modal
+    // Funçêo para fechar o modal
     function fecharModal() {
         modal.classList.add('hidden');
         document.body.style.overflow = ''; // Restaurar scroll
     }
 
-    // Formatação básica de Markdown para HTML
+    // Formataçêo básica de Markdown para HTML
     function formatarMarkdown(texto) {
         if (!texto) return '';
 
@@ -101,7 +101,7 @@
             .replace(/\n/g, '<br>');
     }
 
-    // Renderizar seção de exemplos
+    // Renderizar seçêo de exemplos
     function renderizarExemplos(exemplos) {
         const container = document.getElementById('modalExemplos');
 
@@ -215,7 +215,7 @@
                     <div class="font-bold text-red-900 mb-2">❌ ${erro.erro}</div>
                     ${erro.exemplo ? `<div class="text-sm text-gray-600 mb-2 italic">Exemplo: ${erro.exemplo}</div>` : ''}
                     <div class="text-sm text-green-700 bg-green-50 p-2 rounded">
-                        <strong>✓ Solução:</strong> ${erro.solucao}
+                        <strong>✓ Soluçêo:</strong> ${erro.solucao}
                     </div>
                 </div>
             `;
@@ -249,7 +249,7 @@
 
     // Event listeners
     document.addEventListener('click', function(e) {
-        // Abrir modal ao clicar em botão "Ver Explicação Completa"
+        // Abrir modal ao clicar em botêo "Ver Explicaçêo Completa"
         if (e.target.closest('.ver-detalhes-btn')) {
             e.preventDefault();
             const btn = e.target.closest('.ver-detalhes-btn');

@@ -2,34 +2,34 @@
 
 ## O Que É
 
-Structured Outputs é a técnica de forçar LLMs a retornarem dados em formatos estruturados e parseáveis como JSON, XML, YAML, ou outros formatos de serialização. Em vez de texto livre narrativo, você obtém dados organizados em esquemas bem definidos que podem ser facilmente processados por código.
+Structured Outputs é a técnica de forçar LLMs a retornarem dados em formatos estruturados e parseáveis como JSON, XML, YAML, ou outros formatos de serializaçêo. Em vez de texto livre narrativo, você obtém dados organizados em esquemas bem definidos que podem ser facilmente processados por código.
 
 Esta abordagem transforma LLMs de geradores de texto em APIs previsíveis e integ
 
-ráveis com sistemas de software, permitindo automação, validação e processamento downstream confiável.
+ráveis com sistemas de software, permitindo automaçêo, validaçêo e processamento downstream confiável.
 
 ## Por Que Usar
 
 **Benefícios:**
 - **Parseabilidade Garantida**: Elimina necessidade de regex complexos ou parsing manual
-- **Integração com Sistemas**: Output pode alimentar bancos de dados, APIs, UIs diretamente
-- **Validação Automática**: Esquemas podem ser validados programaticamente
-- **Consistência**: Formato sempre o mesmo, facilitando testes e manutenção
+- **Integraçêo com Sistemas**: Output pode alimentar bancos de dados, APIs, UIs diretamente
+- **Validaçêo Automática**: Esquemas podem ser validados programaticamente
+- **Consistência**: Formato sempre o mesmo, facilitando testes e manutençêo
 - **Type Safety**: Quando combinado com schemas (JSON Schema, TypeScript interfaces)
-- **Interoperabilidade**: JSON/XML são universalmente suportados
+- **Interoperabilidade**: JSON/XML sêo universalmente suportados
 
 **Quando usar:**
 - Building APIs ou microserviços com LLMs
-- Extração de dados estruturados de texto não-estruturado
+- Extraçêo de dados estruturados de texto nêo-estruturado
 - Pipelines de ETL (Extract, Transform, Load)
-- Integração com databases ou sistemas legados
+- Integraçêo com databases ou sistemas legados
 - Quando precisar validar programaticamente a resposta
 
 ## Como Funciona
 
 ### Métodos para Gerar Structured Outputs
 
-**1. Instrução Explícita no Prompt**
+**1. Instruçêo Explícita no Prompt**
 ```
 Extraia informações deste email e retorne em JSON com esta estrutura:
 {
@@ -44,7 +44,7 @@ Extraia informações deste email e retorne em JSON com esta estrutura:
 ```
 Exemplo 1:
 Input: [texto1]
-Output: {"name": "João", "age": 30}
+Output: {"name": "Joêo", "age": 30}
 
 Exemplo 2:
 Input: [texto2]

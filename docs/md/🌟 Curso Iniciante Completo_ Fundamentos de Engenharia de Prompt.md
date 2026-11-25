@@ -10,11 +10,11 @@
 
 ## 💝 Uma Mensagem Especial Para Você
 
-Olá! Seja muito bem-vindo a este curso. Se você está aqui, é porque reconheceu algo importante: **a inteligência artificial não é o futuro — ela é o presente**. E você está prestes a aprender a se comunicar com ela de forma eficaz.
+Olá! Seja muito bem-vindo a este curso. Se você está aqui, é porque reconheceu algo importante: **a inteligência artificial nêo é o futuro — ela é o presente**. E você está prestes a aprender a se comunicar com ela de forma eficaz.
 
-Não se preocupe se você nunca usou uma ferramenta de IA antes. Este curso foi criado especialmente para você, com **carinho, paciência e clareza**. Vamos caminhar juntos, passo a passo, até que você se sinta confiante e empoderado.
+Nêo se preocupe se você nunca usou uma ferramenta de IA antes. Este curso foi criado especialmente para você, com **carinho, paciência e clareza**. Vamos caminhar juntos, passo a passo, até que você se sinta confiante e empoderado.
 
-**Você não precisa ser técnico. Você só precisa ser curioso.** 💫
+**Você nêo precisa ser técnico. Você só precisa ser curioso.** 💫
 
 ---
 
@@ -31,7 +31,7 @@ Ao final desta jornada transformadora, você será capaz de:
 | **Automatizar tarefas repetitivas** | Focar no que realmente importa e agrega valor |
 | **Resolver problemas complexos** | Usar IA como seu assistente de pensamento |
 
-**⏱️ Duração:** 15-20 horas de aprendizado prático e envolvente  
+**⏱️ Duraçêo:** 15-20 horas de aprendizado prático e envolvente  
 **🎓 Nível:** Iniciante absoluto — zero conhecimento prévio necessário  
 **❤️ Filosofia:** Aprender fazendo, com exemplos reais e muita prática  
 **🎨 Estilo:** Acolhedor, visual, emotivo e inspirador
@@ -46,7 +46,7 @@ Ao final desta jornada transformadora, você será capaz de:
 
 ```
 CAPÍTULO 1: Descobrindo o Mundo da IA (2-3h)
-├─ O que são Modelos de Linguagem?
+├─ O que sêo Modelos de Linguagem?
 ├─ Como a IA "pensa" e responde
 ├─ O que é um Prompt e por que importa
 └─ Seus primeiros experimentos
@@ -72,34 +72,34 @@ CAPÍTULO 4: Aplicações do Dia a Dia (3-4h)
 
 CAPÍTULO 5: Evitando Armadilhas Comuns (2-3h)
 ├─ Os 7 erros mais frequentes
-├─ Como corrigir prompts que não funcionam
+├─ Como corrigir prompts que nêo funcionam
 ├─ Checklist de qualidade
 └─ Troubleshooting prático
 
-CAPÍTULO 6: Projeto Final e Certificação (1-2h)
+CAPÍTULO 6: Projeto Final e Certificaçêo (1-2h)
 ├─ Desafios práticos progressivos
 ├─ Seu portfólio de prompts
 ├─ Próximos passos na jornada
-└─ Certificado de conclusão
+└─ Certificado de conclusêo
 ```
 
 ---
 
 ## 📖 CAPÍTULO 1: Descobrindo o Mundo da IA
 
-### 🤖 O Que São Esses "Modelos de Linguagem"?
+### 🤖 O Que Sêo Esses "Modelos de Linguagem"?
 
-Imagine que você tem acesso a uma biblioteca infinita. Agora imagine alguém que leu **todos** os livros dessa biblioteca — romances, manuais técnicos, poesia, artigos científicos, conversas cotidianas, receitas culinárias, códigos de programação... **tudo**.
+Imagine que você tem acesso a uma biblioteca infinita. Agora imagine alguém que leu **todos** os livros dessa biblioteca — romances, manuais técnicos, poesia, artigos científicos, conversas cotidianas, receitas culinárias, códigos de programaçêo... **tudo**.
 
-Essa pessoa não apenas leu tudo, mas também aprendeu:
+Essa pessoa nêo apenas leu tudo, mas também aprendeu:
 - Padrões de como as pessoas escrevem
-- Estilos diferentes de comunicação
+- Estilos diferentes de comunicaçêo
 - Como responder perguntas
 - Como criar conteúdo novo baseado no que aprendeu
 
 **Isso é um Modelo de Linguagem de Grande Porte (LLM).** 🌟
 
-Ferramentas como **ChatGPT**, **Claude** e **Gemini** são exemplos desses modelos. Eles são como ter esse leitor universal ao seu alcance, 24 horas por dia, pronto para:
+Ferramentas como **ChatGPT**, **Claude** e **Gemini** sêo exemplos desses modelos. Eles sêo como ter esse leitor universal ao seu alcance, 24 horas por dia, pronto para:
 - Responder suas perguntas
 - Criar conteúdo
 - Resolver problemas
@@ -110,7 +110,7 @@ Ferramentas como **ChatGPT**, **Claude** e **Gemini** são exemplos desses model
 
 ### 🧠 Como a IA "Pensa"? (De Forma Simples)
 
-A IA não "pensa" como nós, humanos. Ela funciona assim:
+A IA nêo "pensa" como nós, humanos. Ela funciona assim:
 
 ```
 1. VOCÊ ENVIA UM TEXTO (o prompt)
@@ -134,7 +134,7 @@ A IA não "pensa" como nós, humanos. Ela funciona assim:
 
 **O que é:** Um token é como a IA "lê" o texto. Às vezes uma palavra inteira é um token, às vezes ela é dividida em pedaços menores.
 
-**Por que importa:** A IA tem um limite de tokens que pode processar de uma vez (a "janela de contexto"). Mas não se preocupe com isso agora — apenas saiba que textos muito longos podem precisar ser divididos.
+**Por que importa:** A IA tem um limite de tokens que pode processar de uma vez (a "janela de contexto"). Mas nêo se preocupe com isso agora — apenas saiba que textos muito longos podem precisar ser divididos.
 
 **Exemplo prático:**
 - "Olá" = 1 token
@@ -168,7 +168,7 @@ IA: [Resposta focada e útil]
 
 **O que é:** A resposta é o que a IA gera para você. Ela analisa seu pedido, busca em seu "conhecimento" e cria algo novo, personalizado para sua necessidade.
 
-**Por que importa:** A qualidade da resposta depende diretamente da qualidade do seu prompt. É uma relação de causa e efeito.
+**Por que importa:** A qualidade da resposta depende diretamente da qualidade do seu prompt. É uma relaçêo de causa e efeito.
 
 **Lembre-se:** 
 > **Prompt vago = Resposta vaga**  
@@ -176,10 +176,10 @@ IA: [Resposta focada e útil]
 
 ---
 
-### 💡 O Que É um Prompt? (E Por Que Ele É Tão Importante)
+### 💡 O Que É um Prompt? (E Por Que Ele É Têo Importante)
 
 Um **prompt** é simplesmente o que você diz para a IA. É sua:
-- Instrução
+- Instruçêo
 - Pergunta
 - Pedido
 - Comando
@@ -196,7 +196,7 @@ Veja a diferença na prática:
 
 ---
 
-### 📊 Comparação: Prompt Vago vs. Prompt Claro
+### 📊 Comparaçêo: Prompt Vago vs. Prompt Claro
 
 <table>
 <tr>
@@ -214,7 +214,7 @@ Veja a diferença na prática:
 - Que aspecto do marketing?
 
 **Resultado:**  
-Uma resposta genérica e superficial que provavelmente não será útil.
+Uma resposta genérica e superficial que provavelmente nêo será útil.
 
 </td>
 <td width="50%" style="background: #e8f5e9; padding: 20px; border-radius: 10px;">
@@ -222,7 +222,7 @@ Uma resposta genérica e superficial que provavelmente não será útil.
 ### ✨ Prompt Claro
 
 **Você diz:**  
-"Explique em 3 parágrafos simples o que é marketing digital e por que é importante para pequenas empresas que estão começando agora."
+"Explique em 3 parágrafos simples o que é marketing digital e por que é importante para pequenas empresas que estêo começando agora."
 
 **O que a IA entende:**  
 - Tópico: Marketing digital
@@ -271,9 +271,9 @@ acessível para o público geral.
 
 > **"Seja claro, seja específico, seja humano."**
 
-A IA não adivinha o que está na sua cabeça. Ela não pode ler suas intenções ou contexto implícito. Quanto mais você explicar o que quer, melhor será o resultado.
+A IA nêo adivinha o que está na sua cabeça. Ela nêo pode ler suas intenções ou contexto implícito. Quanto mais você explicar o que quer, melhor será o resultado.
 
-**Pense assim:** Você está dando instruções para alguém que é muito inteligente, mas que não conhece você, seu trabalho ou suas preferências. Seja explícito!
+**Pense assim:** Você está dando instruções para alguém que é muito inteligente, mas que nêo conhece você, seu trabalho ou suas preferências. Seja explícito!
 
 ---
 
@@ -283,7 +283,7 @@ Todo prompt eficaz contém estes 4 elementos:
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│  1️⃣ O QUE você quer (A AÇÃO)                       │
+│  1️⃣ O QUE você quer (A AÇêO)                       │
 │     Exemplos: "Escreva", "Explique", "Liste",      │
 │     "Resuma", "Crie", "Analise", "Compare"         │
 │                                                     │
@@ -308,7 +308,7 @@ Todo prompt eficaz contém estes 4 elementos:
 #### Exemplo 1: Email Profissional
 
 ```
-1️⃣ AÇÃO: Escreva
+1️⃣ AÇêO: Escreva
 2️⃣ TÓPICO: um email profissional pedindo feedback sobre meu projeto
 3️⃣ FORMATO: máximo 150 palavras, tom respeitoso mas direto
 4️⃣ PÚBLICO: meu gestor direto
@@ -322,7 +322,7 @@ direto. O destinatário é meu gestor direto."
 #### Exemplo 2: Conteúdo Educacional
 
 ```
-1️⃣ AÇÃO: Explique
+1️⃣ AÇêO: Explique
 2️⃣ TÓPICO: o que é fotossíntese
 3️⃣ FORMATO: em 3 parágrafos curtos, usando analogias simples
 4️⃣ PÚBLICO: estudante do ensino fundamental
@@ -336,15 +336,15 @@ que está aprendendo o conceito pela primeira vez."
 #### Exemplo 3: Ideias Criativas
 
 ```
-1️⃣ AÇÃO: Gere
+1️⃣ AÇêO: Gere
 2️⃣ TÓPICO: 10 ideias de posts para Instagram
-3️⃣ FORMATO: lista numerada, cada ideia com título e breve descrição
+3️⃣ FORMATO: lista numerada, cada ideia com título e breve descriçêo
 4️⃣ PÚBLICO: seguidores de uma cafeteria local (jovens 20-35 anos)
 
 PROMPT COMPLETO:
 "Gere 10 ideias de posts para Instagram de uma cafeteria local. 
-Formato: lista numerada, cada ideia com título e breve descrição 
-(2-3 linhas). O público são jovens de 20-35 anos que valorizam 
+Formato: lista numerada, cada ideia com título e breve descriçêo 
+(2-3 linhas). O público sêo jovens de 20-35 anos que valorizam 
 café de qualidade e ambiente aconchegante."
 ```
 
@@ -357,7 +357,7 @@ café de qualidade e ambiente aconchegante."
 **Passo 1:** Identifique os 4 ingredientes
 
 ```
-1️⃣ AÇÃO: _______________________
+1️⃣ AÇêO: _______________________
 2️⃣ TÓPICO: _______________________
 3️⃣ FORMATO: _______________________
 4️⃣ PÚBLICO: _______________________
@@ -374,19 +374,19 @@ _____________________________________________
 
 ---
 
-**💡 Solução Sugerida:**
+**💡 Soluçêo Sugerida:**
 
 ```
-1️⃣ AÇÃO: Escreva
-2️⃣ TÓPICO: uma legenda para LinkedIn sobre conclusão de projeto
+1️⃣ AÇêO: Escreva
+2️⃣ TÓPICO: uma legenda para LinkedIn sobre conclusêo de projeto
 3️⃣ FORMATO: 150 palavras, tom profissional mas autêntico
 4️⃣ PÚBLICO: rede profissional (colegas, recrutadores, gestores)
 
 PROMPT COMPLETO:
 "Escreva uma legenda de 150 palavras para um post no LinkedIn 
-sobre a conclusão bem-sucedida de um projeto importante. O tom 
+sobre a conclusêo bem-sucedida de um projeto importante. O tom 
 deve ser profissional mas autêntico, mostrando aprendizados e 
-gratidão à equipe. O público é minha rede profissional, incluindo 
+gratidêo à equipe. O público é minha rede profissional, incluindo 
 colegas, recrutadores e gestores."
 ```
 
@@ -416,7 +416,7 @@ Aqui está um segredo: **o primeiro prompt raramente é perfeito**. E tudo bem! 
 
 ---
 
-### 📋 Exemplo de Refinamento em Ação
+### 📋 Exemplo de Refinamento em Açêo
 
 **Tentativa 1:**
 ```
@@ -437,21 +437,21 @@ Problema: Falta especificidade no formato e público
 Prompt: "Liste 5 dicas práticas de produtividade para 
 profissionais que trabalham remotamente. Cada dica deve ter:
 - Um título chamativo
-- Uma explicação de 2-3 linhas
-- Um exemplo concreto de aplicação
+- Uma explicaçêo de 2-3 linhas
+- Um exemplo concreto de aplicaçêo
 
 Público: Profissionais de tecnologia que trabalham de casa."
 
 Resposta: [Excelente! Focada, prática e útil]
 ```
 
-**Lição:** Cada refinamento te aproxima do resultado ideal. Não desista no primeiro prompt!
+**Liçêo:** Cada refinamento te aproxima do resultado ideal. Nêo desista no primeiro prompt!
 
 ---
 
 ## 🌟 CAPÍTULO 3: Técnicas Fundamentais
 
-Agora que você entende a anatomia de um prompt, vamos aprender **3 técnicas poderosas** que vão elevar seu jogo para o próximo nível.
+Agora que você entende a anatomia de um prompt, vamos aprender **3 técnicas poderosas** que vêo elevar seu jogo para o próximo nível.
 
 ---
 
@@ -469,16 +469,16 @@ Agora que você entende a anatomia de um prompt, vamos aprender **3 técnicas po
 
 ```
 ❌ Sem papel:
-"Explique o que é inflação."
+"Explique o que é inflaçêo."
 
-Resposta: Definição técnica e possivelmente confusa.
+Resposta: Definiçêo técnica e possivelmente confusa.
 
 ✅ Com papel:
 "Você é um professor de economia que adora usar analogias do 
-dia a dia. Explique o que é inflação para um adolescente de 
+dia a dia. Explique o que é inflaçêo para um adolescente de 
 15 anos, usando o exemplo do preço do lanche na escola."
 
-Resposta: Explicação clara, envolvente e memorável usando 
+Resposta: Explicaçêo clara, envolvente e memorável usando 
 analogias que um adolescente entende!
 ```
 
@@ -490,9 +490,9 @@ analogias que um adolescente entende!
 
 ✅ Com papel:
 "Você é um consultor de negócios especializado em pequenas 
-empresas. Analise minha situação e sugira 3 estratégias 
+empresas. Analise minha situaçêo e sugira 3 estratégias 
 práticas e de baixo custo para aumentar vendas. Contexto: 
-Tenho uma loja de roupas online com 6 meses de operação."
+Tenho uma loja de roupas online com 6 meses de operaçêo."
 
 Resposta: Análise profissional com estratégias específicas 
 e aplicáveis!
@@ -506,9 +506,9 @@ e aplicáveis!
 
 ✅ Com papel:
 "Você é um editor experiente especializado em clareza e 
-concisão. Analise o texto abaixo e sugira melhorias específicas 
+concisêo. Analise o texto abaixo e sugira melhorias específicas 
 para torná-lo mais claro, direto e impactante. Explique o 
-raciocínio por trás de cada sugestão.
+raciocínio por trás de cada sugestêo.
 
 Texto: [seu texto]"
 
@@ -519,19 +519,19 @@ Resposta: Feedback detalhado com explicações educativas!
 
 #### 🎯 Exercício Prático 2: Criando Papéis
 
-**Desafio:** Para cada situação abaixo, defina um papel apropriado para a IA.
+**Desafio:** Para cada situaçêo abaixo, defina um papel apropriado para a IA.
 
-**Situação 1:** Você quer aprender a cozinhar um prato específico.
+**Situaçêo 1:** Você quer aprender a cozinhar um prato específico.
 ```
 Papel sugerido: _______________________________
 ```
 
-**Situação 2:** Você precisa de feedback sobre seu currículo.
+**Situaçêo 2:** Você precisa de feedback sobre seu currículo.
 ```
 Papel sugerido: _______________________________
 ```
 
-**Situação 3:** Você quer ideias criativas para decorar seu quarto.
+**Situaçêo 3:** Você quer ideias criativas para decorar seu quarto.
 ```
 Papel sugerido: _______________________________
 ```
@@ -541,13 +541,13 @@ Papel sugerido: _______________________________
 **💡 Soluções Sugeridas:**
 
 ```
-Situação 1: "Você é um chef experiente que ensina culinária 
+Situaçêo 1: "Você é um chef experiente que ensina culinária 
 para iniciantes com paciência e clareza."
 
-Situação 2: "Você é um recrutador sênior com 15 anos de 
+Situaçêo 2: "Você é um recrutador sênior com 15 anos de 
 experiência analisando currículos na área de [sua área]."
 
-Situação 3: "Você é um designer de interiores especializado 
+Situaçêo 3: "Você é um designer de interiores especializado 
 em ambientes aconchegantes e funcionais com orçamento limitado."
 ```
 
@@ -555,9 +555,9 @@ em ambientes aconchegantes e funcionais com orçamento limitado."
 
 ### 📚 Técnica 2: Few-Shot Learning (Aprendendo com Exemplos)
 
-**O que é:** Você mostra à IA exemplos do que você quer, e ela aprende o padrão e aplica em novos casos.
+**O que é:** Você mostra à IA exemplos do que você quer, e ela aprende o padrêo e aplica em novos casos.
 
-**Por que funciona:** Exemplos são mais claros que instruções. "Mostre, não apenas diga" é um princípio poderoso.
+**Por que funciona:** Exemplos sêo mais claros que instruções. "Mostre, nêo apenas diga" é um princípio poderoso.
 
 ---
 
@@ -585,7 +585,7 @@ Output: ?
 
 ---
 
-#### 📝 Exemplo Prático: Extração de Dados
+#### 📝 Exemplo Prático: Extraçêo de Dados
 
 ```
 TAREFA: Extraia o nome e o cargo da pessoa mencionada na frase.
@@ -596,8 +596,8 @@ Nome: Maria Silva
 Cargo: Gerente de Projetos
 
 EXEMPLO 2:
-Frase: "O novo Diretor de TI, João Santos, começou hoje."
-Nome: João Santos
+Frase: "O novo Diretor de TI, Joêo Santos, começou hoje."
+Nome: Joêo Santos
 Cargo: Diretor de TI
 
 EXEMPLO 3:
@@ -627,12 +627,12 @@ amigável e acolhedora.
 
 EXEMPLO 1:
 Técnico: "Error 404: Resource not found"
-Amigável: "Ops! Não conseguimos encontrar essa página. 
+Amigável: "Ops! Nêo conseguimos encontrar essa página. 
 Que tal voltar para a página inicial?"
 
 EXEMPLO 2:
 Técnico: "Invalid credentials. Access denied."
-Amigável: "Hmm, parece que o email ou senha não estão corretos. 
+Amigável: "Hmm, parece que o email ou senha nêo estêo corretos. 
 Quer tentar novamente?"
 
 AGORA REESCREVA:
@@ -646,43 +646,43 @@ Amigável: ?
 
 **Desafio:** Você quer que a IA classifique emails como "Urgente", "Normal" ou "Baixa Prioridade".
 
-**Sua tarefa:** Crie 3 exemplos para ensinar o padrão.
+**Sua tarefa:** Crie 3 exemplos para ensinar o padrêo.
 
 ```
 TAREFA: Classifique o email como Urgente, Normal ou Baixa Prioridade.
 
 EXEMPLO 1:
 Email: _______________________________
-Classificação: _______________________
+Classificaçêo: _______________________
 
 EXEMPLO 2:
 Email: _______________________________
-Classificação: _______________________
+Classificaçêo: _______________________
 
 EXEMPLO 3:
 Email: _______________________________
-Classificação: _______________________
+Classificaçêo: _______________________
 ```
 
 ---
 
-**💡 Solução Sugerida:**
+**💡 Soluçêo Sugerida:**
 
 ```
 TAREFA: Classifique o email como Urgente, Normal ou Baixa Prioridade.
 
 EXEMPLO 1:
-Email: "URGENTE: Servidor principal fora do ar. Clientes não 
+Email: "URGENTE: Servidor principal fora do ar. Clientes nêo 
 conseguem acessar o sistema."
-Classificação: Urgente
+Classificaçêo: Urgente
 
 EXEMPLO 2:
-Email: "Convite: Reunião de planejamento na próxima semana."
-Classificação: Normal
+Email: "Convite: Reuniêo de planejamento na próxima semana."
+Classificaçêo: Normal
 
 EXEMPLO 3:
 Email: "Newsletter semanal: Novidades da empresa"
-Classificação: Baixa Prioridade
+Classificaçêo: Baixa Prioridade
 ```
 
 ---
@@ -711,7 +711,7 @@ Depois do desconto, há um cupom adicional de R$ 10.
 Quanto o cliente pagará?"
 
 Resposta: "R$ 110"
-(Correto, mas você não vê o raciocínio)
+(Correto, mas você nêo vê o raciocínio)
 
 ✅ Com Chain of Thought:
 "Uma loja oferece 20% de desconto em um produto de R$ 150. 
@@ -739,7 +739,7 @@ Resposta final: O cliente pagará R$ 110."
 
 ---
 
-#### 🤔 Exemplo: Análise de Decisão
+#### 🤔 Exemplo: Análise de Decisêo
 
 ```
 Prompt:
@@ -748,7 +748,7 @@ Prompt:
 Oferta A: Salário 20% maior, mas 1h de deslocamento
 Oferta B: Salário 10% maior, trabalho remoto
 
-Analise os prós e contras de cada opção, pensando passo a passo, 
+Analise os prós e contras de cada opçêo, pensando passo a passo, 
 e sugira qual pode ser melhor considerando qualidade de vida."
 
 Resposta (resumida):
@@ -766,7 +766,7 @@ Passo 3: Considerar qualidade de vida
 - Oferta A: Cansaço do deslocamento, menos tempo pessoal
 - Oferta B: Flexibilidade, mais tempo com família
 
-Conclusão: Considerando qualidade de vida, a Oferta B pode 
+Conclusêo: Considerando qualidade de vida, a Oferta B pode 
 ser mais vantajosa, pois..."
 ```
 
@@ -777,8 +777,8 @@ ser mais vantajosa, pois..."
 **Desafio:** Use Chain of Thought para resolver este problema:
 
 ```
-Situação: Você tem R$ 1.000 para investir por 3 meses. 
-Opção A rende 1% ao mês. Opção B rende 3% no total dos 3 meses. 
+Situaçêo: Você tem R$ 1.000 para investir por 3 meses. 
+Opçêo A rende 1% ao mês. Opçêo B rende 3% no total dos 3 meses. 
 Qual é melhor?
 
 Seu prompt com Chain of Thought:
@@ -789,31 +789,31 @@ _____________________________________________
 
 ---
 
-**💡 Solução Sugerida:**
+**💡 Soluçêo Sugerida:**
 
 ```
 Prompt:
 "Tenho R$ 1.000 para investir por 3 meses. 
-Opção A: 1% ao mês (juros compostos)
-Opção B: 3% no total dos 3 meses (juros simples)
+Opçêo A: 1% ao mês (juros compostos)
+Opçêo B: 3% no total dos 3 meses (juros simples)
 
-Calcule o retorno de cada opção passo a passo e me diga 
+Calcule o retorno de cada opçêo passo a passo e me diga 
 qual é melhor."
 
 Resposta esperada:
 "Vamos calcular passo a passo:
 
-OPÇÃO A (1% ao mês, juros compostos):
+OPÇêO A (1% ao mês, juros compostos):
 Mês 1: R$ 1.000 × 1,01 = R$ 1.010
 Mês 2: R$ 1.010 × 1,01 = R$ 1.020,10
 Mês 3: R$ 1.020,10 × 1,01 = R$ 1.030,30
 Retorno total: R$ 30,30 (3,03%)
 
-OPÇÃO B (3% no total):
+OPÇêO B (3% no total):
 R$ 1.000 × 1,03 = R$ 1.030
 Retorno total: R$ 30,00 (3%)
 
-Conclusão: A Opção A é ligeiramente melhor (R$ 0,30 a mais) 
+Conclusêo: A Opçêo A é ligeiramente melhor (R$ 0,30 a mais) 
 devido aos juros compostos."
 ```
 
@@ -825,25 +825,25 @@ Agora vamos aplicar tudo que você aprendeu em **situações reais** que você p
 
 ---
 
-### ✉️ Aplicação 1: Emails Profissionais Impecáveis
+### ✉️ Aplicaçêo 1: Emails Profissionais Impecáveis
 
-#### 📧 Caso 1: Pedindo Reunião com Gestor
+#### 📧 Caso 1: Pedindo Reuniêo com Gestor
 
 ```
 PROMPT COMPLETO:
 
-Você é um assistente de comunicação profissional.
+Você é um assistente de comunicaçêo profissional.
 
-Escreva um email para meu gestor pedindo uma reunião para 
+Escreva um email para meu gestor pedindo uma reuniêo para 
 discutir meu desenvolvimento de carreira e possibilidades de 
 crescimento na empresa.
 
 Requisitos:
 - Tom: Profissional, respeitoso, mas confiante
 - Tamanho: Máximo 120 palavras
-- Estrutura: Saudação, contexto breve, pedido claro, proposta 
+- Estrutura: Saudaçêo, contexto breve, pedido claro, proposta 
   de datas, fechamento cordial
-- Incluir: Menção aos meus 2 anos na empresa e resultados 
+- Incluir: Mençêo aos meus 2 anos na empresa e resultados 
   recentes positivos
 
 Contexto: Trabalho como Analista de Marketing há 2 anos e 
@@ -867,8 +867,8 @@ Requisitos:
 - Tamanho: 100-150 palavras
 - Incluir:
   1. Pedido de desculpas genuíno
-  2. Explicação breve (sem excessos de detalhes técnicos)
-  3. Solução concreta (reenvio expresso + cupom de desconto)
+  2. Explicaçêo breve (sem excessos de detalhes técnicos)
+  3. Soluçêo concreta (reenvio expresso + cupom de desconto)
   4. Compromisso de melhoria
 
 Contexto: Atraso foi causado por problema logístico pontual, 
@@ -877,7 +877,7 @@ já resolvido.
 
 ---
 
-### 📱 Aplicação 2: Conteúdo para Redes Sociais
+### 📱 Aplicaçêo 2: Conteúdo para Redes Sociais
 
 #### 📸 Caso 1: Post para Instagram (Negócio Local)
 
@@ -894,11 +894,11 @@ Requisitos:
 - Tamanho: 100-120 palavras
 - Tom: Caloroso, convidativo, que gera desejo
 - Incluir:
-  1. Gancho inicial que chama atenção
-  2. Descrição sensorial do sabor (sem exageros)
+  1. Gancho inicial que chama atençêo
+  2. Descriçêo sensorial do sabor (sem exageros)
   3. Convite para visitar a loja
   4. Call-to-action claro
-- NÃO usar: Emojis excessivos, hashtags (serão adicionadas depois)
+- NêO usar: Emojis excessivos, hashtags (serêo adicionadas depois)
 
 Contexto: Sorveteria artesanal, novo sabor é "Brownie de 
 Chocolate Belga com Caramelo Salgado", público jovem adulto 
@@ -914,27 +914,27 @@ PROMPT COMPLETO:
 
 Você é um coach de marca pessoal no LinkedIn.
 
-Escreva um post sobre uma lição importante que aprendi em 
+Escreva um post sobre uma liçêo importante que aprendi em 
 um projeto recente.
 
 Requisitos:
 - Tamanho: 150-200 palavras
 - Estrutura: 
-  1. Gancho inicial (situação ou pergunta)
+  1. Gancho inicial (situaçêo ou pergunta)
   2. Storytelling breve do que aconteceu
-  3. Lição aprendida (insight valioso)
-  4. Aplicação prática para o leitor
+  3. Liçêo aprendida (insight valioso)
+  4. Aplicaçêo prática para o leitor
 - Tom: Autêntico, vulnerável mas profissional
-- NÃO usar: Jargões corporativos vazios, perguntas genéricas 
+- NêO usar: Jargões corporativos vazios, perguntas genéricas 
   no final tipo "O que você acha?"
 
 Contexto: Liderei um projeto que teve atrasos, aprendi sobre 
-importância de comunicação proativa com stakeholders.
+importância de comunicaçêo proativa com stakeholders.
 ```
 
 ---
 
-### 📚 Aplicação 3: Aprendendo Novos Conceitos
+### 📚 Aplicaçêo 3: Aprendendo Novos Conceitos
 
 #### 🎓 Caso 1: Aprendendo Conceito Técnico
 
@@ -944,17 +944,17 @@ PROMPT COMPLETO:
 Você é um professor universitário que tem o dom de explicar 
 conceitos complexos de forma simples e memorável.
 
-Explique o que é "blockchain" para alguém que não tem 
+Explique o que é "blockchain" para alguém que nêo tem 
 conhecimento técnico.
 
 Requisitos:
 - Use uma analogia do dia a dia que seja fácil de visualizar
 - Estrutura:
   1. Analogia inicial (2-3 frases)
-  2. Explicação do conceito usando a analogia (1 parágrafo)
-  3. Por que isso importa / aplicação prática (2-3 frases)
+  2. Explicaçêo do conceito usando a analogia (1 parágrafo)
+  3. Por que isso importa / aplicaçêo prática (2-3 frases)
 - Tamanho total: 150-200 palavras
-- Linguagem: Simples, sem jargão técnico
+- Linguagem: Simples, sem jargêo técnico
 - Tom: Didático mas envolvente
 
 Evite: Termos como "criptografia", "hash", "nós" sem explicar.
@@ -982,13 +982,13 @@ Requisitos:
 Artigo:
 [Cole o texto do artigo aqui]
 
-Público: Preciso apresentar isso em uma reunião de 5 minutos 
-para tomadores de decisão.
+Público: Preciso apresentar isso em uma reuniêo de 5 minutos 
+para tomadores de decisêo.
 ```
 
 ---
 
-### 💡 Aplicação 4: Brainstorming e Ideias Criativas
+### 💡 Aplicaçêo 4: Brainstorming e Ideias Criativas
 
 #### 🎨 Caso 1: Ideias para Evento
 
@@ -998,13 +998,13 @@ PROMPT COMPLETO:
 Você é um planejador de eventos criativo especializado em 
 experiências memoráveis.
 
-Gere 8 ideias de atividades para um evento de integração de 
+Gere 8 ideias de atividades para um evento de integraçêo de 
 equipe (team building).
 
 Requisitos para cada ideia:
 - Título chamativo
-- Descrição: 2-3 linhas
-- Duração estimada
+- Descriçêo: 2-3 linhas
+- Duraçêo estimada
 - Número de participantes ideal
 - Nível de energia (baixo/médio/alto)
 
@@ -1012,7 +1012,7 @@ Restrições:
 - Orçamento limitado (máximo R$ 50 por pessoa)
 - Espaço: Ambiente corporativo interno
 - Participantes: 20-25 pessoas, idades variadas
-- Objetivo: Fortalecer colaboração e comunicação
+- Objetivo: Fortalecer colaboraçêo e comunicaçêo
 
 Evite: Atividades que exijam preparo físico intenso ou que 
 possam constranger participantes mais tímidos.
@@ -1028,7 +1028,7 @@ Aprender com os erros dos outros é mais rápido que aprender com os próprios! 
 
 ### ❌ Erro #1: Ser Vago Demais
 
-**Problema:** A IA não tem contexto suficiente para dar uma resposta útil.
+**Problema:** A IA nêo tem contexto suficiente para dar uma resposta útil.
 
 **Exemplo ruim:**
 ```
@@ -1037,20 +1037,20 @@ Aprender com os erros dos outros é mais rápido que aprender com os próprios! 
 
 **Por que é ruim:** Marketing de quê? Para quem? Que tipo de ajuda?
 
-**Solução:**
+**Soluçêo:**
 ```
 "Liste 5 estratégias de marketing digital de baixo custo 
 (máximo R$ 500/mês) para uma pequena loja de roupas online 
 que está começando agora e quer atrair seu primeiro mil clientes."
 ```
 
-**Lição:** Sempre adicione contexto, especificidade e restrições.
+**Liçêo:** Sempre adicione contexto, especificidade e restrições.
 
 ---
 
-### ❌ Erro #2: Não Especificar o Formato
+### ❌ Erro #2: Nêo Especificar o Formato
 
-**Problema:** Você recebe uma resposta, mas não no formato que precisa.
+**Problema:** Você recebe uma resposta, mas nêo no formato que precisa.
 
 **Exemplo ruim:**
 ```
@@ -1059,7 +1059,7 @@ que está começando agora e quer atrair seu primeiro mil clientes."
 
 **Resultado:** Um parágrafo longo e difícil de usar.
 
-**Solução:**
+**Soluçêo:**
 ```
 "Crie uma tabela com os 8 planetas do sistema solar. 
 Colunas: Nome do Planeta, Distância do Sol (em milhões de km), 
@@ -1069,7 +1069,7 @@ Ordene do mais próximo ao mais distante do Sol."
 
 **Resultado:** Uma tabela organizada e fácil de consultar!
 
-**Lição:** Sempre especifique o formato desejado (lista, tabela, parágrafos, etc.).
+**Liçêo:** Sempre especifique o formato desejado (lista, tabela, parágrafos, etc.).
 
 ---
 
@@ -1079,12 +1079,12 @@ Ordene do mais próximo ao mais distante do Sol."
 
 **Exemplo ruim:**
 ```
-"Explique IA, blockchain, computação quântica e metaverso."
+"Explique IA, blockchain, computaçêo quântica e metaverso."
 ```
 
 **Resultado:** 4 explicações superficiais.
 
-**Solução Opção 1 (Perguntas separadas):**
+**Soluçêo Opçêo 1 (Perguntas separadas):**
 ```
 Pergunta 1: "Explique o que é IA em 100 palavras para iniciantes."
 [Receba resposta]
@@ -1093,39 +1093,39 @@ Pergunta 2: "Agora explique blockchain da mesma forma."
 [E assim por diante]
 ```
 
-**Solução Opção 2 (Explicitar a estrutura):**
+**Soluçêo Opçêo 2 (Explicitar a estrutura):**
 ```
 "Explique brevemente (em 2-3 frases cada) os seguintes conceitos 
-para um público não-técnico:
+para um público nêo-técnico:
 
 1. Inteligência Artificial (IA)
 2. Blockchain
-3. Computação Quântica
+3. Computaçêo Quântica
 4. Metaverso
 
-Para cada um, inclua: definição simples + uma aplicação prática."
+Para cada um, inclua: definiçêo simples + uma aplicaçêo prática."
 ```
 
-**Lição:** Uma pergunta focada por vez, ou estruture claramente múltiplas perguntas.
+**Liçêo:** Uma pergunta focada por vez, ou estruture claramente múltiplas perguntas.
 
 ---
 
 ### ❌ Erro #4: Falta de Contexto
 
-**Problema:** A IA não sabe o cenário ou público, então dá resposta genérica.
+**Problema:** A IA nêo sabe o cenário ou público, entêo dá resposta genérica.
 
 **Exemplo ruim:**
 ```
 "Escreva um post sobre liderança."
 ```
 
-**Solução:**
+**Soluçêo:**
 ```
 "Escreva um post de 200 palavras para o LinkedIn sobre liderança 
 em tempos de mudança. 
 
 Contexto: Sou gerente de uma equipe de 10 pessoas que está 
-passando por reestruturação. Quero compartilhar aprendizados 
+passando por reestruturaçêo. Quero compartilhar aprendizados 
 sobre como manter o time motivado durante incertezas.
 
 Público: Outros líderes e gestores.
@@ -1134,13 +1134,13 @@ Incluir: Um exemplo concreto (pode ser hipotético) e um insight
 acionável."
 ```
 
-**Lição:** Sempre forneça contexto relevante sobre você, seu público e sua situação.
+**Liçêo:** Sempre forneça contexto relevante sobre você, seu público e sua situaçêo.
 
 ---
 
-### ❌ Erro #5: Não Definir o Tom de Voz
+### ❌ Erro #5: Nêo Definir o Tom de Voz
 
-**Problema:** A IA escolhe um tom que pode não ser apropriado para sua necessidade.
+**Problema:** A IA escolhe um tom que pode nêo ser apropriado para sua necessidade.
 
 **Exemplo ruim:**
 ```
@@ -1149,13 +1149,13 @@ acionável."
 
 **Resultado:** Pode sair formal demais, informal demais, frio, etc.
 
-**Solução:**
+**Soluçêo:**
 ```
 "Escreva um email para meu cliente informando sobre um atraso 
 na entrega.
 
 Tom: Profissional mas caloroso, empático mas solucionador.
-NÃO seja: Excessivamente formal ou robotizado.
+NêO seja: Excessivamente formal ou robotizado.
 SEJA: Humano, compreensivo e proativo."
 ```
 
@@ -1167,13 +1167,13 @@ SEJA: Humano, compreensivo e proativo."
 - Criativo e inspirador
 - Empático e acolhedor
 
-**Lição:** Sempre especifique o tom desejado.
+**Liçêo:** Sempre especifique o tom desejado.
 
 ---
 
 ### ❌ Erro #6: Ignorar Restrições Importantes
 
-**Problema:** A IA sugere algo que você não pode usar por limitações práticas.
+**Problema:** A IA sugere algo que você nêo pode usar por limitações práticas.
 
 **Exemplo ruim:**
 ```
@@ -1182,7 +1182,7 @@ SEJA: Humano, compreensivo e proativo."
 
 **Resultado:** Sugestões que custam R$ 50.000 ou exigem equipe de 10 pessoas.
 
-**Solução:**
+**Soluçêo:**
 ```
 "Sugira 5 ideias de marketing para minha loja online de 
 artesanato.
@@ -1197,7 +1197,7 @@ Foco: Estratégias orgânicas e de baixo custo que eu possa
 implementar sozinha."
 ```
 
-**Lição:** Sempre mencione suas limitações (orçamento, tempo, habilidades, recursos).
+**Liçêo:** Sempre mencione suas limitações (orçamento, tempo, habilidades, recursos).
 
 ---
 
@@ -1209,25 +1209,25 @@ implementar sozinha."
 ```
 Prompt inicial: "Escreva uma bio para meu perfil no LinkedIn."
 Resposta: [Genérica e sem personalidade]
-Pessoa: "Ah, não ficou bom." [Desiste]
+Pessoa: "Ah, nêo ficou bom." [Desiste]
 ```
 
-**Solução (Refinamento iterativo):**
+**Soluçêo (Refinamento iterativo):**
 ```
 Prompt 1: "Escreva uma bio para meu perfil no LinkedIn."
 [Recebe resposta genérica]
 
 Prompt 2: "Reescreva com mais personalidade e incluindo que 
-sou apaixonado por inovação e tenho 8 anos de experiência em 
-gestão de projetos."
+sou apaixonado por inovaçêo e tenho 8 anos de experiência em 
+gestêo de projetos."
 [Recebe resposta melhor]
 
 Prompt 3: "Ótimo! Agora torne o início mais impactante, 
-começando com uma pergunta ou afirmação forte."
+começando com uma pergunta ou afirmaçêo forte."
 [Recebe resposta excelente!]
 ```
 
-**Lição:** Trate a IA como um colaborador. Dê feedback, refine, itere!
+**Liçêo:** Trate a IA como um colaborador. Dê feedback, refine, itere!
 
 ---
 
@@ -1236,14 +1236,14 @@ começando com uma pergunta ou afirmação forte."
 Antes de enviar seu prompt, verifique:
 
 ```
-□ Está claro O QUE eu quero? (ação)
+□ Está claro O QUE eu quero? (açêo)
 □ Está claro SOBRE O QUÊ? (tópico)
 □ Especifiquei o FORMATO desejado?
 □ Defini o PÚBLICO ou CONTEXTO?
 □ Mencionei o TOM DE VOZ apropriado?
 □ Incluí RESTRIÇÕES relevantes (tamanho, orçamento, etc.)?
 □ Dei EXEMPLOS se necessário?
-□ Evitei fazer MÚLTIPLAS perguntas não relacionadas?
+□ Evitei fazer MÚLTIPLAS perguntas nêo relacionadas?
 □ Forneci CONTEXTO suficiente?
 □ Estou pronto para REFINAR se necessário?
 ```
@@ -1252,7 +1252,7 @@ Se você marcou 8+ itens, seu prompt está excelente! 🎉
 
 ---
 
-## 🏆 CAPÍTULO 6: Projeto Final e Certificação
+## 🏆 CAPÍTULO 6: Projeto Final e Certificaçêo
 
 Parabéns por chegar até aqui! Agora é hora de consolidar tudo que você aprendeu através de desafios práticos progressivos.
 
@@ -1263,7 +1263,7 @@ Parabéns por chegar até aqui! Agora é hora de consolidar tudo que você apren
 **Cenário:**
 Você é gerente de projetos e precisa enviar um email para um cliente informando que o projeto terá um atraso de 2 semanas devido a mudanças de escopo solicitadas por ele mesmo. Você precisa manter o relacionamento positivo enquanto estabelece expectativas claras.
 
-**Sua missão:**
+**Sua missêo:**
 Crie um prompt completo que gere esse email.
 
 **Checklist do seu prompt:**
@@ -1284,11 +1284,11 @@ _____________________________________________
 
 ---
 
-**💡 Exemplo de Solução Excelente:**
+**💡 Exemplo de Soluçêo Excelente:**
 
 ```
 Você é um gerente de projetos experiente com excelentes 
-habilidades de comunicação com clientes.
+habilidades de comunicaçêo com clientes.
 
 Escreva um email para um cliente informando sobre um atraso 
 de 2 semanas no projeto.
@@ -1300,17 +1300,17 @@ Contexto importante:
 - Precisamos ser claros sobre causa e efeito sem soar acusatório
 
 Estrutura do email:
-1. Saudação cordial
-2. Atualização sobre o projeto (tom positivo sobre o progresso)
-3. Comunicação do atraso de forma transparente
-4. Explicação clara da causa (mudanças de escopo) sem culpar
+1. Saudaçêo cordial
+2. Atualizaçêo sobre o projeto (tom positivo sobre o progresso)
+3. Comunicaçêo do atraso de forma transparente
+4. Explicaçêo clara da causa (mudanças de escopo) sem culpar
 5. Nova data de entrega
 6. Reforço do compromisso com qualidade
 7. Abertura para conversa
 8. Fechamento profissional
 
 Tom: Profissional, transparente, solucionador, mantendo 
-relacionamento positivo. NÃO seja defensivo ou acusatório.
+relacionamento positivo. NêO seja defensivo ou acusatório.
 
 Tamanho: 150-200 palavras máximo.
 ```
@@ -1320,10 +1320,10 @@ Tamanho: 150-200 palavras máximo.
 ### 🎯 Desafio 2: Conteúdo Educacional
 
 **Cenário:**
-Você precisa explicar um conceito técnico (escolha entre: Machine Learning, Criptomoeda ou Energia Solar) para alguém que não tem conhecimento técnico nenhum.
+Você precisa explicar um conceito técnico (escolha entre: Machine Learning, Criptomoeda ou Energia Solar) para alguém que nêo tem conhecimento técnico nenhum.
 
-**Sua missão:**
-Crie um prompt que gere uma explicação clara, memorável e envolvente.
+**Sua missêo:**
+Crie um prompt que gere uma explicaçêo clara, memorável e envolvente.
 
 **Requisitos:**
 - Use a técnica de Role Prompting
@@ -1346,13 +1346,13 @@ _____________________________________________
 **Cenário:**
 Você trabalha em uma academia de ginástica e precisa criar conteúdo para Instagram que engaje o público e promova as novas aulas de yoga.
 
-**Sua missão:**
+**Sua missêo:**
 Crie um prompt para gerar 5 ideias de posts criativos.
 
 **Requisitos:**
 - Defina o público-alvo claramente
 - Especifique o formato de cada ideia
-- Inclua restrições (o que NÃO fazer)
+- Inclua restrições (o que NêO fazer)
 - Defina o tom de voz
 
 **Escreva seu prompt aqui:**
@@ -1368,16 +1368,16 @@ _____________________________________________
 ### 🎯 Desafio 4: Análise e Síntese
 
 **Cenário:**
-Você tem um artigo longo sobre tendências de mercado e precisa apresentar os insights principais em uma reunião de 10 minutos.
+Você tem um artigo longo sobre tendências de mercado e precisa apresentar os insights principais em uma reuniêo de 10 minutos.
 
-**Sua missão:**
+**Sua missêo:**
 Crie um prompt para resumir o artigo de forma acionável.
 
 **Requisitos:**
 - Use a técnica de Few-Shot (dê um exemplo de como você quer)
 - Especifique o formato da saída
 - Indique o que priorizar
-- Defina o público (tomadores de decisão)
+- Defina o público (tomadores de decisêo)
 
 **Escreva seu prompt aqui:**
 ```
@@ -1395,11 +1395,11 @@ _____________________________________________
 Você está lançando um pequeno negócio online (escolha: loja de produtos artesanais, serviço de consultoria, ou curso online). Você precisa criar:
 
 1. Uma bio profissional para seu perfil no LinkedIn
-2. Uma descrição atraente para seu site/loja
+2. Uma descriçêo atraente para seu site/loja
 3. Um post de lançamento para Instagram
 4. Um email para sua lista inicial de contatos
 
-**Sua missão:**
+**Sua missêo:**
 Crie 4 prompts (um para cada item acima) que sejam consistentes em tom e mensagem, mas adaptados para cada canal.
 
 **Desafio extra:**
@@ -1416,7 +1416,7 @@ Crie um documento pessoal com seus melhores prompts organizados por categoria:
 ```
 MEU PORTFÓLIO DE PROMPTS
 
-📧 COMUNICAÇÃO PROFISSIONAL
+📧 COMUNICAÇêO PROFISSIONAL
 ├─ Email de follow-up
 ├─ Email de networking
 ├─ Mensagem de agradecimento
@@ -1428,17 +1428,17 @@ MEU PORTFÓLIO DE PROMPTS
 ├─ Tweet profissional
 └─ Post para Facebook
 
-📝 CRIAÇÃO DE CONTEÚDO
+📝 CRIAÇêO DE CONTEÚDO
 ├─ Artigo de blog
 ├─ Newsletter
 ├─ Roteiro de vídeo
-└─ Descrição de produto
+└─ Descriçêo de produto
 
 🎓 APRENDIZADO
-├─ Explicação de conceito
+├─ Explicaçêo de conceito
 ├─ Resumo de artigo
 ├─ Flashcards de estudo
-└─ Perguntas de revisão
+└─ Perguntas de revisêo
 
 💡 BRAINSTORMING
 ├─ Ideias de conteúdo
@@ -1449,11 +1449,11 @@ MEU PORTFÓLIO DE PROMPTS
 
 ---
 
-## 🎓 Certificado de Conclusão
+## 🎓 Certificado de Conclusêo
 
 ### 🌟 Parabéns! Você Completou o Curso!
 
-Você percorreu uma jornada incrível e agora possui habilidades que a maioria das pessoas ainda não tem. Você aprendeu:
+Você percorreu uma jornada incrível e agora possui habilidades que a maioria das pessoas ainda nêo tem. Você aprendeu:
 
 ✅ Como funcionam os modelos de linguagem  
 ✅ A anatomia de um prompt eficaz (os 4 ingredientes)  
@@ -1462,11 +1462,11 @@ Você percorreu uma jornada incrível e agora possui habilidades que a maioria d
 ✅ Os erros mais comuns e como evitá-los  
 ✅ Como refinar e iterar seus prompts  
 
-**Você não é mais um iniciante — você é um praticante consciente e competente da engenharia de prompt!** 🎉
+**Você nêo é mais um iniciante — você é um praticante consciente e competente da engenharia de prompt!** 🎉
 
 ---
 
-### 📜 Critérios de Certificação
+### 📜 Critérios de Certificaçêo
 
 Para considerar-se certificado, você deve:
 
@@ -1511,13 +1511,13 @@ Quando se sentir confiante, explore o **Curso Técnico** para aprender:
 - RAG (Retrieval-Augmented Generation)
 - Structured Outputs
 - Prompt Chaining
-- Técnicas avançadas de otimização
+- Técnicas avançadas de otimizaçêo
 
 ---
 
 ## 📖 Glossário Completo para Iniciantes
 
-**Prompt** → A instrução ou pergunta que você envia para a IA
+**Prompt** → A instruçêo ou pergunta que você envia para a IA
 
 **LLM (Large Language Model)** → Modelo de Linguagem de Grande Porte; a tecnologia por trás de ferramentas como ChatGPT
 
@@ -1537,28 +1537,28 @@ Quando se sentir confiante, explore o **Curso Técnico** para aprender:
 
 **Refinamento Iterativo** → Processo de melhorar o prompt baseado nas respostas recebidas
 
-**Alucinação** → Quando a IA gera informações incorretas ou inventadas com confiança
+**Alucinaçêo** → Quando a IA gera informações incorretas ou inventadas com confiança
 
-**System Prompt** → Instruções iniciais que definem o comportamento geral da IA (geralmente não visível ao usuário)
+**System Prompt** → Instruções iniciais que definem o comportamento geral da IA (geralmente nêo visível ao usuário)
 
 ---
 
 ## 💌 Uma Mensagem Final Especial
 
-> *"O conhecimento é poder, mas o conhecimento aplicado é transformação."*
+> *"O conhecimento é poder, mas o conhecimento aplicado é transformaçêo."*
 
 Você deu um passo corajoso ao começar este curso. Muitas pessoas falam sobre IA, mas poucas realmente aprendem a usá-la efetivamente. **Você é diferente.**
 
-A engenharia de prompt não é apenas uma habilidade técnica — é uma **nova forma de pensar**. É sobre clareza de comunicação, pensamento estruturado e colaboração entre humano e máquina.
+A engenharia de prompt nêo é apenas uma habilidade técnica — é uma **nova forma de pensar**. É sobre clareza de comunicaçêo, pensamento estruturado e colaboraçêo entre humano e máquina.
 
-As habilidades que você aprendeu aqui vão além de "usar IA". Você aprendeu a:
+As habilidades que você aprendeu aqui vêo além de "usar IA". Você aprendeu a:
 - Comunicar-se com clareza
 - Estruturar pensamentos complexos
 - Iterar e melhorar
 - Pensar em sistemas
 - Resolver problemas criativamente
 
-**Essas são habilidades para a vida.** 💫
+**Essas sêo habilidades para a vida.** 💫
 
 ---
 
@@ -1566,7 +1566,7 @@ As habilidades que você aprendeu aqui vão além de "usar IA". Você aprendeu a
 
 1. **Seja paciente consigo mesmo** — Maestria leva tempo
 2. **Pratique regularmente** — Consistência supera intensidade
-3. **Experimente sem medo** — Não existe "prompt errado", apenas aprendizado
+3. **Experimente sem medo** — Nêo existe "prompt errado", apenas aprendizado
 4. **Compartilhe conhecimento** — Ensinar solidifica seu aprendizado
 5. **Continue curioso** — A IA evolui rápido, continue aprendendo
 
@@ -1574,7 +1574,7 @@ As habilidades que você aprendeu aqui vão além de "usar IA". Você aprendeu a
 
 ### 🎁 Presente Final: Templates Prontos
 
-Aqui estão 5 templates que você pode usar imediatamente:
+Aqui estêo 5 templates que você pode usar imediatamente:
 
 **Template 1: Email Profissional**
 ```
@@ -1582,13 +1582,13 @@ Você é um [papel/especialidade].
 
 Escreva um email [objetivo do email].
 
-Contexto: [situação relevante]
+Contexto: [situaçêo relevante]
 
 Requisitos:
 - Tom: [definir tom]
 - Tamanho: [número de palavras]
 - Incluir: [elementos essenciais]
-- Evitar: [o que não fazer]
+- Evitar: [o que nêo fazer]
 
 Público: [quem vai ler]
 ```
@@ -1604,12 +1604,12 @@ Requisitos:
 - Tom: [definir tom]
 - Público: [demografia e interesses]
 - Objetivo: [engajar/informar/vender]
-- NÃO usar: [restrições]
+- NêO usar: [restrições]
 
 Contexto do negócio: [sobre sua marca/empresa]
 ```
 
-**Template 3: Explicação Educacional**
+**Template 3: Explicaçêo Educacional**
 ```
 Você é um [tipo de professor/especialista] que explica 
 conceitos complexos de forma simples.
@@ -1637,17 +1637,17 @@ Requisitos para cada ideia:
 - [elemento 3]
 
 Restrições:
-- [limitação 1]
-- [limitação 2]
+- [limitaçêo 1]
+- [limitaçêo 2]
 
-Contexto: [informações relevantes sobre situação/público/marca]
+Contexto: [informações relevantes sobre situaçêo/público/marca]
 ```
 
 **Template 5: Análise e Síntese**
 ```
 Você é um [tipo de analista].
 
-Analise [tipo de conteúdo] e [ação desejada].
+Analise [tipo de conteúdo] e [açêo desejada].
 
 Formato de saída:
 - [estrutura específica]
@@ -1666,7 +1666,7 @@ Público final: [quem vai usar essa análise]
 
 ## 🌈 Sua Jornada Está Apenas Começando
 
-O mundo precisa de pessoas como você — pessoas que não têm medo de aprender, de se adaptar, de crescer. Você está construindo o futuro, um prompt de cada vez.
+O mundo precisa de pessoas como você — pessoas que nêo têm medo de aprender, de se adaptar, de crescer. Você está construindo o futuro, um prompt de cada vez.
 
 **Continue curioso. Continue praticando. Continue crescendo.**
 
@@ -1674,8 +1674,8 @@ E lembre-se: sempre que precisar, volte a este curso. Ele estará aqui, como um 
 
 ---
 
-**✨ Desenvolvido com carinho e dedicação por Manus**  
-*Versão Completa 1.0 — Outubro 2025*
+**✨ Desenvolvido com carinho e dedicaçêo por Manus**  
+*Versêo Completa 1.0 — Outubro 2025*
 
 ---
 
@@ -1692,7 +1692,7 @@ E lembre-se: sempre que precisar, volte a este curso. Ele estará aqui, como um 
 - `iniciante_progresso.png` - Tracker de progresso
 
 **Arquivos Complementares:**
-- Checklist de qualidade do prompt (versão para impressão)
+- Checklist de qualidade do prompt (versêo para impressêo)
 - Templates prontos para uso
 - Portfólio de prompts (template editável)
 

@@ -12,7 +12,7 @@ Pergunta → Raciocínio Passo a Passo → Resposta
 
 ### Por que Usar CoT?
 
-✅ **Melhora precisão:** Especialmente em problemas complexos
+✅ **Melhora precisêo:** Especialmente em problemas complexos
 ✅ **Detecta erros:** Você vê onde o raciocínio falhou
 ✅ **Aumenta confiabilidade:** Respostas mais pensadas
 ✅ **Permite debug:** Você pode corrigir etapas específicas

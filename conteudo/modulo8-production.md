@@ -2,23 +2,23 @@
 
 ## O Que É
 
-Production Systems para LLMs são arquiteturas robustas, escaláveis e confiáveis que levam aplicações de IA generativa do protótipo para ambientes de produção com tráfego real, SLAs rigorosos e requisitos de negócio críticos.
+Production Systems para LLMs sêo arquiteturas robustas, escaláveis e confiáveis que levam aplicações de IA generativa do protótipo para ambientes de produçêo com tráfego real, SLAs rigorosos e requisitos de negócio críticos.
 
-**Diferença entre Protótipo e Produção:**
+**Diferença entre Protótipo e Produçêo:**
 
-| Aspecto | Protótipo | Produção |
+| Aspecto | Protótipo | Produçêo |
 |---------|-----------|----------|
 | **Usuários** | Você e time | Milhares/milhões |
 | **Uptime** | "Funciona na minha máquina" | 99.9%+ SLA |
 | **Latência** | 10s? OK | <2s obrigatório |
-| **Custos** | Não importa muito | Cada centavo conta |
+| **Custos** | Nêo importa muito | Cada centavo conta |
 | **Erros** | Refresh e tenta de novo | Graceful degradation |
 | **Segurança** | API key no código | Secrets management, auth |
 | **Monitoring** | `console.log()` | Observabilidade completa |
 
 ## Por Que Usar
 
-### Riscos de Não Preparar para Produção
+### Riscos de Nêo Preparar para Produçêo
 
 1. **Indisponibilidade**
    - API da Anthropic com rate limit → seu app quebra
@@ -37,9 +37,9 @@ Production Systems para LLMs são arquiteturas robustas, escaláveis e confiáve
    - Prompt injection → dados de clientes expostos
 
 5. **Impossibilidade de Debug**
-   - Bug em produção, zero logs → "Não sei o que aconteceu"
+   - Bug em produçêo, zero logs → "Nêo sei o que aconteceu"
 
-### Benefícios de Sistema de Produção Sólido
+### Benefícios de Sistema de Produçêo Sólido
 
 ✅ **Confiabilidade**: Funciona mesmo quando serviços externos falham
 ✅ **Escalabilidade**: Suporta crescimento de 100 → 1M usuários
@@ -276,7 +276,7 @@ breaker = CircuitBreaker(failure_threshold=3, timeout=30)
 def protected_claude_call(prompt):
     return breaker.call(robust_claude_call, prompt)
 
-# Se 3 chamadas falharem, próximas são rejeitadas por 30s
+# Se 3 chamadas falharem, próximas sêo rejeitadas por 30s
 # Evita sobrecarregar serviço que já está com problemas
 ```
 
@@ -286,7 +286,7 @@ def protected_claude_call(prompt):
 from celery import Celery
 import anthropic
 
-# Configuração Celery (com Redis como broker)
+# Configuraçêo Celery (com Redis como broker)
 app = Celery('tasks', broker='redis://localhost:6379/0')
 
 @app.task(bind=True, max_retries=3)
@@ -344,7 +344,7 @@ def get_result(task_id):
 
 ## Exemplos Práticos
 
-### Exemplo 1: API de Produção Completa
+### Exemplo 1: API de Produçêo Completa
 
 ```python
 from fastapi import FastAPI, HTTPException, BackgroundTasks
@@ -385,12 +385,12 @@ class AnalysisResponse(BaseModel):
 
 @app.post("/api/v1/analyze", response_model=AnalysisResponse)
 async def analyze_text(request: AnalysisRequest):
-    """Endpoint de análise com todas as práticas de produção"""
+    """Endpoint de análise com todas as práticas de produçêo"""
 
     start_time = time.time()
     llm_requests.inc()
 
-    # 1. Validação
+    # 1. Validaçêo
     if len(request.text) > 10000:
         raise HTTPException(400, "Text too long (max 10000 chars)")
 
@@ -407,7 +407,7 @@ async def analyze_text(request: AnalysisRequest):
         )
 
     # 3. Rate limiting (por IP, user, etc)
-    # ... implementação omitida
+    # ... implementaçêo omitida
 
     # 4. LLM call com retry
     try:
@@ -438,14 +438,14 @@ async def health_check():
         cache.ping()
         # Testa Anthropic API
         client = anthropic.Anthropic()
-        # Lightweight check (não gasta créditos)
+        # Lightweight check (nêo gasta créditos)
         return {"status": "healthy"}
     except:
         raise HTTPException(503, "Unhealthy")
 
 async def call_claude_with_retry(text, analysis_type):
     """Chamada robusta ao Claude"""
-    # Implementação com retry, circuit breaker, etc
+    # Implementaçêo com retry, circuit breaker, etc
     ...
 ```
 
@@ -626,9 +626,9 @@ class RobustLLMService:
 **Desafios:**
 - Documentos de 50-200 páginas
 - Processamento pode levar minutos
-- Usuários não podem esperar síncrono
+- Usuários nêo podem esperar síncrono
 
-**Solução:**
+**Soluçêo:**
 - Async processing com Celery
 - Progress updates via WebSocket
 - Partial results (streaming)
@@ -641,12 +641,12 @@ class RobustLLMService:
 - Precisa rodar em CI/CD pipeline
 - Budget limitado ($500/mês)
 
-**Solução:**
+**Soluçêo:**
 - Model selection dinâmico:
   - Haiku para syntax/style (barato)
   - Sonnet para logic bugs (médio)
   - Opus só para security (crítico)
-- Cache de análises de arquivos não modificados
+- Cache de análises de arquivos nêo modificados
 - Parallel processing de arquivos
 
 ## Dicas Práticas
@@ -659,7 +659,7 @@ class RobustLLMService:
 
 version: '3'
 services:
-  # Green (versão atual)
+  # Green (versêo atual)
   api-green:
     image: myapp:v1.0
     environment:
@@ -670,7 +670,7 @@ services:
       - "traefik.http.services.api.loadbalancer.server.port=8000"
       - "traefik.http.services.api.loadbalancer.healthcheck.path=/health"
 
-  # Blue (nova versão)
+  # Blue (nova versêo)
   api-blue:
     image: myapp:v1.1
     environment:
@@ -717,7 +717,7 @@ CREATE TABLE llm_requests (
     request_id UUID NOT NULL,
     user_id VARCHAR(100),
     model VARCHAR(50) NOT NULL,
-    prompt_hash VARCHAR(64),  -- SHA256 do prompt (não armazena prompt completo por privacidade)
+    prompt_hash VARCHAR(64),  -- SHA256 do prompt (nêo armazena prompt completo por privacidade)
     input_tokens INT,
     output_tokens INT,
     cost_usd DECIMAL(10, 6),
@@ -740,7 +740,7 @@ CREATE TABLE llm_requests_2024_01 PARTITION OF llm_requests
 ### 4. **Secrets Management**
 
 ```python
-# NÃO FAÇA ISSO:
+# NêO FAÇA ISSO:
 api_key = "sk-ant-api03-abc123..."  # ❌ Hardcoded
 
 # FAÇA ISSO:
@@ -774,7 +774,7 @@ if not ANTHROPIC_API_KEY:
 response = client.messages.create(...)  # Espera indefinidamente
 ```
 
-### ✅ Solução: Sempre Use Timeout
+### ✅ Soluçêo: Sempre Use Timeout
 
 ```python
 import httpx
@@ -800,7 +800,7 @@ logger.info(f"User {user_id} asked: {prompt}")  # Prompt pode ter PII!
 logger.info(f"Response: {response}")  # Response pode ter dados confidenciais
 ```
 
-### ✅ Solução: Log Sanitization
+### ✅ Soluçêo: Log Sanitization
 
 ```python
 import hashlib
@@ -829,7 +829,7 @@ def process(input):
     return client.messages.create(...)  # Sem fallback
 ```
 
-### ✅ Solução: Redundância
+### ✅ Soluçêo: Redundância
 
 ```python
 def process_with_redundancy(input):

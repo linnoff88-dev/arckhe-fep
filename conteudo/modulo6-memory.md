@@ -2,14 +2,14 @@
 
 ## O Que É
 
-Memory Systems para agentes de IA são arquiteturas que permitem LLMs manterem e utilizarem informações ao longo de múltiplas interações, sessões ou até permanentemente. Diferente do contexto stateless padrão, memory systems dão aos agentes a capacidade de "lembrar" conversas passadas, aprender com interações e manter continuidade de conhecimento.
+Memory Systems para agentes de IA sêo arquiteturas que permitem LLMs manterem e utilizarem informações ao longo de múltiplas interações, sessões ou até permanentemente. Diferente do contexto stateless padrêo, memory systems dêo aos agentes a capacidade de "lembrar" conversas passadas, aprender com interações e manter continuidade de conhecimento.
 
 ## Por Que Usar
 
 **Benefícios:**
 - **Continuidade**: Conversas coerentes across sessions
-- **Personalização**: Adaptar comportamento baseado em histórico do usuário
-- **Eficiência**: Não repetir informações já estabelecidas
+- **Personalizaçêo**: Adaptar comportamento baseado em histórico do usuário
+- **Eficiência**: Nêo repetir informações já estabelecidas
 - **Learning**: Melhorar over time com feedback
 - **Context Preservation**: Manter estado em conversations longas
 
@@ -23,7 +23,7 @@ Memory Systems para agentes de IA são arquiteturas que permitem LLMs manterem e
 ## Tipos de Memória
 
 ### 1. Working Memory (Memória de Trabalho)
-**O que é**: Contexto da conversa atual dentro de uma sessão
+**O que é**: Contexto da conversa atual dentro de uma sessêo
 
 ```python
 class WorkingMemory:
@@ -39,13 +39,13 @@ class WorkingMemory:
 
 # Uso
 memory = WorkingMemory()
-memory.add_message("user", "Meu nome é João")
-memory.add_message("assistant", "Prazer, João!")
+memory.add_message("user", "Meu nome é Joêo")
+memory.add_message("assistant", "Prazer, Joêo!")
 memory.add_message("user", "Qual meu nome?")
 
 # LLM recebe contexto completo
 context = memory.get_context()
-# LLM pode responder: "Seu nome é João"
+# LLM pode responder: "Seu nome é Joêo"
 ```
 
 ### 2. Episodic Memory (Memória Episódica)
@@ -121,7 +121,7 @@ class SemanticMemory:
 semantic = SemanticMemory()
 
 # Learn facts over time
-semantic.store_fact("user:123:name", "João Silva")
+semantic.store_fact("user:123:name", "Joêo Silva")
 semantic.store_fact("user:123:company", "TechCorp")
 semantic.store_fact("user:123:role", "CTO")
 semantic.store_fact("user:123:preferences", {"language": "pt-BR", "timezone": "UTC-3"})
@@ -174,7 +174,7 @@ steps = procedural.execute_procedure("password_reset")
 # Agent follows established workflow
 ```
 
-## Implementação Completa: Multi-Tier Memory System
+## Implementaçêo Completa: Multi-Tier Memory System
 
 ```python
 class AgentMemory:

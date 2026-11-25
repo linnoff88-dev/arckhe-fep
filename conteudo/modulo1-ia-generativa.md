@@ -1,8 +1,8 @@
-# Introdução à IA Generativa
+# Introduçêo à IA Generativa
 
 ## O Que É IA Generativa?
 
-**IA Generativa** são sistemas de inteligência artificial capazes de **criar novo conteúdo** (texto, imagens, código, áudio, vídeo) com base em padrões aprendidos de grandes volumes de dados.
+**IA Generativa** sêo sistemas de inteligência artificial capazes de **criar novo conteúdo** (texto, imagens, código, áudio, vídeo) com base em padrões aprendidos de grandes volumes de dados.
 
 Diferente de IAs que apenas classificam ou analisam, a IA generativa **produz** algo novo.
 
@@ -20,7 +20,7 @@ Diferente de IAs que apenas classificam ou analisam, a IA generativa **produz** 
 **Deep Learning (DL) - Aprendizado Profundo:**
 - Subcampo do ML que usa **Redes Neurais** (inspiradas no cérebro humano)
 - Múltiplas camadas de processamento
-- Ideal para tarefas complexas como linguagem e visão
+- Ideal para tarefas complexas como linguagem e visêo
 
 **Redes Neurais:**
 ```
@@ -29,7 +29,7 @@ Entrada → [Camada 1] → [Camada 2] → [Camada 3] → Saída
            padrões)   padrões)     contexto)
 ```
 
-### Geração por Probabilidade
+### Geraçêo por Probabilidade
 
 LLMs (Large Language Models) funcionam prevendo a **próxima palavra mais provável**:
 
@@ -47,13 +47,13 @@ Output: "azul" (escolhe a mais provável)
 - Modelo aprende com **exemplos rotulados**
 - Tem "gabarito" durante o treinamento
 - **Exemplo:** Mostrar 1000 fotos de gatos (rotuladas "gato") e 1000 de cachorros (rotuladas "cachorro")
-- **Uso:** Classificação, reconhecimento de padrões
+- **Uso:** Classificaçêo, reconhecimento de padrões
 
-### 2. **Aprendizado Não Supervisionado**
+### 2. **Aprendizado Nêo Supervisionado**
 - Modelo **descobre padrões sozinho** sem rótulos
 - Agrupa dados similares automaticamente
 - **Exemplo:** Analisar milhões de textos e descobrir tópicos comuns
-- **Uso:** Clustering, detecção de anomalias
+- **Uso:** Clustering, detecçêo de anomalias
 
 ### 3. **Aprendizado por Reforço (RL)**
 - Modelo aprende por **tentativa e erro**
@@ -61,9 +61,9 @@ Output: "azul" (escolhe a mais provável)
 - **Exemplo:** ChatGPT recebe "👍" quando dá boa resposta, "👎" quando erra
 - **Uso:** Jogos, robótica, sistemas adaptativos
 
-**LLMs usam combinação dos 3:**
+**LLMs usam combinaçêo dos 3:**
 - Supervisionado: treinamento inicial com textos
-- Não supervisionado: aprender padrões de linguagem
+- Nêo supervisionado: aprender padrões de linguagem
 - Reforço: RLHF (Reinforcement Learning from Human Feedback)
 
 ---
@@ -72,15 +72,15 @@ Output: "azul" (escolhe a mais provável)
 
 ### IA Fraca (Narrow AI) - É o que temos hoje
 - Especializada em **uma tarefa específica**
-- ChatGPT: conversar, mas não dirigir carros
-- AlphaGo: jogar Go, mas não jogar xadrez
-- **Limitação:** Não tem consciência, não "entende" realmente
+- ChatGPT: conversar, mas nêo dirigir carros
+- AlphaGo: jogar Go, mas nêo jogar xadrez
+- **Limitaçêo:** Nêo tem consciência, nêo "entende" realmente
 
 ### IA Forte (AGI - Artificial General Intelligence)
 - IA com inteligência **comparável à humana**
 - Capaz de aprender **qualquer tarefa** que um humano faz
-- Raciocínio, abstração, criatividade genuína
-- **Status:** Ainda não existe (pesquisa ativa)
+- Raciocínio, abstraçêo, criatividade genuína
+- **Status:** Ainda nêo existe (pesquisa ativa)
 
 ### Singularidade Tecnológica
 - Momento hipotético onde IA supera humanos em **todas** as áreas
@@ -97,7 +97,7 @@ Entender como IA funciona te ajuda a:
    - Saber que LLM prevê probabilidades → ser específico aumenta chance de resposta certa
 
 2. **Evitar frustrações:**
-   - Saber que é IA Fraca → não esperar que "entenda" contexto implícito
+   - Saber que é IA Fraca → nêo esperar que "entenda" contexto implícito
 
 3. **Aproveitar pontos fortes:**
    - Usar aprendizado por reforço → dar feedback ("isso está errado, refaça assim")
@@ -113,7 +113,7 @@ Entender como IA funciona te ajuda a:
 |--------|---------|---------------|
 | **GPT-4** | OpenAI | Versátil, criativo, multimodal |
 | **Claude** | Anthropic | Raciocínio, análise, seguir instruções |
-| **Gemini** | Google | Contexto longo, multilingual, integração Google |
+| **Gemini** | Google | Contexto longo, multilingual, integraçêo Google |
 | **Llama** | Meta | Open-source, customizável |
 | **DeepSeek** | DeepSeek | Rápido, eficiente |
 | **Qwen** | Alibaba | Multilingual, contexto longo |
@@ -132,11 +132,11 @@ Entender como IA funciona te ajuda a:
 ✅ Personalizar conteúdo para públicos
 ✅ Resolver problemas complexos passo a passo
 
-### O Que NÃO Pode (ainda):
+### O Que NêO Pode (ainda):
 ❌ Ter opiniões ou consciência real
 ❌ Acessar informações após data de treinamento (sem ferramentas)
 ❌ Lembrar conversas passadas (sem contexto)
-❌ Garantir 100% de precisão factual
+❌ Garantir 100% de precisêo factual
 
 ---
 
@@ -149,7 +149,7 @@ Entender como IA funciona te ajuda a:
 3. Depois pergunte: "Você tem consciência?"
 4. Compare as respostas com o que aprendeu aqui
 
-**Reflexão:**
+**Reflexêo:**
 - O modelo "sabe" que é uma IA?
 - Ele realmente "entende" ou apenas prevê palavras?
 
@@ -158,9 +158,9 @@ Entender como IA funciona te ajuda a:
 ## Resumo
 
 - **IA Generativa** cria conteúdo novo usando ML e DL
-- **Redes Neurais** processam informação em camadas
-- **Geração por Probabilidade**: LLM prevê palavra mais provável
-- **3 Tipos de Aprendizado**: Supervisionado, Não supervisionado, Reforço
+- **Redes Neurais** processam informaçêo em camadas
+- **Geraçêo por Probabilidade**: LLM prevê palavra mais provável
+- **3 Tipos de Aprendizado**: Supervisionado, Nêo supervisionado, Reforço
 - **IA Fraca** (temos hoje) vs **IA Forte** (futuro)
 - Entender isso → prompts melhores e expectativas realistas
 
