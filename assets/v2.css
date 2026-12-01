@@ -99,7 +99,7 @@ body > #theme-toggle { display: none !important; }
 .ARCKHÉ-v2-appearance button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent-text); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
 .ARCKHÉ-accent-grid button { width: 1.65rem; height: 1.65rem; border-radius: 999px; padding: 0; }
 .ARCKHÉ-accent-grid button:nth-child(1) { background:#10b981; }.ARCKHÉ-accent-grid button:nth-child(2) { background:#3b82f6; }
-.ARCKHÉ-accent-grid button:nth-child(3) { background:#8b5cf6; }.ARCKHÉ-accent-grid button:nth-child(4) { background:#f59e0b; }
+.ARCKHÉ-accent-grid button:nth-child(3) { background:#8b5cf6; }.ARCKHÉ-accent-grid button:nth-child(4) { background:#6C67BD; }
 .ARCKHÉ-accent-grid button:nth-child(5) { background:#14b8a6; }.ARCKHÉ-accent-grid button:nth-child(6) { background:#f43f5e; }
 
 .ARCKHÉ-v2-page-tools {

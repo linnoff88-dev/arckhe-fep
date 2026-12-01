@@ -551,7 +551,7 @@ After generating the code:
 3. **Set Source:** Deploy from branch `main`, folder `/` (root)
 4. **Custom domain (optional):** Configure if desired
 5. **Wait 2-3 minutes** for GitHub to build and deploy
-6. **Access at:** `https://linnoff88-dev.github.io/
+6. **Access at:** `https://linnoff88-dev.github.io/arckhe-fep/
 
 **Files in root for GitHub Pages:**
 - `index.html` (landing page - required)

@@ -1,75 +1,71 @@
-# ê°Å¸Å½â FEP - Fundamentos e Engenharia de Prompt
+[![arckhe-fep — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fep/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# 🎓 FEP - Fundamentos e Engenharia de Prompt
 
 > **Do Zero ao Especialista em Engenharia de Prompt e Agentes de IA**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fep/FEP/)
 [![Portuguese](https://img.shields.io/badge/Language-Portuguese-green)](https://github.com/linnoff88-dev/FEP)
 
 ---
 
-## ê°Å¸âÅ¡ Sobre o Curso
+## 📚 Sobre o Curso
 
-O **FEP** êÂ© um curso completo e gratuito de **Engenharia de Prompt**, cobrindo desde fundamentos atêÂ© têÂ³picos avanêÂ§ados como **Agentes AutêÂ´nomos**, **RAG**, **Extended Thinking** e **Sistemas Multi-Agente**.
+O **FEP** é um curso completo e gratuito de **Engenharia de Prompt**, cobrindo desde fundamentos até tópicos avançados como **Agentes Autônomos**, **RAG**, **Extended Thinking** e **Sistemas Multi-Agente**.
 
-### ê¢ÅÂ¨ CaracterêÂ­sticas
+### ✨ Características
 
-- ê°Å¸Å½Â¯ **97-120 horas** de conteêÂºdo estruturado
-- ê°Å¸ââ **8 mêÂ³dulos** progressivos de aprendizado
-- ê°Å¸ÅÅ¸ **3 nêÂ­veis** de proficiêÂªncia (Iniciante ê¢â â TêÂ©cnico ê¢â â Masterclass)
-- ê°Å¸âÂ» **ExercêÂ­cios prêÂ¡ticos** e projetos reais
-- ê°Å¸â â **100% gratuito** e open source
-- ê°Å¸âÂ± **ConteêÂºdo em Markdown e PDF** para estudar offline
-- ê°Å¸Å½â **Certificados de conclusêÂ£o** para cada nêÂ­vel
+- 🎯 **97-120 horas** de conteúdo estruturado
+- 📖 **8 módulos** progressivos de aprendizado
+- 🌟 **3 níveis** de proficiência (Iniciante → Técnico → Masterclass)
+- 💻 **Exercícios práticos** e projetos reais
+- 🆓 **100% gratuito** e open source
+- 📱 **Conteúdo em Markdown e PDF** para estudar offline
+- 🎓 **Certificados de conclusão** para cada nível
 
 ---
 
-## ê°Å¸Å¡â¬ Comece Agora
+## 🚀 Comece Agora
 
-Escolha o nêÂ­vel que melhor se adequa ao seu conhecimento atual:
+Escolha o nível que melhor se adequa ao seu conhecimento atual:
 
-### ê°Å¸ÅÅ¸ [NêÂ­vel Iniciante](docs/md/ê¢ÅÂ¨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) (12-15 horas)
+### 🌟 [Nível Iniciante](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) (12-15 horas)
 
-**Para quem estêÂ¡ comeêÂ§ando do zero**
+**Para quem está começando do zero**
 
-Aprenda os fundamentos de Large Language Models (LLMs) e têÂ©cnicas bêÂ¡sicas de prompting sem necessidade de conhecimento prêÂ©vio.
+Aprenda os fundamentos de Large Language Models (LLMs) e técnicas básicas de prompting sem necessidade de conhecimento prévio.
 
-**ê°Å¸âÅ¡ MêÂ³dulos:**
-- **MêÂ³dulo 1:** Fundamentos de Engenharia de Prompt (4-6h)
-- **MêÂ³dulo 2:** TêÂ©cnicas Fundamentais (8-10h)
+**📚 Módulos:**
+- **Módulo 1:** Fundamentos de Engenharia de Prompt (4-6h)
+- **Módulo 2:** Técnicas Fundamentais (8-10h)
 
-**ê°Å¸Å½Â¯ TêÂ³picos principais:**
-- Fundamentos de LLMs (tokens, contexto, inferêÂªncia)
+**🎯 Tópicos principais:**
+- Fundamentos de LLMs (tokens, contexto, inferência)
 - Anatomia de prompts eficazes
 - Zero-Shot e Few-Shot Prompting
 - Chain of Thought (CoT)
 - Role Prompting e Personas
 
-**ê°Å¸âÂ¥ Formatos:**
-- [ê°Å¸ââ Ler no GitHub](docs/md/ê¢ÅÂ¨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md)
-- [ê°Å¸ââ Baixar PDF](docs/pdf/ê¢ÅÂ¨_Jornada_Iniciante_Seus_Primeiros_Passos_na_Engenharia_de_Prompt.pdf)
+**📥 Formatos:**
+- [📖 Ler no GitHub](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md)
+- [📄 Baixar PDF](docs/pdf/✨_Jornada_Iniciante_Seus_Primeiros_Passos_na_Engenharia_de_Prompt.pdf)
 
 ---
 
-### ê¢Å¡Â¡ [NêÂ­vel TêÂ©cnico](docs/md/ê¢Å¡Â¡%20Curso%20TêÂ©cnico_%20AplicaêÂ§êÂµes%20PrêÂ¡ticas%20de%20Engenharia%20de%20Prompt.md) (35-45 horas)
+### ⚡ [Nível Técnico](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md) (35-45 horas)
 
-**Para profissionais que querem aplicar na prêÂ¡tica**
+**Para profissionais que querem aplicar na prática**
 
-Domine têÂ©cnicas avanêÂ§adas, engenharia de contexto e RAG para implementaêÂ§êÂµes profissionais.
+Domine técnicas avançadas, engenharia de contexto e RAG para implementações profissionais.
 
-**ê°Å¸âÅ¡ MêÂ³dulos:**
-- **MêÂ³dulo 3:** TêÂ©cnicas IntermediêÂ¡rias (8-10h)
-- **MêÂ³dulo 4:** TêÂ©cnicas AvanêÂ§adas (10-12h)
-- **MêÂ³dulo 5:** Engenharia de Contexto e RAG (8-10h)
+**📚 Módulos:**
+- **Módulo 3:** Técnicas Intermediárias (8-10h)
+- **Módulo 4:** Técnicas Avançadas (10-12h)
+- **Módulo 5:** Engenharia de Contexto e RAG (8-10h)
 
-**ê°Å¸Å½Â¯ TêÂ³picos principais:**
-- DecomposiêÂ§êÂ£o de tarefas e Prompt Chaining
+**🎯 Tópicos principais:**
+- Decomposição de tarefas e Prompt Chaining
 - Structured Outputs (JSON, XML)
 - Long Context Management
 - Multimodal Prompting
@@ -77,102 +73,102 @@ Domine têÂ©cnicas avanêÂ§adas, engenharia de contexto e RAG para imple
 - Vector Databases e Embeddings
 - Prompt Testing e A/B Evaluation
 
-**ê°Å¸âÂ¥ Formatos:**
-- [ê°Å¸ââ Ler no GitHub](docs/md/ê¢Å¡Â¡%20Curso%20TêÂ©cnico_%20AplicaêÂ§êÂµes%20PrêÂ¡ticas%20de%20Engenharia%20de%20Prompt.md)
-- [ê°Å¸ââ Baixar PDF](docs/pdf/ê¢Å¡Â¡_Curso_TêÂ©cnico_AplicaêÂ§êÂµes_PrêÂ¡ticas_de_Engenharia_de_Prompt.pdf)
+**📥 Formatos:**
+- [📖 Ler no GitHub](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md)
+- [📄 Baixar PDF](docs/pdf/⚡_Curso_Técnico_Aplicações_Práticas_de_Engenharia_de_Prompt.pdf)
 
 ---
 
-### ê°Å¸ââ [NêÂ­vel Masterclass](docs/md/ê°Å¸ââ%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20AvanêÂ§ado.md) (50-60 horas)
+### 👑 [Nível Masterclass](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md) (50-60 horas)
 
 **Para especialistas em IA e sistemas complexos**
 
-Torne-se um expert em Agentes AutêÂ´nomos, Extended Thinking e o futuro da IA.
+Torne-se um expert em Agentes Autônomos, Extended Thinking e o futuro da IA.
 
-**ê°Å¸âÅ¡ MêÂ³dulos:**
-- **MêÂ³dulo 6:** Agentes - Fundamentos (10-12h)
-- **MêÂ³dulo 7:** Agentes AvanêÂ§ados (10-12h)
-- **MêÂ³dulo 8:** Masterclasses Especializadas (12-15h)
+**📚 Módulos:**
+- **Módulo 6:** Agentes - Fundamentos (10-12h)
+- **Módulo 7:** Agentes Avançados (10-12h)
+- **Módulo 8:** Masterclasses Especializadas (12-15h)
 
-**ê°Å¸Å½Â¯ TêÂ³picos principais:**
-- Loops AgêÂªnticos (ReAct, ReWOO, Reflexion)
+**🎯 Tópicos principais:**
+- Loops Agênticos (ReAct, ReWOO, Reflexion)
 - Tool Design e Function Calling
 - Model Context Protocol (MCP)
 - Claude Skills
 - Extended Thinking
 - Sistemas Multi-Agente
 - Voice AI e Multimodal Agents
-- SeguranêÂ§a, Observabilidade e IA êâ°tica
+- Segurança, Observabilidade e IA Ética
 
-**ê°Å¸âÂ¥ Formatos:**
-- [ê°Å¸ââ Ler no GitHub](docs/md/ê°Å¸ââ%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20AvanêÂ§ado.md)
-- [ê°Å¸ââ Baixar PDF](docs/pdf/ê°Å¸ââ_Masterclass_Engenharia_de_Agentes_e_Contexto_AvanêÂ§ado.pdf)
-
----
-
-## ê°Å¸âÂ ExercêÂ­cios PrêÂ¡ticos
-
-Pratique o que aprendeu com exercêÂ­cios hands-on e projetos reais:
-
-- [ê°Å¸Å½Â¯ ExercêÂ­cios e Projetos Completos](docs/md/ExercêÂ­cios%20PrêÂ¡ticos%20e%20Projetos.md)
-- [ê°Å¸ââ Baixar PDF dos ExercêÂ­cios](docs/pdf/ExercêÂ­cios_PrêÂ¡ticos_e_Projetos.pdf)
-
-Os exercêÂ­cios cobrem:
-- Problemas prêÂ¡ticos para cada mêÂ³dulo
-- SoluêÂ§êÂµes detalhadas e explicaêÂ§êÂµes
-- Projetos de implementaêÂ§êÂ£o completa
-- Frameworks de avaliaêÂ§êÂ£o A/B
-- Testes de otimizaêÂ§êÂ£o de parêÂ¢metros
+**📥 Formatos:**
+- [📖 Ler no GitHub](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md)
+- [📄 Baixar PDF](docs/pdf/👑_Masterclass_Engenharia_de_Agentes_e_Contexto_Avançado.pdf)
 
 ---
 
-## ê°Å¸ââ ConteêÂºdo Completo
+## 📝 Exercícios Práticos
 
-### VisêÂ£o Geral do Curso
+Pratique o que aprendeu com exercícios hands-on e projetos reais:
 
-ê°Å¸âÅ¡ [Curso Completo - VisêÂ£o Geral](docs/md/ê°Å¸âÅ¡%20Curso%20Completo%20de%20Engenharia%20de%20Prompt.md)
-- Estrutura completa dos 8 mêÂ³dulos
+- [🎯 Exercícios e Projetos Completos](docs/md/Exercícios%20Práticos%20e%20Projetos.md)
+- [📄 Baixar PDF dos Exercícios](docs/pdf/Exercícios_Práticos_e_Projetos.pdf)
+
+Os exercícios cobrem:
+- Problemas práticos para cada módulo
+- Soluções detalhadas e explicações
+- Projetos de implementação completa
+- Frameworks de avaliação A/B
+- Testes de otimização de parâmetros
+
+---
+
+## 📖 Conteúdo Completo
+
+### Visão Geral do Curso
+
+📚 [Curso Completo - Visão Geral](docs/md/📚%20Curso%20Completo%20de%20Engenharia%20de%20Prompt.md)
+- Estrutura completa dos 8 módulos
 - Jornadas de aprendizado sugeridas
-- Requisitos de certificaêÂ§êÂ£o
+- Requisitos de certificação
 
-ê°Å¸âÅ  [Jornada Completa em 3 NêÂ­veis](docs/md/ê°Å¸Å½â%20Engenharia%20de%20Prompt_%20Jornada%20Completa%20em%203%20NêÂ­veis.md)
-- Mapa visual de progressêÂ£o
+📊 [Jornada Completa em 3 Níveis](docs/md/🎓%20Engenharia%20de%20Prompt_%20Jornada%20Completa%20em%203%20Níveis.md)
+- Mapa visual de progressão
 - Caminhos de aprendizado personalizados
-- Sistema de certificaêÂ§êÂ£o
+- Sistema de certificação
 
 ### Materiais Adicionais
 
-Todos os materiais estêÂ£o disponêÂ­veis em duas versêÂµes:
-- **Markdown:** Para leitura online e navegaêÂ§êÂ£o pelo GitHub
+Todos os materiais estão disponíveis em duas versões:
+- **Markdown:** Para leitura online e navegação pelo GitHub
 - **PDF:** Para download e estudo offline
 
-ê°Å¸âÂ Acesse a [pasta de documentos Markdown](docs/md/) ou [pasta de PDFs](docs/pdf/)
+📁 Acesse a [pasta de documentos Markdown](docs/md/) ou [pasta de PDFs](docs/pdf/)
 
 ---
 
-## ê°Å¸Å½Â¨ Plataforma Web
+## 🎨 Plataforma Web
 
-### ê°Å¸Å¡Â§ Site em Desenvolvimento
+### 🚧 Site em Desenvolvimento
 
-Estamos criando uma plataforma web elegante e interativa para melhorar sua experiêÂªncia de aprendizado!
+Estamos criando uma plataforma web elegante e interativa para melhorar sua experiência de aprendizado!
 
 **Funcionalidades planejadas:**
-- ê¢Åâ¦ Interface moderna e responsiva
-- ê¢Åâ¦ NavegaêÂ§êÂ£o intuitiva entre nêÂ­veis e mêÂ³dulos
-- ê¢Åâ¦ Indicadores de progresso
-- ê¢Åâ¦ Acesso rêÂ¡pido a todos os materiais
-- ê¢Åâ¦ 100% gratuito e hospedado no GitHub Pages
+- ✅ Interface moderna e responsiva
+- ✅ Navegação intuitiva entre níveis e módulos
+- ✅ Indicadores de progresso
+- ✅ Acesso rápido a todos os materiais
+- ✅ 100% gratuito e hospedado no GitHub Pages
 
-### ê°Å¸âºÂ ê¯Â¸Â Para Desenvolvedores
+### 🛠️ Para Desenvolvedores
 
 Quer ajudar a construir a plataforma?
 
-1. **EspecificaêÂ§êÂ£o UX/UI:** [docs/front-end-spec.md](docs/front-end-spec.md)
+1. **Especificação UX/UI:** [docs/front-end-spec.md](docs/front-end-spec.md)
    - Design completo da interface
-   - Componentes e fluxos de usuêÂ¡rio
+   - Componentes e fluxos de usuário
    - Guidelines de acessibilidade
 
-2. **Prompt de IA para GeraêÂ§êÂ£o:** [docs/ai-ui-generation-prompt.md](docs/ai-ui-generation-prompt.md)
+2. **Prompt de IA para Geração:** [docs/ai-ui-generation-prompt.md](docs/ai-ui-generation-prompt.md)
    - Use com v0.dev, Bolt.new ou Claude
    - Gera o site completo automaticamente
    - Pronto para deploy no GitHub Pages
@@ -182,85 +178,85 @@ Quer ajudar a construir a plataforma?
 git clone https://github.com/linnoff88-dev/FEP.git
 cd FEP
 # Leia docs/front-end-spec.md para entender o design
-# Use docs/ai-ui-generation-prompt.md para gerar o cêÂ³digo
+# Use docs/ai-ui-generation-prompt.md para gerar o código
 ```
 
 ---
 
-## ê°Å¸âÅ  Estrutura do Curso
+## 📊 Estrutura do Curso
 
 ```
 FEP - Engenharia de Prompt
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸ÅÅ¸ NêÂ­vel Iniciante (12-15h)
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ MêÂ³dulo 1: Fundamentos (4-6h)
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ MêÂ³dulo 2: TêÂ©cnicas Fundamentais (8-10h)
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ ê¢Å¡Â¡ NêÂ­vel TêÂ©cnico (35-45h)
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ MêÂ³dulo 3: TêÂ©cnicas IntermediêÂ¡rias (8-10h)
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ MêÂ³dulo 4: TêÂ©cnicas AvanêÂ§adas (10-12h)
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ MêÂ³dulo 5: Engenharia de Contexto e RAG (8-10h)
-ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ ê°Å¸ââ NêÂ­vel Masterclass (50-60h)
-    ê¢âÅê¢ââ¬ê¢ââ¬ MêÂ³dulo 6: Agentes - Fundamentos (10-12h)
-    ê¢âÅê¢ââ¬ê¢ââ¬ MêÂ³dulo 7: Agentes AvanêÂ§ados (10-12h)
-    ê¢ââê¢ââ¬ê¢ââ¬ MêÂ³dulo 8: Masterclasses (12-15h)
+│
+├── 🌟 Nível Iniciante (12-15h)
+│   ├── Módulo 1: Fundamentos (4-6h)
+│   └── Módulo 2: Técnicas Fundamentais (8-10h)
+│
+├── ⚡ Nível Técnico (35-45h)
+│   ├── Módulo 3: Técnicas Intermediárias (8-10h)
+│   ├── Módulo 4: Técnicas Avançadas (10-12h)
+│   └── Módulo 5: Engenharia de Contexto e RAG (8-10h)
+│
+└── 👑 Nível Masterclass (50-60h)
+    ├── Módulo 6: Agentes - Fundamentos (10-12h)
+    ├── Módulo 7: Agentes Avançados (10-12h)
+    └── Módulo 8: Masterclasses (12-15h)
 ```
 
-**Tempo total:** 97-120 horas de conteêÂºdo estruturado
+**Tempo total:** 97-120 horas de conteúdo estruturado
 
 ---
 
-## ê°Å¸Å½â CertificaêÂ§êÂ£o
+## 🎓 Certificação
 
-Complete cada nêÂ­vel para obter certificados:
+Complete cada nível para obter certificados:
 
-### ê°Å¸ÅÅ¸ Certificado Iniciante
+### 🌟 Certificado Iniciante
 **Requisitos:**
-- Completar 80% dos exercêÂ­cios dos MêÂ³dulos 1-2
-- Demonstrar compreensêÂ£o dos conceitos fundamentais
+- Completar 80% dos exercícios dos Módulos 1-2
+- Demonstrar compreensão dos conceitos fundamentais
 
-### ê¢Å¡Â¡ Certificado TêÂ©cnico
+### ⚡ Certificado Técnico
 **Requisitos:**
-- Completar 3 projetos prêÂ¡ticos
+- Completar 3 projetos práticos
 - Implementar um sistema RAG funcional
-- Demonstrar conhecimentos de seguranêÂ§a
+- Demonstrar conhecimentos de segurança
 
-### ê°Å¸ââ Certificado Master
+### 👑 Certificado Master
 **Requisitos:**
 - Completar todos os projetos das masterclasses
-- Design e implementaêÂ§êÂ£o de sistema completo
-- ContribuiêÂ§êÂ£o para o campo (inovaêÂ§êÂ£o/publicaêÂ§êÂ£o)
+- Design e implementação de sistema completo
+- Contribuição para o campo (inovação/publicação)
 
 ---
 
-## ê°Å¸âÂºê¯Â¸Â Caminhos de Aprendizado
+## 🗺️ Caminhos de Aprendizado
 
 ### Caminho 1: Jornada Completa (Recomendado)
 ```
-Iniciante (12-15h) ê¢â â TêÂ©cnico (35-45h) ê¢â â Masterclass (50-60h)
-Total: 97-120 horas | DuraêÂ§êÂ£o: 12-16 semanas
-Melhor para: DomêÂ­nio completo do zero
+Iniciante (12-15h) → Técnico (35-45h) → Masterclass (50-60h)
+Total: 97-120 horas | Duração: 12-16 semanas
+Melhor para: Domínio completo do zero
 ```
 
 ### Caminho 2: Jornada Acelerada
 ```
-RevisêÂ£o Iniciante (4h) ê¢â â TêÂ©cnico (20h) ê¢â â Masterclass (40h)
-Total: 64 horas | DuraêÂ§êÂ£o: 8-10 semanas
-Melhor para: Quem jêÂ¡ tem experiêÂªncia com IA/LLMs
+Revisão Iniciante (4h) → Técnico (20h) → Masterclass (40h)
+Total: 64 horas | Duração: 8-10 semanas
+Melhor para: Quem já tem experiência com IA/LLMs
 ```
 
 ### Caminho 3: Jornada Focada
 ```
-Escolha um nêÂ­vel especêÂ­fico de acordo com suas necessidades
+Escolha um nível específico de acordo com suas necessidades
 Exemplos:
-- SêÂ³ TêÂ©cnico para uso profissional
-- SêÂ³ Masterclass para engenharia de agentes
+- Só Técnico para uso profissional
+- Só Masterclass para engenharia de agentes
 ```
 
 ---
 
-## ê°Å¸âºÂ ê¯Â¸Â Tecnologias Abordadas
+## 🛠️ Tecnologias Abordadas
 
 O curso cobre ferramentas e frameworks modernos:
 
@@ -270,148 +266,148 @@ O curso cobre ferramentas e frameworks modernos:
 - **MCP:** Model Context Protocol
 - **Agentes:** ReAct, AutoGPT, CrewAI
 - **Deployment:** CI/CD, Testing, Monitoring
-- **SeguranêÂ§a:** Prompt Injection, Jailbreaking
+- **Segurança:** Prompt Injection, Jailbreaking
 
 ---
 
-## ê°Å¸âÂ¥ Para Quem êÂ© Este Curso
+## 👥 Para Quem é Este Curso
 
-ê¢Åâ¦ **Iniciantes em IA**
-- Sem conhecimento prêÂ©vio necessêÂ¡rio
-- ProgressêÂ£o guiada passo a passo
+✅ **Iniciantes em IA**
+- Sem conhecimento prévio necessário
+- Progressão guiada passo a passo
 
-ê¢Åâ¦ **Desenvolvedores**
-- Integre LLMs em aplicaêÂ§êÂµes
-- Otimize prompts para produêÂ§êÂ£o
+✅ **Desenvolvedores**
+- Integre LLMs em aplicações
+- Otimize prompts para produção
 
-ê¢Åâ¦ **Cientistas de Dados**
+✅ **Cientistas de Dados**
 - RAG e engenharia de contexto
 - Sistemas de embeddings
 
-ê¢Åâ¦ **Pesquisadores**
-- Agentes autêÂ´nomos avanêÂ§ados
+✅ **Pesquisadores**
+- Agentes autônomos avançados
 - Extended Thinking e Multi-Agent Systems
 
-ê¢Åâ¦ **Product Managers**
-- Entenda capacidades e limitaêÂ§êÂµes
+✅ **Product Managers**
+- Entenda capacidades e limitações
 - Planeje features baseadas em IA
 
 ---
 
-## ê°Å¸ââ Estrutura do RepositêÂ³rio
+## 📂 Estrutura do Repositório
 
 ```
-arckhe-fep/
-ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # VocêÂª estêÂ¡ aqui!
-ê¢âÅê¢ââ¬ê¢ââ¬ docs/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ md/                            # ConteêÂºdo em Markdown
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸Å½â Engenharia de Prompt_ Jornada Completa em 3 NêÂ­veis.md
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸ÅÅ¸ Curso Iniciante Completo_ Fundamentos.md
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ê¢Å¡Â¡ Curso TêÂ©cnico_ AplicaêÂ§êÂµes PrêÂ¡ticas.md
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ê°Å¸ââ Masterclass_ Engenharia de Agentes.md
-ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ ExercêÂ­cios PrêÂ¡ticos e Projetos.md
-ê¢ââ   ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ *.png                      # Diagramas e imagens
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ pdf/                           # ConteêÂºdo em PDF
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ front-end-spec.md              # EspecificaêÂ§êÂ£o UX/UI
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ ai-ui-generation-prompt.md     # Prompt para gerar site
-ê¢âÅê¢ââ¬ê¢ââ¬ .bmad-core/                        # Infraestrutura de gestêÂ£o do projeto
-ê¢âÅê¢ââ¬ê¢ââ¬ package.json                       # Metadados do projeto
-ê¢ââê¢ââ¬ê¢ââ¬ LICENSE                            # LicenêÂ§a MIT
+FEP/
+├── README.md                          # Você está aqui!
+├── docs/
+│   ├── md/                            # Conteúdo em Markdown
+│   │   ├── 🎓 Engenharia de Prompt_ Jornada Completa em 3 Níveis.md
+│   │   ├── 🌟 Curso Iniciante Completo_ Fundamentos.md
+│   │   ├── ⚡ Curso Técnico_ Aplicações Práticas.md
+│   │   ├── 👑 Masterclass_ Engenharia de Agentes.md
+│   │   ├── Exercícios Práticos e Projetos.md
+│   │   └── *.png                      # Diagramas e imagens
+│   ├── pdf/                           # Conteúdo em PDF
+│   ├── front-end-spec.md              # Especificação UX/UI
+│   └── ai-ui-generation-prompt.md     # Prompt para gerar site
+├── .bmad-core/                        # Infraestrutura de gestão do projeto
+├── package.json                       # Metadados do projeto
+└── LICENSE                            # Licença MIT
 ```
 
 ---
 
-## ê°Å¸Â¤Â Como Contribuir
+## 🤝 Como Contribuir
 
-ContribuiêÂ§êÂµes sêÂ£o bem-vindas! Aqui estêÂ¡ como vocêÂª pode ajudar:
+Contribuições são bem-vindas! Aqui está como você pode ajudar:
 
 ### 1. Reportar Erros
-- Encontrou um erro no conteêÂºdo? [Abra uma issue](https://github.com/linnoff88-dev/arckhe-fep/issues)
-- SugestêÂµes de melhoria sêÂ£o sempre bem-vindas!
+- Encontrou um erro no conteúdo? [Abra uma issue](https://github.com/linnoff88-dev/FEP/issues)
+- Sugestões de melhoria são sempre bem-vindas!
 
-### 2. Melhorar o ConteêÂºdo
-- Fork o repositêÂ³rio
-- FaêÂ§a suas alteraêÂ§êÂµes
+### 2. Melhorar o Conteúdo
+- Fork o repositório
+- Faça suas alterações
 - Envie um Pull Request
 
 ### 3. Criar a Plataforma Web
-- Use as especificaêÂ§êÂµes em `docs/front-end-spec.md`
+- Use as especificações em `docs/front-end-spec.md`
 - Ou gere automaticamente com `docs/ai-ui-generation-prompt.md`
 - Deploy no GitHub Pages
 
 ### 4. Traduzir
 - Ajude a traduzir o curso para outros idiomas
-- Mantenha a estrutura e formataêÂ§êÂ£o
+- Mantenha a estrutura e formatação
 
 ### 5. Compartilhar
-- ê¢Â­Â DêÂª uma estrela no repositêÂ³rio
-- ê°Å¸ââ Compartilhe com amigos e colegas
-- ê°Å¸âÂ± Divulgue nas redes sociais
+- ⭐ Dê uma estrela no repositório
+- 🔗 Compartilhe com amigos e colegas
+- 📱 Divulgue nas redes sociais
 
 ---
 
-## ê°Å¸âÅ LicenêÂ§a
+## 📜 Licença
 
-Este projeto estêÂ¡ licenciado sob a **MIT License** - veja o arquivo [LICENSE](LICENSE) para detalhes.
+Este projeto está licenciado sob a **MIT License** - veja o arquivo [LICENSE](LICENSE) para detalhes.
 
 **Em resumo:**
-- ê¢Åâ¦ Uso comercial permitido
-- ê¢Åâ¦ ModificaêÂ§êÂ£o permitida
-- ê¢Åâ¦ DistribuiêÂ§êÂ£o permitida
-- ê¢Åâ¦ Uso privado permitido
+- ✅ Uso comercial permitido
+- ✅ Modificação permitida
+- ✅ Distribuição permitida
+- ✅ Uso privado permitido
 
 ---
 
-## ê¢ÅÂê¯Â¸Â Autor
+## ✍️ Autor
 
 **Manus** - Especialista em Engenharia de Prompt
 
-ê°Å¸âÂ§ **Contato:** linnoff88-dev@gmail.com
-ê°Å¸ââ **GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
+📧 **Contato:** linnoff88-dev@gmail.com
+🔗 **GitHub:** [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
-## ê°Å¸ÅÅ¸ Agradecimentos
+## 🌟 Agradecimentos
 
 Obrigado por escolher o FEP para sua jornada em Engenharia de Prompt!
 
-Se este curso foi êÂºtil para vocêÂª:
-- ê¢Â­Â Deixe uma estrela no repositêÂ³rio
-- ê°Å¸Ââº Reporte bugs e sugira melhorias
-- ê°Å¸Â¤Â Contribua com cêÂ³digo ou conteêÂºdo
-- ê°Å¸âÂ¢ Compartilhe com outros aprendizes
+Se este curso foi útil para você:
+- ⭐ Deixe uma estrela no repositório
+- 🐛 Reporte bugs e sugira melhorias
+- 🤝 Contribua com código ou conteúdo
+- 📢 Compartilhe com outros aprendizes
 
 ---
 
-## ê°Å¸âÅ¾ Suporte
+## 📞 Suporte
 
 Precisa de ajuda?
 
-- ê°Å¸ââ **DocumentaêÂ§êÂ£o:** Leia os materiais do curso
-- ê°Å¸âÂ¬ **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fep/issues)
-- ê°Å¸âÂ§ **Email:** linnoff88-dev@gmail.com
+- 📖 **Documentação:** Leia os materiais do curso
+- 💬 **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/FEP/issues)
+- 📧 **Email:** linnoff88-dev@gmail.com
 
 ---
 
-## ê°Å¸ââê¯Â¸Â Roadmap
+## 🗓️ Roadmap
 
-### ê¢Åâ¦ VersêÂ£o 1.0 (Atual)
-- [x] ConteêÂºdo completo dos 8 mêÂ³dulos
-- [x] ExercêÂ­cios prêÂ¡ticos
-- [x] VersêÂµes Markdown e PDF
-- [x] EspecificaêÂ§êÂ£o UX/UI
-- [x] Prompt de geraêÂ§êÂ£o de IA
+### ✅ Versão 1.0 (Atual)
+- [x] Conteúdo completo dos 8 módulos
+- [x] Exercícios práticos
+- [x] Versões Markdown e PDF
+- [x] Especificação UX/UI
+- [x] Prompt de geração de IA
 
-### ê°Å¸Å¡Â§ VersêÂ£o 2.0 (Em desenvolvimento)
+### 🚧 Versão 2.0 (Em desenvolvimento)
 - [ ] Plataforma web interativa
 - [ ] Sistema de progresso
-- [ ] Quiz e avaliaêÂ§êÂµes
-- [ ] FêÂ³rum de discussêÂ£o
+- [ ] Quiz e avaliações
+- [ ] Fórum de discussão
 - [ ] Certificados digitais
 
-### ê°Å¸âÂ® Futuro
-- [ ] VêÂ­deo aulas
-- [ ] SessêÂµes ao vivo
+### 🔮 Futuro
+- [ ] Vídeo aulas
+- [ ] Sessões ao vivo
 - [ ] Comunidade Discord
 - [ ] Projetos open source guiados
 - [ ] Bootcamp intensivo
@@ -420,21 +416,14 @@ Precisa de ajuda?
 
 <div align="center">
 
-### ê°Å¸Å½Â¯ Comece sua jornada agora!
+### 🎯 Comece sua jornada agora!
 
-[ê°Å¸ÅÅ¸ NêÂ­vel Iniciante](docs/md/ê¢ÅÂ¨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) | [ê¢Å¡Â¡ NêÂ­vel TêÂ©cnico](docs/md/ê¢Å¡Â¡%20Curso%20TêÂ©cnico_%20AplicaêÂ§êÂµes%20PrêÂ¡ticas%20de%20Engenharia%20de%20Prompt.md) | [ê°Å¸ââ Masterclass](docs/md/ê°Å¸ââ%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20AvanêÂ§ado.md)
+[🌟 Nível Iniciante](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) | [⚡ Nível Técnico](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md) | [👑 Masterclass](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md)
 
 ---
 
-**Feito com ê¢ÂÂ¤ê¯Â¸Â para a comunidade de IA em PortuguêÂªs**
+**Feito com ❤️ para a comunidade de IA em Português**
 
 [![Star on GitHub](https://img.shields.io/github/stars/linnoff88-dev/FEP?style=social)](https://github.com/linnoff88-dev/FEP)
 
-</div>
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
 </div>
