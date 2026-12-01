@@ -1,8 +1,8 @@
 # ê°Å¸Å½â FEP - Fundamentos e Engenharia de Prompt
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -301,7 +301,7 @@ O curso cobre ferramentas e frameworks modernos:
 ## ê°Å¸ââ Estrutura do RepositêÂ³rio
 
 ```
-FEP/
+arckhe-fep/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # VocêÂª estêÂ¡ aqui!
 ê¢âÅê¢ââ¬ê¢ââ¬ docs/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ md/                            # ConteêÂºdo em Markdown
@@ -326,7 +326,7 @@ FEP/
 ContribuiêÂ§êÂµes sêÂ£o bem-vindas! Aqui estêÂ¡ como vocêÂª pode ajudar:
 
 ### 1. Reportar Erros
-- Encontrou um erro no conteêÂºdo? [Abra uma issue](https://github.com/linnoff88-dev/FEP/issues)
+- Encontrou um erro no conteêÂºdo? [Abra uma issue](https://github.com/linnoff88-dev/arckhe-fep/issues)
 - SugestêÂµes de melhoria sêÂ£o sempre bem-vindas!
 
 ### 2. Melhorar o ConteêÂºdo
@@ -388,7 +388,7 @@ Se este curso foi êÂºtil para vocêÂª:
 Precisa de ajuda?
 
 - ê°Å¸ââ **DocumentaêÂ§êÂ£o:** Leia os materiais do curso
-- ê°Å¸âÂ¬ **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/FEP/issues)
+- ê°Å¸âÂ¬ **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fep/issues)
 - ê°Å¸âÂ§ **Email:** linnoff88-dev@gmail.com
 
 ---
@@ -435,6 +435,6 @@ Precisa de ajuda?
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

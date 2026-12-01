@@ -135,7 +135,7 @@ O FEP (Fundamentos e Engenharia de Prompt) é uma plataforma educacional estáti
 ### Diretório Root
 
 ```
-FEP/
+arckhe-fep/
 ├── index.html                  # Homepage principal
 ├── nivel-iniciante.html        # Página do nível Iniciante
 ├── nivel-tecnico.html          # Página do nível Técnico
