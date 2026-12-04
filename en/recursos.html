@@ -1,15 +1,35 @@
-<!DOCTYPE html>
-
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="fep" name="ARCKHÉ-course"/>
-<script data-ARCKHÉ-antifouc="">
-    (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})();
-    </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{
+<!DOCTYPE html> <html lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="fep" name="ARCKHÉ-course"> <script data-arckhé-antifouc=""> (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})(); </script> <script data-arckhé-manifest="" type="application/json"> {
   "course": "fep",
   "tracks": [
     {
@@ -36,7 +56,7 @@
         },
         {
           "id": "1-4",
-          "title": "Módulo 1-4: Formataçêo de Outputs",
+          "title": "Módulo 1-4: Formatação de Outputs",
           "topics": 6,
           "href": "conteudo/iniciante/modulo4-completo.html"
         },
@@ -84,7 +104,7 @@
         },
         {
           "id": "2-6",
-          "title": "Módulo 2-6: Contexto, RAG e Produçêo",
+          "title": "Módulo 2-6: Contexto, RAG e Produção",
           "topics": 7,
           "href": "conteudo/tecnico/modulo6-completo.html"
         }
@@ -102,7 +122,7 @@
         },
         {
           "id": "3-2",
-          "title": "Módulo 3-2: Gestêo de Long Context",
+          "title": "Módulo 3-2: Gestão de Long Context",
           "topics": 6,
           "href": "conteudo/avancado/modulo2-completo.html"
         },
@@ -114,7 +134,7 @@
         },
         {
           "id": "3-4",
-          "title": "Módulo 3-4: Orquestraçêo de Contexto e Skills",
+          "title": "Módulo 3-4: Orquestração de Contexto e Skills",
           "topics": 6,
           "href": "conteudo/avancado/modulo4-completo.html"
         },
@@ -126,7 +146,7 @@
         },
         {
           "id": "3-6",
-          "title": "Módulo 3-6: Preparaçêo para a Masterclass",
+          "title": "Módulo 3-6: Preparação para a Masterclass",
           "topics": 6,
           "href": "conteudo/avancado/modulo6-completo.html"
         }
@@ -162,7 +182,7 @@
         },
         {
           "id": "4-5",
-          "title": "Módulo 4-5: Avaliaçêo, Segurança e Observabilidade",
+          "title": "Módulo 4-5: Avaliação, Segurança e Observabilidade",
           "topics": 6,
           "href": "conteudo/masterclass/modulo5-completo.html"
         },
@@ -175,18 +195,9 @@
       ]
     }
   ]
-}
-    </script>
-<script>
-        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+} </script> <script> if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
             document.documentElement.classList.add('dark');
-        }
-    </script>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Additional Resources | FEP</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-        tailwind.config = {
+        } </script> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>Additional Resources | FEP</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = {
             darkMode: 'class',
             theme: {
                 extend: {
@@ -200,379 +211,7 @@
                     }
                 }
             }
-        }
-    </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<style>
-        body { font-family: 'Inter', sans-serif; }
-
-        /* ARCKHÉ Light Mode Overrides - Base */
-        html:not(.dark) body { background-color: #f8fafc; }
-        html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-        html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-        html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-        html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-        html:not(.dark) .text-neutral-100 { color: #111827; }
-        html:not(.dark) .text-neutral-300 { color: #4b5563; }
-        html:not(.dark) .text-neutral-400 { color: #6b7280; }
-        html:not(.dark) .text-neutral-500 { color: #59616c; }
-        html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-        html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-
-        /* ARCKHÉ Light Mode - All trilha accents (this page references all 4) */
-        html:not(.dark) .text-emerald-400 { color: #059669; }
-        html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
-        html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
-        html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
-        html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
-
-        html:not(.dark) .text-blue-400 { color: #2563eb; }
-        html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
-        html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
-        html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
-        html:not(.dark) .hover\:text-blue-400:hover { color: #2563eb; }
-
-        html:not(.dark) .text-purple-400 { color: #7c3aed; }
-        html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
-        html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
-        html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
-        html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
-
-        html:not(.dark) .text-amber-400 { color: #6C67BD; }
-        html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
-        html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
-        html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
-        html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
-
-        html:not(.dark) .text-pink-400 { color: #db2777; }
-        html:not(.dark) .text-indigo-400 { color: #4f46e5; }
-
-        /* ARCKHÉ Light Mode - Remove gradients */
-        html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-
-        /* ARCKHÉ Light Mode - Special colors */
-        html:not(.dark) .text-primary { color: #6C67BD; }
-        html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-        html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
-        html:not(.dark) .text-sky-400 { color: #697B93; }
-        html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-        html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-        html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
-
-        /* ARCKHÉ Light Mode - Nav */
-        html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="../assets/learn.css" rel="stylesheet"/>
-<link href="../assets/v2.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen" data-ARCKHÉ-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../recursos.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="recursos.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/recursos.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="ARCKHÉ-skip" href="#conteudo">Skip to content</a>
-<nav aria-label="Main navigation" class="ARCKHÉ-v2-nav">
-<div class="ARCKHÉ-v2-nav__inner">
-<div class="ARCKHÉ-v2-brand">
-<a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a>
-<span aria-hidden="true" class="ARCKHÉ-v2-brand__sep">|</span>
-<a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
-</div>
-<div aria-label="Paths" class="ARCKHÉ-v2-links"><a class="ARCKHÉ-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Beginner</span></a><a class="ARCKHÉ-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Technical</span></a><a class="ARCKHÉ-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Advanced</span></a><a class="ARCKHÉ-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div>
-<div class="ARCKHÉ-v2-actions">
-<button class="ARCKHÉ-v2-action" data-ARCKHÉ-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">My journey</span><span class="ARCKHÉ-v2-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span></button>
-<button aria-expanded="false" class="ARCKHÉ-v2-action" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Appearance</span></button>
-<button aria-label="Toggle theme" class="ARCKHÉ-v2-action" data-ARCKHÉ-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Theme</span></button>
-</div>
-</div>
-<div aria-label="Appearance Preferences" class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-ARCKHÉ-appearance="" data-open="false">
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Theme</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Dark</button><button data-ARCKHÉ-set-theme="claro" type="button">Clear</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button><button data-ARCKHÉ-set-theme="foco" type="button">Focus</button><button data-ARCKHÉ-set-theme="contraste" type="button">Contrast</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Source and size</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">System</button><button data-ARCKHÉ-set-font="leitura" type="button">Reading</button><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Reading</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Narrow</button><button data-ARCKHÉ-set-linewidth="68" type="button">Medium</button><button data-ARCKHÉ-set-linewidth="75" type="button">Broad</button><button data-ARCKHÉ-set-leading="1.45" type="button">Compact</button><button data-ARCKHÉ-set-leading="1.7" type="button">Comfortable</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Accent</span><div class="ARCKHÉ-accent-grid">
-<button aria-label="Emerald" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Blue" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Purple" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Amber" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Pink" data-ARCKHÉ-set-accent="rose" type="button"></button>
-</div></div>
-</div>
-</nav>
-<!-- NAVIGATION -->
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600" data-v2-legacy-nav="">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-3">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">🎯</span>
-<span class="font-bold text-lg hidden sm:inline">FEP</span>
-</a>
-<span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</div>
-<div class="flex items-center space-x-2">
-<a class="text-sm text-neutral-400 hover:text-yellow-300 transition-colors" href="index.html">← Home</a>
-<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
-<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-</svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
-<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
-</svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="conteudo">
-<aside aria-label="This page's progress" class="ARCKHÉ-v2-page-tools">
-<div><div class="ARCKHÉ-v2-page-tools__eyebrow">FEP Course</div><div class="ARCKHÉ-v2-page-tools__title">Your Prompt Engineering Journey</div><div class="ARCKHÉ-v2-page-tools__counter" data-ARCKHÉ-section-counter=""></div></div>
-<div aria-label="Progress: Your Prompt Engineering Journey" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-v2-meter" data-ARCKHÉ-meter="curso" role="progressbar">
-<div class="ARCKHÉ-v2-meter__row"><span data-ARCKHÉ-meter-frac="">0 of 0</span><strong data-ARCKHÉ-meter-pct="">0%</strong></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-</div>
-</aside>
-<!-- Breadcrumb -->
-<nav class="mb-6 text-sm text-neutral-400">
-<a class="hover:text-yellow-300" href="index.html">Start</a>
-<span class="mx-2">/</span>
-<span class="text-neutral-300">Additional Resources</span>
-</nav>
-<!-- Header -->
-<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 rounded-2xl border border-dark-600 p-8 mb-12 text-center">
-<div class="text-6xl mb-4">🎁</div>
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">RESOURCES</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-3">Additional Resources</h1>
-<p class="text-lg text-neutral-400 max-w-2xl mx-auto">Extra materials to boost your learning in Prompt Engineering</p>
-</header>
-<!-- Resources Grid -->
-<div class="grid md:grid-cols-2 gap-6 mb-12">
-<!-- 100 Prompts Essenciais -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden hover:border-purple-500/30 transition-colors">
-<div class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 p-6 border-b border-dark-600">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-3">LIBRARY</span>
-<div class="text-5xl mb-3">📚</div>
-<h2 class="text-2xl font-bold mb-2">100 Essential Prompts</h2>
-<p class="text-neutral-400 text-sm">Interactive library with the most important prompts</p>
-</div>
-<div class="p-6">
-<h3 class="font-semibold text-neutral-100 mb-3">What you'll find:</h3>
-<ul class="space-y-2 text-sm text-neutral-300 mb-6">
-<li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>100 prompts in 8 categories</span></li>
-<li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Search and filter system</span></li>
-<li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Copy Templates in 1 Click</span></li>
-<li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Favorites system</span></li>
-<li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Practical examples by prompt</span></li>
-</ul>
-<div class="bg-purple-500/10 border border-purple-500/30 rounded-lg p-3 mb-4">
-<div class="text-xs text-purple-400">
-<strong>159 topics analyzed</strong> • 1.576.042 characters processed
-                        </div>
-</div>
-<div class="flex flex-col gap-2">
-<a class="block w-full text-center px-4 py-2 bg-purple-600 hover:bg-purple-500 text-white text-sm font-semibold rounded-lg transition-colors" href="100-prompts.html">
-                            Access Library →
-                        </a>
-<div class="grid grid-cols-2 gap-2">
-<a class="text-center px-3 py-2 border border-purple-500/30 text-purple-400 text-xs font-semibold rounded-lg hover:bg-purple-500/10" href="../docs/100prompts/📚 Os 100 Prompts Mais Importantes_ Guia Completo Classificado.md">
-                                📖 Markdown
-                            </a>
-<a class="text-center px-3 py-2 border border-purple-500/30 text-purple-400 text-xs font-semibold rounded-lg hover:bg-purple-500/10" href="../docs/100prompts/📚_Os_100_Prompts_Mais_Importantes_Guia_Completo_Classificado.pdf">
-                                📄 PDF
-                            </a>
-</div>
-</div>
-</div>
-</div>
-<!-- Guia GPT-5.5 (NOVO) -->
-<div class="bg-dark-800 rounded-xl border border-amber-500/40 overflow-hidden hover:border-amber-500/60 transition-colors relative" id="gpt55">
-<div class="absolute top-3 right-3 z-10 bg-primary text-dark-900 text-xs font-bold px-3 py-1 rounded-full">
-                    NEW • Apr/2026
-                </div>
-<div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 p-6 border-b border-dark-600">
-<span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-3">OFFICIAL GUIDE</span>
-<div class="text-5xl mb-3">🚀</div>
-<h2 class="text-2xl font-bold mb-2">GPT-5.5 Prompting Guide</h2>
-<p class="text-neutral-400 text-sm">Outcome-first: OpenAI's new prompting philosophy</p>
-</div>
-<div class="p-6">
-<h3 class="font-semibold text-neutral-100 mb-3">What you'll find:</h3>
-<ul class="space-y-2 text-sm text-neutral-300 mb-6">
-<li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Outcome-first super prompt (replaces process-heavy)</span></li>
-<li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Personality vs Collaboration Style</span></li>
-<li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Retrieval Budget and Stopping Conditions</span></li>
-<li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Reasoning effort (minimal/low/medium/high)</span></li>
-<li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Migration roadmap 5.1 → 5.5</span></li>
-</ul>
-<div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-3 mb-4">
-<div class="text-xs text-amber-400">
-<strong>Released on 04/23/2026</strong> • Based on official OpenAI documentation
-                        </div>
-</div>
-<div class="flex flex-col gap-2">
-<a class="block w-full text-center px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold rounded-lg transition-colors" href="https://developers.openai.com/api/docs/guides/prompt-guidance" target="_blank">
-                            Access the Official OpenAI Guide →
-                        </a>
-<div class="grid grid-cols-3 gap-2">
-<a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/superprompt.txt">
-                                📋 Super Prompt
-                            </a>
-<a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/5prompts.txt">
-                                🎯 5 Templates
-                            </a>
-<a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/guidebook.txt">
-                                📚 Guidebook
-                            </a>
-</div>
-</div>
-</div>
-</div>
-<!-- Guia GPT-5.1 (Legacy) -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden hover:border-pink-500/30 transition-colors md:col-span-2" id="gpt51">
-<div class="bg-gradient-to-br from-pink-900/20 via-dark-800 to-dark-800 p-6 border-b border-dark-600">
-<div class="flex items-center justify-between mb-3">
-<span class="inline-block px-3 py-1 bg-pink-500/20 text-pink-400 text-xs font-semibold rounded-full">HISTORICAL REFERENCE</span>
-<span class="text-xs text-neutral-500">Previous model • Nov/2025</span>
-</div>
-<div class="flex items-start gap-4">
-<div class="text-4xl">🎓</div>
-<div>
-<h2 class="text-xl font-bold mb-1">GPT-5.1 Prompting Guide</h2>
-<p class="text-neutral-400 text-sm">Kept as a reference. The 5.1 "process-heavy" paradigm was replaced by the 5.5 "outcome-first" approach—see the card above for the current version.</p>
-</div>
-</div>
-</div>
-<div class="p-6">
-<div class="grid md:grid-cols-2 gap-6">
-<div>
-<h3 class="font-semibold text-neutral-100 mb-3 text-sm">Guide content 5.1:</h3>
-<ul class="space-y-2 text-sm text-neutral-300">
-<li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Solution Persistence Prompting</span></li>
-<li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Metaprompting for debugging</span></li>
-<li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Tool Usage Hierarchies</span></li>
-<li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Feedback Loops &amp; Self-Correction</span></li>
-</ul>
-</div>
-<div class="flex flex-col gap-2 justify-center">
-<a class="block w-full text-center px-4 py-2 bg-dark-700 hover:bg-dark-600 text-pink-400 text-sm font-semibold rounded-lg transition-colors" href="https://cookbook.openai.com/examples/gpt-5/gpt-5-1_prompting_guide" target="_blank">
-                                OpenAI 5.1 Cookbook →
-                            </a>
-<div class="grid grid-cols-2 gap-2">
-<a class="text-center px-3 py-2 border border-pink-500/30 text-pink-400 text-xs font-semibold rounded-lg hover:bg-pink-500/10" href="../gpt51/superprompt.txt">
-                                    Super Prompt
-                                </a>
-<a class="text-center px-3 py-2 border border-pink-500/30 text-pink-400 text-xs font-semibold rounded-lg hover:bg-pink-500/10" href="../gpt51/5prompts.txt">
-                                    5 Templates
-                                </a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Categories Overview -->
-<section class="bg-dark-800 rounded-xl border border-dark-600 p-8 mb-12">
-<h2 class="text-2xl font-bold mb-6 text-center">📊 Categories of the 100 Prompts</h2>
-<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-3">
-<div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/30">
-<div class="text-2xl mb-2">🎯</div>
-<div class="font-bold text-blue-400">Fundamentals</div>
-<div class="text-xs text-neutral-400">Prompts 1–15</div>
-</div>
-<div class="bg-emerald-500/10 rounded-lg p-4 border border-emerald-500/30">
-<div class="text-2xl mb-2">✍️</div>
-<div class="font-bold text-emerald-400">Content Creation</div>
-<div class="text-xs text-neutral-400">Prompts 16–30</div>
-</div>
-<div class="bg-purple-500/10 rounded-lg p-4 border border-purple-500/30">
-<div class="text-2xl mb-2">📈</div>
-<div class="font-bold text-purple-400">Marketing and Sales</div>
-<div class="text-xs text-neutral-400">Prompts 31–45</div>
-</div>
-<div class="bg-amber-500/10 rounded-lg p-4 border border-amber-500/30">
-<div class="text-2xl mb-2">🔍</div>
-<div class="font-bold text-amber-400">Analysis and Research</div>
-<div class="text-xs text-neutral-400">Prompts 46–55</div>
-</div>
-<div class="bg-pink-500/10 rounded-lg p-4 border border-pink-500/30">
-<div class="text-2xl mb-2">💬</div>
-<div class="font-bold text-pink-400">Communication</div>
-<div class="text-xs text-neutral-400">Prompts 56–65</div>
-</div>
-<div class="bg-yellow-500/10 rounded-lg p-4 border border-yellow-500/30">
-<div class="text-2xl mb-2">🎓</div>
-<div class="font-bold text-yellow-400">Education</div>
-<div class="text-xs text-neutral-400">Prompts 66–75</div>
-</div>
-<div class="bg-red-500/10 rounded-lg p-4 border border-red-500/30">
-<div class="text-2xl mb-2">💡</div>
-<div class="font-bold text-red-400">Creativity</div>
-<div class="text-xs text-neutral-400">Prompts 76–85</div>
-</div>
-<div class="bg-indigo-500/10 rounded-lg p-4 border border-indigo-500/30">
-<div class="text-2xl mb-2">🚀</div>
-<div class="font-bold text-indigo-400">Advanced</div>
-<div class="text-xs text-neutral-400">Prompts 86–100</div>
-</div>
-</div>
-</section>
-<!-- CTA Trilhas -->
-<section class="bg-gradient-to-br from-dark-800 via-dark-800 to-dark-700 rounded-xl border border-dark-600 p-8 text-center">
-<h3 class="text-2xl font-bold mb-3">Want to learn more?</h3>
-<p class="text-neutral-400 mb-6">Explore the 4 complete Prompt Engineering tracks</p>
-<div class="flex flex-wrap gap-3 justify-start sm:justify-center">
-<a class="inline-block px-5 py-2 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/30 text-emerald-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-iniciante.html">
-                    🌟 Beginner
-                </a>
-<a class="inline-block px-5 py-2 bg-blue-500/20 hover:bg-blue-500/30 border border-blue-500/30 text-blue-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-tecnico.html">
-                    ⚡ Technical
-                </a>
-<a class="inline-block px-5 py-2 bg-purple-500/20 hover:bg-purple-500/30 border border-purple-500/30 text-purple-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-avancado.html">
-                    🎯 Advanced
-                </a>
-<a class="inline-block px-5 py-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 text-amber-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-masterclass.html">
-                    👑 Masterclass
-                </a>
-</div>
-</section>
-</main>
-<footer class="border-t border-dark-600 py-8 mt-16">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>FEP - Prompt Engineering © 2026</p>
-<p class="mt-2">
-<a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</p>
-</div>
-</footer>
-<script>
-        (function() {
+        } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#59616c}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-500\/20{background-color:rgba(5,150,105,.12)}html:not(.dark) .bg-emerald-500\/10{background-color:rgba(5,150,105,.08)}html:not(.dark) .border-emerald-500\/30{border-color:rgba(5,150,105,.25)}html:not(.dark) .hover\:text-emerald-400:hover{color:#059669}html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-500\/20{background-color:rgba(37,99,235,.12)}html:not(.dark) .bg-blue-500\/10{background-color:rgba(37,99,235,.08)}html:not(.dark) .border-blue-500\/30{border-color:rgba(37,99,235,.25)}html:not(.dark) .hover\:text-blue-400:hover{color:#2563eb}html:not(.dark) .text-purple-400{color:#7c3aed}html:not(.dark) .bg-purple-500\/20{background-color:rgba(124,58,237,.12)}html:not(.dark) .bg-purple-500\/10{background-color:rgba(124,58,237,.08)}html:not(.dark) .border-purple-500\/30{border-color:rgba(124,58,237,.25)}html:not(.dark) .hover\:text-purple-400:hover{color:#7c3aed}html:not(.dark) .text-amber-400{color:#6c67bd}html:not(.dark) .bg-amber-500\/20{background-color:rgba(217,119,6,.12)}html:not(.dark) .bg-amber-500\/10{background-color:rgba(217,119,6,.08)}html:not(.dark) .border-amber-500\/30{border-color:rgba(217,119,6,.25)}html:not(.dark) .hover\:text-amber-400:hover{color:#6c67bd}html:not(.dark) .text-pink-400{color:#db2777}html:not(.dark) .text-indigo-400{color:#4f46e5}html:not(.dark) [class*=bg-gradient-to]{background-image:none!important}html:not(.dark) .text-primary{color:#6c67bd}html:not(.dark) .bg-primary\/10{background-color:rgba(108,103,189,.12)}html:not(.dark) .border-primary\/40{border-color:rgba(108,103,189,.35)}html:not(.dark) .text-sky-400{color:#697b93}html:not(.dark) .text-yellow-400{color:#6c67bd}html:not(.dark) .hover\:text-sky-300:hover{color:#697b93}html:not(.dark) .hover\:text-yellow-300:hover{color:#6c67bd}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="../assets/learn.css" rel="stylesheet"> <link href="../assets/v2.css" rel="stylesheet"> <link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen" data-arckhé-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../recursos.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="recursos.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../es/recursos.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <a class="ARCKHÉ-skip" href="#conteudo">Skip to content</a> <nav aria-label="Main navigation" class="ARCKHÉ-v2-nav"> <div class="ARCKHÉ-v2-nav__inner"> <div class="ARCKHÉ-v2-brand"> <a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a> <span aria-hidden="true" class="ARCKHÉ-v2-brand__sep">|</span> <a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">Arckhé</a> </div> <div aria-label="Paths" class="ARCKHÉ-v2-links"><a class="ARCKHÉ-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Beginner</span></a><a class="ARCKHÉ-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Technical</span></a><a class="ARCKHÉ-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Advanced</span></a><a class="ARCKHÉ-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div> <div class="ARCKHÉ-v2-actions"> <button class="ARCKHÉ-v2-action" data-arckhé-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">My journey</span><span class="ARCKHÉ-v2-badge" data-count="0" data-arckhé-journey-badge=""></span></button> <button aria-expanded="false" class="ARCKHÉ-v2-action" data-arckhé-appearance-toggle="[data-ARCKHÉ-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Appearance</span></button> <button aria-label="Toggle theme" class="ARCKHÉ-v2-action" data-arckhé-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Theme</span></button> </div> </div> <div aria-label="Appearance Preferences" class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-arckhé-appearance="" data-open="false"> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Theme</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-theme="ARCKHÉ-dark" type="button">Dark</button><button data-arckhé-set-theme="claro" type="button">Clear</button><button data-arckhé-set-theme="sepia" type="button">Sepia</button><button data-arckhé-set-theme="foco" type="button">Focus</button><button data-arckhé-set-theme="contraste" type="button">Contrast</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Source and size</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-font="inter" type="button">Inter</button><button data-arckhé-set-font="system" type="button">System</button><button data-arckhé-set-font="leitura" type="button">Reading</button><button data-arckhé-set-fontscale="100" type="button">A</button><button data-arckhé-set-fontscale="112" type="button">A+</button><button data-arckhé-set-fontscale="125" type="button">A++</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Reading</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-linewidth="60" type="button">Narrow</button><button data-arckhé-set-linewidth="68" type="button">Medium</button><button data-arckhé-set-linewidth="75" type="button">Broad</button><button data-arckhé-set-leading="1.45" type="button">Compact</button><button data-arckhé-set-leading="1.7" type="button">Comfortable</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Accent</span><div class="ARCKHÉ-accent-grid"> <button aria-label="Emerald" data-arckhé-set-accent="emerald" type="button"></button><button aria-label="Blue" data-arckhé-set-accent="blue" type="button"></button><button aria-label="Purple" data-arckhé-set-accent="purple" type="button"></button><button aria-label="Amber" data-arckhé-set-accent="amber" type="button"></button><button aria-label="Teal" data-arckhé-set-accent="teal" type="button"></button><button aria-label="Pink" data-arckhé-set-accent="rose" type="button"></button> </div></div> </div> </nav> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600" data-v2-legacy-nav=""> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-3"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html"> <span class="text-2xl">🎯</span> <span class="font-bold text-lg hidden sm:inline">FEP</span> </a> <span class="text-neutral-600">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </div> <div class="flex items-center space-x-2"> <a class="text-sm text-neutral-400 hover:text-yellow-300 transition-colors" href="index.html">← Home</a> <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"> <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path> </svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"> <path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path> </svg> </button> </div> </div> </div> </nav> <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="conteudo"> <aside aria-label="This page's progress" class="ARCKHÉ-v2-page-tools"> <div><div class="ARCKHÉ-v2-page-tools__eyebrow">FEP Course</div><div class="ARCKHÉ-v2-page-tools__title">Your Prompt Engineering Journey</div><div class="ARCKHÉ-v2-page-tools__counter" data-arckhé-section-counter=""></div></div> <div aria-label="Progress: Your Prompt Engineering Journey" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-v2-meter" data-arckhé-meter="curso" role="progressbar"> <div class="ARCKHÉ-v2-meter__row"><span data-arckhé-meter-frac="">0 of 0</span><strong data-arckhé-meter-pct="">0%</strong></div> <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-arckhé-meter-fill=""></div></div> </div> </aside> <nav class="mb-6 text-sm text-neutral-400"> <a class="hover:text-yellow-300" href="index.html">Start</a> <span class="mx-2">/</span> <span class="text-neutral-300">Additional Resources</span> </nav> <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 rounded-2xl border border-dark-600 p-8 mb-12 text-center"> <div class="text-6xl mb-4">🎁</div> <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">RESOURCES</span> <h1 class="text-3xl sm:text-4xl font-bold mb-3">Additional Resources</h1> <p class="text-lg text-neutral-400 max-w-2xl mx-auto">Extra materials to boost your learning in Prompt Engineering</p> </header> <div class="grid md:grid-cols-2 gap-6 mb-12"> <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden hover:border-purple-500/30 transition-colors"> <div class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 p-6 border-b border-dark-600"> <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-3">LIBRARY</span> <div class="text-5xl mb-3">📚</div> <h2 class="text-2xl font-bold mb-2">100 Essential Prompts</h2> <p class="text-neutral-400 text-sm">Interactive library with the most important prompts</p> </div> <div class="p-6"> <h3 class="font-semibold text-neutral-100 mb-3">What you'll find:</h3> <ul class="space-y-2 text-sm text-neutral-300 mb-6"> <li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>100 prompts in 8 categories</span></li> <li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Search and filter system</span></li> <li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Copy Templates in 1 Click</span></li> <li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Favorites system</span></li> <li class="flex items-start"><span class="text-purple-400 mr-2">✓</span><span>Practical examples by prompt</span></li> </ul> <div class="bg-purple-500/10 border border-purple-500/30 rounded-lg p-3 mb-4"> <div class="text-xs text-purple-400"> <strong>159 topics analyzed</strong> • 1.576.042 characters processed </div> </div> <div class="flex flex-col gap-2"> <a class="block w-full text-center px-4 py-2 bg-purple-600 hover:bg-purple-500 text-white text-sm font-semibold rounded-lg transition-colors" href="100-prompts.html"> Access Library → </a> <div class="grid grid-cols-2 gap-2"> <a class="text-center px-3 py-2 border border-purple-500/30 text-purple-400 text-xs font-semibold rounded-lg hover:bg-purple-500/10" href="../docs/100prompts/📚 Os 100 Prompts Mais Importantes_ Guia Completo Classificado.md"> 📖 Markdown </a> <a class="text-center px-3 py-2 border border-purple-500/30 text-purple-400 text-xs font-semibold rounded-lg hover:bg-purple-500/10" href="../docs/100prompts/📚_Os_100_Prompts_Mais_Importantes_Guia_Completo_Classificado.pdf"> 📄 PDF </a> </div> </div> </div> </div> <div class="bg-dark-800 rounded-xl border border-amber-500/40 overflow-hidden hover:border-amber-500/60 transition-colors relative" id="gpt55"> <div class="absolute top-3 right-3 z-10 bg-primary text-dark-900 text-xs font-bold px-3 py-1 rounded-full"> NEW • Apr/2026 </div> <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 p-6 border-b border-dark-600"> <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-3">OFFICIAL GUIDE</span> <div class="text-5xl mb-3">🚀</div> <h2 class="text-2xl font-bold mb-2">GPT-5.5 Prompting Guide</h2> <p class="text-neutral-400 text-sm">Outcome-first: OpenAI's new prompting philosophy</p> </div> <div class="p-6"> <h3 class="font-semibold text-neutral-100 mb-3">What you'll find:</h3> <ul class="space-y-2 text-sm text-neutral-300 mb-6"> <li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Outcome-first super prompt (replaces process-heavy)</span></li> <li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Personality vs Collaboration Style</span></li> <li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Retrieval Budget and Stopping Conditions</span></li> <li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Reasoning effort (minimal/low/medium/high)</span></li> <li class="flex items-start"><span class="text-amber-400 mr-2">✓</span><span>Migration roadmap 5.1 → 5.5</span></li> </ul> <div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-3 mb-4"> <div class="text-xs text-amber-400"> <strong>Released on 04/23/2026</strong> • Based on official OpenAI documentation </div> </div> <div class="flex flex-col gap-2"> <a class="block w-full text-center px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold rounded-lg transition-colors" href="https://developers.openai.com/api/docs/guides/prompt-guidance" target="_blank"> Access the Official OpenAI Guide → </a> <div class="grid grid-cols-3 gap-2"> <a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/superprompt.txt"> 📋 Super Prompt </a> <a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/5prompts.txt"> 🎯 5 Templates </a> <a class="text-center px-2 py-2 border border-amber-500/30 text-amber-400 text-xs font-semibold rounded-lg hover:bg-amber-500/10" href="../gpt55/guidebook.txt"> 📚 Guidebook </a> </div> </div> </div> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden hover:border-pink-500/30 transition-colors md:col-span-2" id="gpt51"> <div class="bg-gradient-to-br from-pink-900/20 via-dark-800 to-dark-800 p-6 border-b border-dark-600"> <div class="flex items-center justify-between mb-3"> <span class="inline-block px-3 py-1 bg-pink-500/20 text-pink-400 text-xs font-semibold rounded-full">HISTORICAL REFERENCE</span> <span class="text-xs text-neutral-500">Previous model • Nov/2025</span> </div> <div class="flex items-start gap-4"> <div class="text-4xl">🎓</div> <div> <h2 class="text-xl font-bold mb-1">GPT-5.1 Prompting Guide</h2> <p class="text-neutral-400 text-sm">Kept as a reference. The 5.1 "process-heavy" paradigm was replaced by the 5.5 "outcome-first" approach—see the card above for the current version.</p> </div> </div> </div> <div class="p-6"> <div class="grid md:grid-cols-2 gap-6"> <div> <h3 class="font-semibold text-neutral-100 mb-3 text-sm">Guide content 5.1:</h3> <ul class="space-y-2 text-sm text-neutral-300"> <li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Solution Persistence Prompting</span></li> <li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Metaprompting for debugging</span></li> <li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Tool Usage Hierarchies</span></li> <li class="flex items-start"><span class="text-pink-400 mr-2">•</span><span>Feedback Loops &amp; Self-Correction</span></li> </ul> </div> <div class="flex flex-col gap-2 justify-center"> <a class="block w-full text-center px-4 py-2 bg-dark-700 hover:bg-dark-600 text-pink-400 text-sm font-semibold rounded-lg transition-colors" href="https://cookbook.openai.com/examples/gpt-5/gpt-5-1_prompting_guide" target="_blank"> OpenAI 5.1 Cookbook → </a> <div class="grid grid-cols-2 gap-2"> <a class="text-center px-3 py-2 border border-pink-500/30 text-pink-400 text-xs font-semibold rounded-lg hover:bg-pink-500/10" href="../gpt51/superprompt.txt"> Super Prompt </a> <a class="text-center px-3 py-2 border border-pink-500/30 text-pink-400 text-xs font-semibold rounded-lg hover:bg-pink-500/10" href="../gpt51/5prompts.txt"> 5 Templates </a> </div> </div> </div> </div> </div> </div> <section class="bg-dark-800 rounded-xl border border-dark-600 p-8 mb-12"> <h2 class="text-2xl font-bold mb-6 text-center">📊 Categories of the 100 Prompts</h2> <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-3"> <div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/30"> <div class="text-2xl mb-2">🎯</div> <div class="font-bold text-blue-400">Fundamentals</div> <div class="text-xs text-neutral-400">Prompts 1–15</div> </div> <div class="bg-emerald-500/10 rounded-lg p-4 border border-emerald-500/30"> <div class="text-2xl mb-2">✍️</div> <div class="font-bold text-emerald-400">Content Creation</div> <div class="text-xs text-neutral-400">Prompts 16–30</div> </div> <div class="bg-purple-500/10 rounded-lg p-4 border border-purple-500/30"> <div class="text-2xl mb-2">📈</div> <div class="font-bold text-purple-400">Marketing and Sales</div> <div class="text-xs text-neutral-400">Prompts 31–45</div> </div> <div class="bg-amber-500/10 rounded-lg p-4 border border-amber-500/30"> <div class="text-2xl mb-2">🔍</div> <div class="font-bold text-amber-400">Analysis and Research</div> <div class="text-xs text-neutral-400">Prompts 46–55</div> </div> <div class="bg-pink-500/10 rounded-lg p-4 border border-pink-500/30"> <div class="text-2xl mb-2">💬</div> <div class="font-bold text-pink-400">Communication</div> <div class="text-xs text-neutral-400">Prompts 56–65</div> </div> <div class="bg-yellow-500/10 rounded-lg p-4 border border-yellow-500/30"> <div class="text-2xl mb-2">🎓</div> <div class="font-bold text-yellow-400">Education</div> <div class="text-xs text-neutral-400">Prompts 66–75</div> </div> <div class="bg-red-500/10 rounded-lg p-4 border border-red-500/30"> <div class="text-2xl mb-2">💡</div> <div class="font-bold text-red-400">Creativity</div> <div class="text-xs text-neutral-400">Prompts 76–85</div> </div> <div class="bg-indigo-500/10 rounded-lg p-4 border border-indigo-500/30"> <div class="text-2xl mb-2">🚀</div> <div class="font-bold text-indigo-400">Advanced</div> <div class="text-xs text-neutral-400">Prompts 86–100</div> </div> </div> </section> <section class="bg-gradient-to-br from-dark-800 via-dark-800 to-dark-700 rounded-xl border border-dark-600 p-8 text-center"> <h3 class="text-2xl font-bold mb-3">Want to learn more?</h3> <p class="text-neutral-400 mb-6">Explore the 4 complete Prompt Engineering tracks</p> <div class="flex flex-wrap gap-3 justify-start sm:justify-center"> <a class="inline-block px-5 py-2 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/30 text-emerald-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-iniciante.html"> 🌟 Beginner </a> <a class="inline-block px-5 py-2 bg-blue-500/20 hover:bg-blue-500/30 border border-blue-500/30 text-blue-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-tecnico.html"> ⚡ Technical </a> <a class="inline-block px-5 py-2 bg-purple-500/20 hover:bg-purple-500/30 border border-purple-500/30 text-purple-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-avancado.html"> 🎯 Advanced </a> <a class="inline-block px-5 py-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 text-amber-400 font-semibold rounded-lg transition-colors text-sm" href="nivel-masterclass.html"> 👑 Masterclass </a> </div> </section> </main> <footer class="border-t border-dark-600 py-8 mt-16"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"> <p>FEP - Prompt Engineering © 2026</p> <p class="mt-2"> <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </p> </div> </footer> <script> (function() {
             const themeToggle = document.getElementById('theme-toggle');
             if (!themeToggle) return;
             const darkIcon = document.getElementById('theme-toggle-dark-icon');
@@ -592,10 +231,4 @@
                 darkIcon && darkIcon.classList.toggle('hidden');
                 lightIcon && lightIcon.classList.toggle('hidden');
             });
-        })();
-    </script>
-<script src="../assets/v2.js"></script>
-<script src="assets/learn.js"></script>
-<script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script>
-</body>
-</html>
+        })(); </script> <script src="../assets/v2.js"></script> <script src="assets/learn.js"></script> <script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script> </body> </html> 

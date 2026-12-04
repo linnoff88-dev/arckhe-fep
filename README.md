@@ -5,8 +5,8 @@
 > **Do Zero ao Especialista em Engenharia de Prompt e Agentes de IA**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fep/FEP/)
-[![Portuguese](https://img.shields.io/badge/Language-Portuguese-green)](https://github.com/linnoff88-dev/FEP)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fep/)
+[![Portuguese](https://img.shields.io/badge/Language-Portuguese-green)](https://github.com/linnoff88-dev/arckhe-fep)
 
 ---
 
@@ -30,7 +30,7 @@ O **FEP** é um curso completo e gratuito de **Engenharia de Prompt**, cobrindo 
 
 Escolha o nível que melhor se adequa ao seu conhecimento atual:
 
-### 🌟 [Nível Iniciante](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) (12-15 horas)
+### 🌟 [Nível Iniciante](https://linnoff88-dev.github.io/arckhe-fep/) (12-15 horas)
 
 **Para quem está começando do zero**
 
@@ -48,12 +48,12 @@ Aprenda os fundamentos de Large Language Models (LLMs) e técnicas básicas de p
 - Role Prompting e Personas
 
 **📥 Formatos:**
-- [📖 Ler no GitHub](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md)
+- [📖 Ler no GitHub](https://linnoff88-dev.github.io/arckhe-fep/)
 - [📄 Baixar PDF](docs/pdf/✨_Jornada_Iniciante_Seus_Primeiros_Passos_na_Engenharia_de_Prompt.pdf)
 
 ---
 
-### ⚡ [Nível Técnico](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md) (35-45 horas)
+### ⚡ [Nível Técnico](https://linnoff88-dev.github.io/arckhe-fep/) (35-45 horas)
 
 **Para profissionais que querem aplicar na prática**
 
@@ -74,12 +74,12 @@ Domine técnicas avançadas, engenharia de contexto e RAG para implementações 
 - Prompt Testing e A/B Evaluation
 
 **📥 Formatos:**
-- [📖 Ler no GitHub](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md)
+- [📖 Ler no GitHub](https://linnoff88-dev.github.io/arckhe-fep/)
 - [📄 Baixar PDF](docs/pdf/⚡_Curso_Técnico_Aplicações_Práticas_de_Engenharia_de_Prompt.pdf)
 
 ---
 
-### 👑 [Nível Masterclass](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md) (50-60 horas)
+### 👑 [Nível Masterclass](https://linnoff88-dev.github.io/arckhe-fep/) (50-60 horas)
 
 **Para especialistas em IA e sistemas complexos**
 
@@ -101,7 +101,7 @@ Torne-se um expert em Agentes Autônomos, Extended Thinking e o futuro da IA.
 - Segurança, Observabilidade e IA Ética
 
 **📥 Formatos:**
-- [📖 Ler no GitHub](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md)
+- [📖 Ler no GitHub](https://linnoff88-dev.github.io/arckhe-fep/)
 - [📄 Baixar PDF](docs/pdf/👑_Masterclass_Engenharia_de_Agentes_e_Contexto_Avançado.pdf)
 
 ---
@@ -110,7 +110,7 @@ Torne-se um expert em Agentes Autônomos, Extended Thinking e o futuro da IA.
 
 Pratique o que aprendeu com exercícios hands-on e projetos reais:
 
-- [🎯 Exercícios e Projetos Completos](docs/md/Exercícios%20Práticos%20e%20Projetos.md)
+- [🎯 Exercícios e Projetos Completos](https://linnoff88-dev.github.io/arckhe-fep/)
 - [📄 Baixar PDF dos Exercícios](docs/pdf/Exercícios_Práticos_e_Projetos.pdf)
 
 Os exercícios cobrem:
@@ -126,12 +126,12 @@ Os exercícios cobrem:
 
 ### Visão Geral do Curso
 
-📚 [Curso Completo - Visão Geral](docs/md/📚%20Curso%20Completo%20de%20Engenharia%20de%20Prompt.md)
+📚 [Curso Completo - Visão Geral](https://linnoff88-dev.github.io/arckhe-fep/)
 - Estrutura completa dos 8 módulos
 - Jornadas de aprendizado sugeridas
 - Requisitos de certificação
 
-📊 [Jornada Completa em 3 Níveis](docs/md/🎓%20Engenharia%20de%20Prompt_%20Jornada%20Completa%20em%203%20Níveis.md)
+📊 [Jornada Completa em 3 Níveis](https://linnoff88-dev.github.io/arckhe-fep/)
 - Mapa visual de progressão
 - Caminhos de aprendizado personalizados
 - Sistema de certificação
@@ -175,7 +175,7 @@ Quer ajudar a construir a plataforma?
 
 **Contribua:**
 ```bash
-git clone https://github.com/linnoff88-dev/FEP.git
+git clone https://github.com/linnoff88-dev/arckhe-fep.git
 cd FEP
 # Leia docs/front-end-spec.md para entender o design
 # Use docs/ai-ui-generation-prompt.md para gerar o código
@@ -322,7 +322,7 @@ FEP/
 Contribuições são bem-vindas! Aqui está como você pode ajudar:
 
 ### 1. Reportar Erros
-- Encontrou um erro no conteúdo? [Abra uma issue](https://github.com/linnoff88-dev/FEP/issues)
+- Encontrou um erro no conteúdo? [Abra uma issue](https://github.com/linnoff88-dev/arckhe-fep/issues)
 - Sugestões de melhoria são sempre bem-vindas!
 
 ### 2. Melhorar o Conteúdo
@@ -384,7 +384,7 @@ Se este curso foi útil para você:
 Precisa de ajuda?
 
 - 📖 **Documentação:** Leia os materiais do curso
-- 💬 **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/FEP/issues)
+- 💬 **Issues:** [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fep/issues)
 - 📧 **Email:** linnoff88-dev@gmail.com
 
 ---
@@ -418,12 +418,12 @@ Precisa de ajuda?
 
 ### 🎯 Comece sua jornada agora!
 
-[🌟 Nível Iniciante](docs/md/✨%20Jornada%20Iniciante_%20Seus%20Primeiros%20Passos%20na%20Engenharia%20de%20Prompt.md) | [⚡ Nível Técnico](docs/md/⚡%20Curso%20Técnico_%20Aplicações%20Práticas%20de%20Engenharia%20de%20Prompt.md) | [👑 Masterclass](docs/md/👑%20Masterclass_%20Engenharia%20de%20Agentes%20e%20Contexto%20Avançado.md)
+[🌟 Nível Iniciante](https://linnoff88-dev.github.io/arckhe-fep/) | [⚡ Nível Técnico](https://linnoff88-dev.github.io/arckhe-fep/) | [👑 Masterclass](https://linnoff88-dev.github.io/arckhe-fep/)
 
 ---
 
 **Feito com ❤️ para a comunidade de IA em Português**
 
-[![Star on GitHub](https://img.shields.io/github/stars/linnoff88-dev/FEP?style=social)](https://github.com/linnoff88-dev/FEP)
+[![Star on GitHub](https://img.shields.io/github/stars/linnoff88-dev/FEP?style=social)](https://github.com/linnoff88-dev/arckhe-fep)
 
 </div>

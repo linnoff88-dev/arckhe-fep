@@ -1,15 +1,35 @@
-<!DOCTYPE html>
-
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="fep" name="ARCKHÉ-course"/>
-<script data-ARCKHÉ-antifouc="">
-    (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})();
-    </script>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="fep" name="ARCKHÉ-course"> <script data-arckhé-antifouc=""> (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})(); </script> <script data-arckhé-manifest="" type="application/json"> {
   "course": "fep",
   "tracks": [
     {
@@ -36,7 +56,7 @@
         },
         {
           "id": "1-4",
-          "title": "Módulo 1-4: Formataçêo de Outputs",
+          "title": "Módulo 1-4: Formatação de Outputs",
           "topics": 6,
           "href": "conteudo/iniciante/modulo4-completo.html"
         },
@@ -84,7 +104,7 @@
         },
         {
           "id": "2-6",
-          "title": "Módulo 2-6: Contexto, RAG e Produçêo",
+          "title": "Módulo 2-6: Contexto, RAG e Produção",
           "topics": 7,
           "href": "conteudo/tecnico/modulo6-completo.html"
         }
@@ -102,7 +122,7 @@
         },
         {
           "id": "3-2",
-          "title": "Módulo 3-2: Gestêo de Long Context",
+          "title": "Módulo 3-2: Gestão de Long Context",
           "topics": 6,
           "href": "conteudo/avancado/modulo2-completo.html"
         },
@@ -114,7 +134,7 @@
         },
         {
           "id": "3-4",
-          "title": "Módulo 3-4: Orquestraçêo de Contexto e Skills",
+          "title": "Módulo 3-4: Orquestração de Contexto e Skills",
           "topics": 6,
           "href": "conteudo/avancado/modulo4-completo.html"
         },
@@ -126,7 +146,7 @@
         },
         {
           "id": "3-6",
-          "title": "Módulo 3-6: Preparaçêo para a Masterclass",
+          "title": "Módulo 3-6: Preparação para a Masterclass",
           "topics": 6,
           "href": "conteudo/avancado/modulo6-completo.html"
         }
@@ -162,7 +182,7 @@
         },
         {
           "id": "4-5",
-          "title": "Módulo 4-5: Avaliaçêo, Segurança e Observabilidade",
+          "title": "Módulo 4-5: Avaliação, Segurança e Observabilidade",
           "topics": 6,
           "href": "conteudo/masterclass/modulo5-completo.html"
         },
@@ -175,18 +195,9 @@
       ]
     }
   ]
-}
-    </script>
-<script>
-      if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+} </script> <script> if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
         document.documentElement.classList.add('dark');
-      }
-    </script>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Nível Avançado | FEP - Engenharia de Prompt</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-      tailwind.config = {
+      } </script> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>Nível Avançado | FEP - Engenharia de Prompt</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = {
         darkMode: 'class',
         theme: {
           extend: {
@@ -200,888 +211,7 @@
             }
           }
         }
-      }
-    </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<style>
-        * { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
-        html { scroll-behavior: smooth; }
-
-        /* Modal */
-        .modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); backdrop-filter: blur(4px); }
-        .modal.active { display: flex; align-items: center; justify-content: center; }
-        .modal-content { background-color: white; margin: auto; width: 90%; max-width: 900px; max-height: 90vh; border-radius: 1rem; overflow: hidden; box-shadow: 0 20px 25px rgba(0,0,0,0.3); }
-        .dark .modal-content { background-color: #1f2937; }
-        .modal-header { padding: 1rem 1.5rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center; }
-        .dark .modal-header { border-bottom-color: #374151; }
-        .modal-body { padding: 1.5rem; overflow-y: auto; max-height: calc(90vh - 60px); }
-        .close-modal { color: #9ca3af; font-size: 1.75rem; font-weight: 700; cursor: pointer; line-height: 1; }
-        .close-modal:hover { color: #ef4444; }
-
-        /* Topic Item Compacto */
-        .topic-item { border-bottom: 1px solid #e5e7eb; }
-        .dark .topic-item { border-bottom-color: #374151; }
-        .topic-item:last-child { border-bottom: none; }
-        .topic-button { display: flex; align-items: center; gap: 0.5rem; width: 100%; text-align: left; padding: 0.5rem 0.75rem; border-radius: 0.375rem; transition: all 0.2s; font-weight: 500; }
-        .topic-button:hover { background-color: #f5f5f5; }
-        .dark .topic-button:hover { background-color: #374151; }
-
-        /* Topic Explanation */
-        .topic-explanation { padding: 0.75rem; margin: 0.25rem 0 0.5rem 0; background: #f3e8ff; border-radius: 0.5rem; border-left: 3px solid #9333ea; }
-        .dark .topic-explanation { background: #3b1f5f; }
-
-        /* Module Card */
-        .module-card { transition: all 0.3s ease; }
-        .module-card:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
-
-        /* Theme Toggle */
-        .theme-toggle { position: fixed; top: 1rem; right: 1rem; width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s; z-index: 50; }
-
-        /* ARCKHÉ Light Mode Overrides - Base */
-        html:not(.dark) body { background-color: #f8fafc; }
-        html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-        html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-        html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-        html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-        html:not(.dark) .text-neutral-100 { color: #111827; }
-        html:not(.dark) .text-neutral-300 { color: #4b5563; }
-        html:not(.dark) .text-neutral-400 { color: #6b7280; }
-        html:not(.dark) .text-neutral-500 { color: #59616c; }
-        html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-        html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-
-        /* ARCKHÉ Light Mode - Trilha accent (purple) */
-        html:not(.dark) .text-purple-400 { color: #7c3aed; }
-        html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
-        html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
-        html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
-        html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
-
-        /* ARCKHÉ Light Mode - Remove gradients */
-        html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-
-        /* ARCKHÉ Light Mode - Special colors */
-        html:not(.dark) .text-primary { color: #6C67BD; }
-        html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-        html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
-        html:not(.dark) .text-sky-400 { color: #697B93; }
-        html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-        html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-        html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
-
-        /* ARCKHÉ Light Mode - Nav */
-        html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="assets/learn.css" rel="stylesheet"/>
-<link href="assets/v2.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen transition-colors" data-ARCKHÉ-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="nivel-avancado.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/nivel-avancado.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/nivel-avancado.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="ARCKHÉ-skip" href="#conteudo">Pular para o conteúdo</a>
-<nav aria-label="Navegaçêo principal" class="ARCKHÉ-v2-nav">
-<div class="ARCKHÉ-v2-nav__inner">
-<div class="ARCKHÉ-v2-brand">
-<a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a>
-<span aria-hidden="true" class="ARCKHÉ-v2-brand__sep">|</span>
-<a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
-</div>
-<div aria-label="Trilhas" class="ARCKHÉ-v2-links"><a class="ARCKHÉ-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Iniciante</span></a><a class="ARCKHÉ-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Técnico</span></a><a aria-current="page" class="ARCKHÉ-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Avançado</span></a><a class="ARCKHÉ-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div>
-<div class="ARCKHÉ-v2-actions">
-<button class="ARCKHÉ-v2-action" data-ARCKHÉ-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">Minha jornada</span><span class="ARCKHÉ-v2-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span></button>
-<button aria-expanded="false" class="ARCKHÉ-v2-action" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Aparência</span></button>
-<button aria-label="Alternar tema" class="ARCKHÉ-v2-action" data-ARCKHÉ-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Tema</span></button>
-</div>
-</div>
-<div aria-label="Preferências de aparência" class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-ARCKHÉ-appearance="" data-open="false">
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Tema</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Contraste</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Fonte e tamanho</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Leitura</span><div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreita</button><button data-ARCKHÉ-set-linewidth="68" type="button">Média</button><button data-ARCKHÉ-set-linewidth="75" type="button">Larga</button><button data-ARCKHÉ-set-leading="1.45" type="button">Compacta</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button>
-</div></div>
-<div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Acento</span><div class="ARCKHÉ-accent-grid">
-<button aria-label="Emerald" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Rosa" data-ARCKHÉ-set-accent="rose" type="button"></button>
-</div></div>
-</div>
-</nav>
-<!-- Theme Toggle -->
-<button class="theme-toggle bg-neutral-100 dark:bg-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-600" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-700" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
-<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-</svg>
-<svg class="hidden w-5 h-5 text-yellow-400" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
-<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
-</svg>
-</button>
-<!-- Header -->
-<header class="bg-white dark:bg-neutral-800 border-b border-neutral-200 dark:border-neutral-700 sticky top-0 z-40" data-v2-legacy-nav="">
-<div class="max-w-4xl mx-auto px-4 py-3">
-<div class="inline-flex items-center gap-2">
-<a class="inline-flex items-center gap-2 text-purple-600 dark:text-purple-400 hover:text-purple-700 font-semibold transition-colors" href="index.html">
-<span>←</span>
-<span class="text-lg">FEP</span>
-<span class="text-neutral-400">|</span>
-<span class="text-neutral-600 dark:text-neutral-400 text-sm">Engenharia de Prompt</span>
-</a>
-<span class="text-neutral-600 mx-2">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</div>
-</div>
-</header>
-<!-- Main Content -->
-<main class="max-w-4xl mx-auto px-4 py-6" data-ARCKHÉ-track="3" id="conteudo">
-<aside aria-label="Progresso desta página" class="ARCKHÉ-v2-page-tools">
-<div><div class="ARCKHÉ-v2-page-tools__eyebrow">Trilha 3</div><div class="ARCKHÉ-v2-page-tools__title">Avançado</div><div class="ARCKHÉ-v2-page-tools__counter" data-ARCKHÉ-section-counter=""></div></div>
-<div aria-label="Progresso: Avançado" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-v2-meter" data-ARCKHÉ-meter="trilha:3" role="progressbar">
-<div class="ARCKHÉ-v2-meter__row"><span data-ARCKHÉ-meter-frac="">0 de 0</span><strong data-ARCKHÉ-meter-pct="">0%</strong></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-</div>
-</aside>
-<!-- Hero Section -->
-<section class="text-center mb-6">
-<div class="text-4xl mb-2">🧠</div>
-<h1 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100 mb-2">Nível Avançado</h1>
-<p class="text-sm text-neutral-600 dark:text-neutral-400 mb-1">Engenharia de Contexto &amp; Skills</p>
-<p class="text-xs text-purple-600 dark:text-purple-400 mb-3">Pós-RAG | Long Context | Skills Reutilizáveis</p>
-<div class="flex justify-center gap-2 flex-wrap">
-<span class="px-3 py-1 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-xs font-semibold">⏱️ 40-50h</span>
-<span class="px-3 py-1 bg-violet-100 dark:bg-violet-900/30 text-violet-800 dark:text-violet-300 rounded-full text-xs font-semibold">📚 6 Módulos</span>
-<span class="px-3 py-1 bg-fuchsia-100 dark:bg-fuchsia-900/30 text-fuchsia-800 dark:text-fuchsia-300 rounded-full text-xs font-semibold">🎯 36 Tópicos</span>
-</div>
-</section>
-<!-- Módulo 1: Engenharia de Contexto -->
-<section aria-labelledby="mapa-trilha-3" class="ARCKHÉ-v2-map"><div class="ARCKHÉ-v2-hero-svg"><svg aria-label="Mapa visual da trilha Avançado: fundamentos avançam por módulos até a prática aplicada" font-family="Inter,sans-serif" role="img" viewbox="0 0 1000 220">
-<defs><lineargradient id="t3-grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c084fc"></stop><stop offset="1" stop-color="#697B93"></stop></lineargradient><filter height="160%" id="t3-glow" width="160%" x="-30%" y="-30%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><pattern height="32" id="t3-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity=".12" r="1.3"></circle></pattern></defs>
-<rect fill="url(#t3-grid)" height="220" rx="16" width="1000"></rect><path d="M135 110 H865" opacity=".55" stroke="#c084fc" stroke-dasharray="9 9" stroke-width="1.8"></path>
-<g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="22" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="80" y="104">3-1</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="80" y="127">Módulo 1</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="190" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="248" y="104">3-2</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="248" y="127">Módulo 2</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="358" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="416" y="104">3-3</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="416" y="127">Módulo 3</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="526" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="584" y="104">3-4</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="584" y="127">Módulo 4</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="694" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="752" y="104">3-5</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="752" y="127">Módulo 5</text></g><g filter="url(#t3-glow)"><rect fill="#111827" height="76" rx="14" stroke="url(#t3-grad)" stroke-width="2" width="116" x="862" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="920" y="104">3-6</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="920" y="127">Módulo 6</text></g>
-</svg></div><h2 id="mapa-trilha-3">Mapa da trilha</h2><div class="ARCKHÉ-v2-map__grid"><a class="ARCKHÉ-v2-map__card" href="#modulo-3-1"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-1</span><span>~30 min</span></div><div class="ARCKHÉ-v2-map__title">🎯 Engenharia de Contexto</div><div class="ARCKHÉ-v2-map__sub">Entenda a base</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-2"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-2</span><span>~35 min</span></div><div class="ARCKHÉ-v2-map__title">🧠 Gestêo de Long Context</div><div class="ARCKHÉ-v2-map__sub">Pratique com método</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-3"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-3</span><span>~40 min</span></div><div class="ARCKHÉ-v2-map__title">⚙️ Engenharia de Skill</div><div class="ARCKHÉ-v2-map__sub">Conecte as etapas</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-4"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-4</span><span>~45 min</span></div><div class="ARCKHÉ-v2-map__title">🧩 Orquestraçêo de Contexto e Skills</div><div class="ARCKHÉ-v2-map__sub">Controle o resultado</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-5"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-5</span><span>~50 min</span></div><div class="ARCKHÉ-v2-map__title">🔎 RAG Moderno e Contexto Híbrido</div><div class="ARCKHÉ-v2-map__sub">Valide com rigor</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-6"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-6</span><span>~55 min</span></div><div class="ARCKHÉ-v2-map__title">🚀 Preparaçêo para a Masterclass</div><div class="ARCKHÉ-v2-map__sub">Integre em produçêo</div></a></div></section><h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="modulo-3-1">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">🧠</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 1: Engenharia de Contexto</h2>
-</div>
-<span class="px-2 py-0.5 bg-purple-500 text-white text-xs font-semibold rounded-full">Núcleo</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-1" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔄 Prompt como Sistema de Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-1">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Entender prompt nêo como texto, mas como sistema de contexto estruturado.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Modelos modernos respondem a contexto, nêo a comandos isolados.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Contexto como contrato, sistema vivo, layers de informaçêo.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-sistema-contexto')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#sistema-contexto">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-2" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📊 Camadas de Contexto (System, Global, Task, Dados)
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-2">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Organizar contexto em camadas com propósitos distintos.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Cada camada tem prioridade e funçêo específica.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> System prompt, global context, task context, data layer.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-camadas')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#camadas">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-3" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔺 Hierarquia e Prioridade de Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-3">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Como modelos resolvem conflitos entre diferentes níveis de contexto.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Prioridade mal definida gera comportamentos inesperados.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Override, herança, escopo, resoluçêo de conflitos.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-hierarquia')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#hierarquia">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-4" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        💾 Contexto Persistente vs Dinâmico
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-4">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Diferenciar contexto que permanece vs contexto que muda por interaçêo.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Otimiza uso da janela e mantém consistência.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Static context, dynamic injection, context refresh.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-persistente')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#persistente-dinamico">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-5" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🎯 Controle de Escopo em Contextos Longos
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-5">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Manter foco quando há muito contexto disponível.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Mais contexto nem sempre é melhor - foco é essencial.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Scope boundaries, attention steering, relevance filtering.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-escopo')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#escopo">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-6" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        ⚠️ Falhas Causadas por Excesso de Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-6">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Anti-patterns e problemas de contexto excessivo ou mal organizado.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> "Lost in the middle", diluiçêo de instruções, conflitos.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context overflow, attention dilution, instruction drift.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-falhas')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#falhas">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModuleModal(1)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- Módulo 2: Gestêo de Long Context -->
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="modulo-3-2">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">⚙️</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 2: Gestêo de Long Context (100k → 1M+)</h2>
-</div>
-<span class="px-2 py-0.5 bg-violet-500 text-white text-xs font-semibold rounded-full">Evoluçêo</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-7" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔬 Como Modelos Interpretam Long Context
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-7">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Mecanismos internos de atençêo em contextos extensos.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Entender limitações ajuda a otimizar uso.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Attention patterns, recency bias, position encoding.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-interpretacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#interpretacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-8" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        ⚖️ Janelas Grandes vs RAG Tradicional
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-8">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Quando usar janela completa vs recuperaçêo seletiva.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Com 1M+ tokens, RAG nem sempre é necessário.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Full context loading, selective retrieval, hybrid approaches.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-rag')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#janelas-vs-rag">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-9" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📂 Estratégias de Organizaçêo de Contexto Extenso
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-9">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Como estruturar 100k-1M tokens de forma eficiente.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Organizaçêo impacta diretamente a qualidade das respostas.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Document ordering, section markers, table of contents.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-organizacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#organizacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-10" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🗜️ Resumo Progressivo e Compressêo Semântica
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-10">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Técnicas para manter informaçêo essencial em menos tokens.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Preserva conhecimento quando janela é insuficiente.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Hierarchical summarization, semantic compression, lossy vs lossless.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-compressao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#compressao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-11" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🎚️ Priorizaçêo e Descarte de Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-11">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Decidir o que manter e o que descartar quando espaço é limitado.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Priorizaçêo inteligente é crítica para eficácia.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Relevance scoring, recency weighting, importance markers.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-priorizacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#priorizacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-12" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🚫 Anti-Patterns em Long Context
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-12">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Erros comuns ao trabalhar com contextos massivos.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Evitar armadilhas que degradam performance.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context dumping, lost in the middle, noise injection.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-anti-patterns')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#anti-patterns">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModuleModal(2)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- Módulo 3: Engenharia de Skill -->
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3" id="modulo-3-3">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">🧩</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 3: Engenharia de Skill</h2>
-</div>
-<span class="px-2 py-0.5 bg-fuchsia-500 text-white text-xs font-semibold rounded-full">Claude-Style</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-13" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🎓 O que sêo "Skills" em LLMs
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-13">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Capacidades modulares e reutilizáveis que definem comportamentos.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Skills transformam prompts de comandos em capacidades.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill definition, capability boundaries, skill interface.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-skills')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#o-que-sao-skills">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-14" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📝 Prompt como Definiçêo de Habilidade
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-14">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Estruturar prompts que definem habilidades, nêo apenas tarefas.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Habilidades sêo generalizáveis, tarefas sêo pontuais.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill prompt template, capability scope, generalization.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-habilidade')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#prompt-como-habilidade">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-15" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔄 Skills Reutilizáveis e Combináveis
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-15">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Criar skills que funcionam em múltiplos contextos e combinações.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Reutilizaçêo acelera desenvolvimento e garante consistência.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Modular skills, skill composition, inheritance patterns.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-reutilizaveis')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#reutilizaveis">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-16" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🏢 Skills Especializadas por Domínio
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-16">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Skills otimizadas para domínios específicos (código, análise, escrita).</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Especializaçêo aumenta qualidade em áreas específicas.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Domain expertise, specialized prompts, vertical skills.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-especializadas')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#especializadas">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-17" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔛 Ativaçêo e Desativaçêo de Skills por Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-17">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Controlar quais skills estêo ativas em cada momento.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Skills conflitantes podem degradar resultados.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill toggling, conditional activation, context-aware loading.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-ativacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#ativacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-18" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📋 Versionamento de Skills
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-18">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Gerenciar versões e evoluçêo de skills ao longo do tempo.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite rollback, testes A/B e melhoria contínua.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Semantic versioning, changelog, migration strategies.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-versionamento')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#versionamento">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModuleModal(3)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- Módulo 4: Orquestraçêo de Contexto e Skills -->
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3" id="modulo-3-4">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">🔗</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 4: Orquestraçêo de Contexto e Skills</h2>
-</div>
-<span class="px-2 py-0.5 bg-indigo-500 text-white text-xs font-semibold rounded-full">Integraçêo</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-19" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔀 Combinaçêo de Múltiplos Contextos
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-19">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Integrar diferentes fontes de contexto em um sistema coerente.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Aplicações reais requerem múltiplas fontes de informaçêo.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context merging, source attribution, priority rules.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-contextos')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#multiplos-contextos">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-20" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🎼 Orquestraçêo de Skills por Tarefa
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-20">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Selecionar e combinar skills apropriadas para cada tarefa.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Tarefas complexas requerem múltiplas habilidades.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill routing, task decomposition, skill chaining.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-orquestracao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#orquestracao-skills">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-21" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📊 Fluxos Baseados em Contexto, nêo em Código
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-21">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Definir comportamentos via contexto em vez de programaçêo tradicional.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Flexibilidade e iteraçêo mais rápida.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context-driven flows, declarative behavior, prompt-as-code.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-fluxos')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#fluxos-contexto">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-22" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        ⚔️ Conflitos de Instruções e Resoluçêo
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-22">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Identificar e resolver conflitos entre diferentes instruções/skills.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Conflitos geram comportamentos imprevisíveis.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Conflict detection, resolution strategies, priority chains.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-conflitos')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#conflitos">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-23" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        ⛓️ Cadeias Baseadas em Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-23">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Construir cadeias de processamento usando contexto como conexêo.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite pipelines complexos sem código adicional.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context chaining, output-to-input, state propagation.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-cadeias')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#cadeias">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-24" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        💼 Casos Técnicos Reais
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-24">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Exemplos de implementaçêo em produtos reais.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Conecta teoria com prática profissional.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Case studies, production patterns, lessons learned.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-casos')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#casos-reais">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModuleModal(4)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- Módulo 5: RAG Moderno e Contexto Híbrido -->
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-5" data-ARCKHÉ-track="3" id="modulo-3-5">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">🧠</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 5: RAG Moderno e Contexto Híbrido</h2>
-</div>
-<span class="px-2 py-0.5 bg-teal-500 text-white text-xs font-semibold rounded-full">Pós-RAG</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-25" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        ❓ Quando RAG Ainda é Necessário
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-25">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Critérios para decidir usar RAG vs contexto completo.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> RAG nêo é obsoleto, mas seu papel mudou.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Scale thresholds, freshness needs, precision requirements.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-quando-rag')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#quando-rag">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-26" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🤝 RAG como Complemento ao Long Context
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-26">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Usar RAG para enriquecer, nêo substituir, contexto extenso.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Combinaçêo oferece o melhor dos dois mundos.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Hybrid retrieval, context augmentation, selective injection.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-complemento')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#rag-complemento">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-27" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        💉 Injeçêo Seletiva de Conhecimento
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-27">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Adicionar conhecimento específico apenas quando necessário.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Evita poluiçêo do contexto com informaçêo irrelevante.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Just-in-time retrieval, query-aware injection, relevance gates.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-injecao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#injecao-seletiva">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-28" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔀 Contexto Híbrido (Fixo + Recuperado)
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-28">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Arquitetura que combina contexto estático com dinâmico.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Balanceia estabilidade com atualizaçêo.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Static base, dynamic overlay, context composition.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-hibrido')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#contexto-hibrido">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-29" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🛡️ Reduçêo de Alucinaçêo via Contexto
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-29">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Usar contexto estrategicamente para reduzir fabricaçêo.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Contexto adequado é a melhor defesa contra alucinações.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Grounding, source attribution, confidence calibration.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-alucinacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#alucinacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-30" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📊 Avaliaçêo de Qualidade Contextual
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-30">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Métricas e métodos para avaliar eficácia do contexto.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Sem métricas, nêo há melhoria sistemática.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context relevance, utilization rate, signal-to-noise ratio.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-avaliacao')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#avaliacao">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModuleModal(5)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- Módulo 6: Preparaçêo para Masterclass -->
-<section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-ARCKHÉ-module="3-6" data-ARCKHÉ-track="3" id="modulo-3-6">
-<div class="flex items-center justify-between mb-3">
-<div class="flex items-center gap-2">
-<span class="text-xl">🚀</span>
-<h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 6: Preparaçêo para o Masterclass</h2>
-</div>
-<span class="px-2 py-0.5 bg-rose-500 text-white text-xs font-semibold rounded-full">Ponte</span>
-</div>
-<ul class="topics-list space-y-0.5">
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-31" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🏗️ Prompt como Componente Arquitetural
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-31">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Tratar prompts como componentes de software, nêo scripts.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite design patterns e engenharia de software aplicada.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Prompt components, interfaces, contracts, dependencies.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-componente')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#componente-arquitetural">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-32" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📜 Contexto como Contrato de Comportamento
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-32">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Definir expectativas comportamentais via contexto formal.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Contratos permitem verificaçêo e garantias.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Behavioral contracts, invariants, preconditions, postconditions.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-contrato')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#contrato-comportamento">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-33" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🔧 Skills como Unidades de Engenharia
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-33">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Aplicar práticas de engenharia de software a skills.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Profissionaliza o desenvolvimento de prompts.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Testing, documentation, CI/CD for prompts, observability.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-unidades')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#unidades-engenharia">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-34" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🚧 Limites do Nível Técnico
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-34">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> O que você domina agora e o que ainda precisa aprender.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Auto-avaliaçêo honesta é essencial para crescimento.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Competency map, skill gaps, learning path.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-limites')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#limites">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-35" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        🎯 O que Muda no Masterclass
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-35">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Preview do próximo nível e suas expectativas.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Prepara mentalmente para a próxima etapa.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Arquitetura avançada, sistemas multi-agente, produçêo enterprise.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-masterclass')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#masterclass-preview">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-<li class="topic-item">
-<button aria-controls="painel-trilha-3-36" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)">
-                        📋 Projeto Integrador (Context + Skills)
-                        <span class="ml-auto text-neutral-400 text-xs">▼</span>
-</button>
-<div class="topic-explanation hidden" id="painel-trilha-3-36">
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Projeto final que integra todos os conceitos da trilha.</p>
-<p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Demonstra competência completa no nível avançado.</p>
-<p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> System design, implementation, evaluation, documentation.</p>
-<div class="flex gap-2 mt-2">
-<button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-projeto')">📖 Modal</button>
-<a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#projeto-integrador">Ver Completo</a>
-<a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentaçêo à Engenharia de Agentes.md">⬇️ MD</a>
-</div>
-</div>
-</li>
-</ul>
-<div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2">
-<button class="px-3 py-1.5 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModuleModal(6)">📖 Ver Modal</button>
-<a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html">Ver Completo</a>
-<a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/pdf/Curso_Completo_de_Engenharia_de_Prompt_Da_Fundamentaçêo_à_Engenharia_de_Agentes.pdf">⬇️ PDF</a>
-</div>
-</section>
-<!-- CTA Final -->
-<section class="bg-gradient-to-r from-purple-600 to-fuchsia-600 rounded-xl p-6 text-center text-white">
-<h3 class="text-xl font-bold mb-2">Pronto para o Masterclass?</h3>
-<p class="text-purple-100 text-sm mb-4">Após dominar Contexto &amp; Skills, você está preparado para arquitetura avançada</p>
-<a class="inline-block px-6 py-2 bg-white text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors" href="nivel-masterclass.html">
-                🚀 Ir para Masterclass
-            </a>
-</section>
-</main>
-<!-- Footer -->
-<footer class="bg-neutral-100 dark:bg-neutral-800 border-t border-neutral-200 dark:border-neutral-700 mt-8 py-6">
-<div class="max-w-4xl mx-auto px-4 text-center">
-<p class="text-sm text-neutral-600 dark:text-neutral-400">
-                FEP - Fundamentos de Engenharia de Prompt
-            </p>
-</div>
-</footer>
-<script>
-        // Theme Toggle
+      } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <style>*{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}html{scroll-behavior:smooth}.modal{display:none;position:fixed;z-index:100;left:0;top:0;width:100%;height:100%;background-color:rgba(0,0,0,.6);backdrop-filter:blur(4px)}.modal.active{display:flex;align-items:center;justify-content:center}.modal-content{background-color:#fff;margin:auto;width:90%;max-width:900px;max-height:90vh;border-radius:1rem;overflow:hidden;box-shadow:0 20px 25px rgba(0,0,0,.3)}.dark .modal-content{background-color:#1f2937}.modal-header{padding:1rem 1.5rem;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between;align-items:center}.dark .modal-header{border-bottom-color:#374151}.modal-body{padding:1.5rem;overflow-y:auto;max-height:calc(90vh - 60px)}.close-modal{color:#9ca3af;font-size:1.75rem;font-weight:700;cursor:pointer;line-height:1}.close-modal:hover{color:#ef4444}.topic-item{border-bottom:1px solid #e5e7eb}.dark .topic-item{border-bottom-color:#374151}.topic-item:last-child{border-bottom:none}.topic-button{display:flex;align-items:center;gap:.5rem;width:100%;text-align:left;padding:.5rem .75rem;border-radius:.375rem;transition:all .2s;font-weight:500}.topic-button:hover{background-color:#f5f5f5}.dark .topic-button:hover{background-color:#374151}.topic-explanation{padding:.75rem;margin:.25rem 0 .5rem 0;background:#f3e8ff;border-radius:.5rem;border-left:3px solid #9333ea}.dark .topic-explanation{background:#3b1f5f}.module-card{transition:all .3s ease}.module-card:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(0,0,0,.1)}.theme-toggle{position:fixed;top:1rem;right:1rem;width:2.5rem;height:2.5rem;border-radius:.5rem;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .3s;z-index:50}html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#59616c}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}html:not(.dark) .text-purple-400{color:#7c3aed}html:not(.dark) .bg-purple-500\/20{background-color:rgba(124,58,237,.12)}html:not(.dark) .bg-purple-500\/10{background-color:rgba(124,58,237,.08)}html:not(.dark) .border-purple-500\/30{border-color:rgba(124,58,237,.25)}html:not(.dark) .hover\:bg-purple-500\/30:hover{background-color:rgba(124,58,237,.18)}html:not(.dark) [class*=bg-gradient-to]{background-image:none!important}html:not(.dark) .text-primary{color:#6c67bd}html:not(.dark) .bg-primary\/10{background-color:rgba(108,103,189,.12)}html:not(.dark) .border-primary\/40{border-color:rgba(108,103,189,.35)}html:not(.dark) .text-sky-400{color:#697b93}html:not(.dark) .text-yellow-400{color:#6c67bd}html:not(.dark) .hover\:text-sky-300:hover{color:#697b93}html:not(.dark) .hover\:text-yellow-300:hover{color:#6c67bd}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="assets/learn.css" rel="stylesheet"> <link href="assets/v2.css" rel="stylesheet"> <link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-fep/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen transition-colors" data-arckhé-v2="2"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="nivel-avancado.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">PT</a><a href="en/nivel-avancado.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/nivel-avancado.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <a class="ARCKHÉ-skip" href="#conteudo">Pular para o conteúdo</a> <nav aria-label="Navegação principal" class="ARCKHÉ-v2-nav"> <div class="ARCKHÉ-v2-nav__inner"> <div class="ARCKHÉ-v2-brand"> <a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a> <span aria-hidden="true" class="ARCKHÉ-v2-brand__sep">|</span> <a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">Arckhé</a> </div> <div aria-label="Trilhas" class="ARCKHÉ-v2-links"><a class="ARCKHÉ-v2-link" href="nivel-iniciante.html"><span class="short">T1</span><span class="full"> · Iniciante</span></a><a class="ARCKHÉ-v2-link" href="nivel-tecnico.html"><span class="short">T2</span><span class="full"> · Técnico</span></a><a aria-current="page" class="ARCKHÉ-v2-link" href="nivel-avancado.html"><span class="short">T3</span><span class="full"> · Avançado</span></a><a class="ARCKHÉ-v2-link" href="nivel-masterclass.html"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div> <div class="ARCKHÉ-v2-actions"> <button class="ARCKHÉ-v2-action" data-arckhé-journey-open="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg><span class="label">Minha jornada</span><span class="ARCKHÉ-v2-badge" data-count="0" data-arckhé-journey-badge=""></span></button> <button aria-expanded="false" class="ARCKHÉ-v2-action" data-arckhé-appearance-toggle="[data-ARCKHÉ-appearance]" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 0 0 16z"></path></svg><span class="label">Aparência</span></button> <button aria-label="Alternar tema" class="ARCKHÉ-v2-action" data-arckhé-cycle="theme" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"></path></svg><span class="label">Tema</span></button> </div> </div> <div aria-label="Preferências de aparência" class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-arckhé-appearance="" data-open="false"> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Tema</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-arckhé-set-theme="claro" type="button">Claro</button><button data-arckhé-set-theme="sepia" type="button">Sépia</button><button data-arckhé-set-theme="foco" type="button">Foco</button><button data-arckhé-set-theme="contraste" type="button">Contraste</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Fonte e tamanho</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-font="inter" type="button">Inter</button><button data-arckhé-set-font="system" type="button">Sistema</button><button data-arckhé-set-font="leitura" type="button">Leitura</button><button data-arckhé-set-fontscale="100" type="button">A</button><button data-arckhé-set-fontscale="112" type="button">A+</button><button data-arckhé-set-fontscale="125" type="button">A++</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Leitura</span><div class="ARCKHÉ-segment"> <button data-arckhé-set-linewidth="60" type="button">Estreita</button><button data-arckhé-set-linewidth="68" type="button">Média</button><button data-arckhé-set-linewidth="75" type="button">Larga</button><button data-arckhé-set-leading="1.45" type="button">Compacta</button><button data-arckhé-set-leading="1.7" type="button">Confortável</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Acento</span><div class="ARCKHÉ-accent-grid"> <button aria-label="Emerald" data-arckhé-set-accent="emerald" type="button"></button><button aria-label="Azul" data-arckhé-set-accent="blue" type="button"></button><button aria-label="Roxo" data-arckhé-set-accent="purple" type="button"></button><button aria-label="Âmbar" data-arckhé-set-accent="amber" type="button"></button><button aria-label="Teal" data-arckhé-set-accent="teal" type="button"></button><button aria-label="Rosa" data-arckhé-set-accent="rose" type="button"></button> </div></div> </div> </nav> <button class="theme-toggle bg-neutral-100 dark:bg-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-600" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-700" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"> <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path> </svg> <svg class="hidden w-5 h-5 text-yellow-400" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"> <path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path> </svg> </button> <header class="bg-white dark:bg-neutral-800 border-b border-neutral-200 dark:border-neutral-700 sticky top-0 z-40" data-v2-legacy-nav=""> <div class="max-w-4xl mx-auto px-4 py-3"> <div class="inline-flex items-center gap-2"> <a class="inline-flex items-center gap-2 text-purple-600 dark:text-purple-400 hover:text-purple-700 font-semibold transition-colors" href="index.html"> <span>←</span> <span class="text-lg">FEP</span> <span class="text-neutral-400">|</span> <span class="text-neutral-600 dark:text-neutral-400 text-sm">Engenharia de Prompt</span> </a> <span class="text-neutral-600 mx-2">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </div> </div> </header> <main class="max-w-4xl mx-auto px-4 py-6" data-arckhé-track="3" id="conteudo"> <aside aria-label="Progresso desta página" class="ARCKHÉ-v2-page-tools"> <div><div class="ARCKHÉ-v2-page-tools__eyebrow">Trilha 3</div><div class="ARCKHÉ-v2-page-tools__title">Avançado</div><div class="ARCKHÉ-v2-page-tools__counter" data-arckhé-section-counter=""></div></div> <div aria-label="Progresso: Avançado" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-v2-meter" data-arckhé-meter="trilha:3" role="progressbar"> <div class="ARCKHÉ-v2-meter__row"><span data-arckhé-meter-frac="">0 de 0</span><strong data-arckhé-meter-pct="">0%</strong></div> <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-arckhé-meter-fill=""></div></div> </div> </aside> <section class="text-center mb-6"> <div class="text-4xl mb-2">🧠</div> <h1 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100 mb-2">Nível Avançado</h1> <p class="text-sm text-neutral-600 dark:text-neutral-400 mb-1">Engenharia de Contexto &amp; Skills</p> <p class="text-xs text-purple-600 dark:text-purple-400 mb-3">Pós-RAG | Long Context | Skills Reutilizáveis</p> <div class="flex justify-center gap-2 flex-wrap"> <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-xs font-semibold">⏱️ 40-50h</span> <span class="px-3 py-1 bg-violet-100 dark:bg-violet-900/30 text-violet-800 dark:text-violet-300 rounded-full text-xs font-semibold">📚 6 Módulos</span> <span class="px-3 py-1 bg-fuchsia-100 dark:bg-fuchsia-900/30 text-fuchsia-800 dark:text-fuchsia-300 rounded-full text-xs font-semibold">🎯 36 Tópicos</span> </div> </section> <section aria-labelledby="mapa-trilha-3" class="ARCKHÉ-v2-map"><div class="ARCKHÉ-v2-hero-svg"><svg aria-label="Mapa visual da trilha Avançado: fundamentos avançam por módulos até a prática aplicada" font-family="Inter,sans-serif" role="img" viewbox="0 0 1000 220"> <defs><lineargradient id="t3-grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c084fc"></stop><stop offset="1" stop-color="#697B93"></stop></lineargradient><filter height="160%" id="t3-glow" width="160%" x="-30%" y="-30%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><pattern height="32" id="t3-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity=".12" r="1.3"></circle></pattern></defs> <rect fill="url(#t3-grid)" height="220" rx="16" width="1000"></rect><path d="M135 110 H865" opacity=".55" stroke="#c084fc" stroke-dasharray="9 9" stroke-width="1.8"></path> <g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="22" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="80" y="104">3-1</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="80" y="127">Módulo 1</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="190" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="248" y="104">3-2</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="248" y="127">Módulo 2</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="358" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="416" y="104">3-3</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="416" y="127">Módulo 3</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="526" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="584" y="104">3-4</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="584" y="127">Módulo 4</text></g><g><rect fill="#111827" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="116" x="694" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="752" y="104">3-5</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="752" y="127">Módulo 5</text></g><g filter="url(#t3-glow)"><rect fill="#111827" height="76" rx="14" stroke="url(#t3-grad)" stroke-width="2" width="116" x="862" y="72"></rect><text fill="#c084fc" font-size="15" font-weight="600" text-anchor="middle" x="920" y="104">3-6</text><text fill="#cbd5e1" font-size="12" text-anchor="middle" x="920" y="127">Módulo 6</text></g> </svg></div><h2 id="mapa-trilha-3">Mapa da trilha</h2><div class="ARCKHÉ-v2-map__grid"><a class="ARCKHÉ-v2-map__card" href="#modulo-3-1"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-1</span><span>~30 min</span></div><div class="ARCKHÉ-v2-map__title">🎯 Engenharia de Contexto</div><div class="ARCKHÉ-v2-map__sub">Entenda a base</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-2"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-2</span><span>~35 min</span></div><div class="ARCKHÉ-v2-map__title">🧠 Gestão de Long Context</div><div class="ARCKHÉ-v2-map__sub">Pratique com método</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-3"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-3</span><span>~40 min</span></div><div class="ARCKHÉ-v2-map__title">⚙️ Engenharia de Skill</div><div class="ARCKHÉ-v2-map__sub">Conecte as etapas</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-4"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-4</span><span>~45 min</span></div><div class="ARCKHÉ-v2-map__title">🧩 Orquestração de Contexto e Skills</div><div class="ARCKHÉ-v2-map__sub">Controle o resultado</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-5"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-5</span><span>~50 min</span></div><div class="ARCKHÉ-v2-map__title">🔎 RAG Moderno e Contexto Híbrido</div><div class="ARCKHÉ-v2-map__sub">Valide com rigor</div></a><a class="ARCKHÉ-v2-map__card" href="#modulo-3-6"><div class="ARCKHÉ-v2-map__meta"><span class="ARCKHÉ-v2-map__num">3-6</span><span>~55 min</span></div><div class="ARCKHÉ-v2-map__title">🚀 Preparação para a Masterclass</div><div class="ARCKHÉ-v2-map__sub">Integre em produção</div></a></div></section><h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-1" data-arckhé-track="3" id="modulo-3-1"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">🧠</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 1: Engenharia de Contexto</h2> </div> <span class="px-2 py-0.5 bg-purple-500 text-white text-xs font-semibold rounded-full">Núcleo</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-1" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔄 Prompt como Sistema de Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-1"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Entender prompt não como texto, mas como sistema de contexto estruturado.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Modelos modernos respondem a contexto, não a comandos isolados.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Contexto como contrato, sistema vivo, layers de informação.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-sistema-contexto')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#sistema-contexto">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-2" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📊 Camadas de Contexto (System, Global, Task, Dados) <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-2"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Organizar contexto em camadas com propósitos distintos.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Cada camada tem prioridade e função específica.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> System prompt, global context, task context, data layer.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-camadas')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#camadas">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-3" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔺 Hierarquia e Prioridade de Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-3"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Como modelos resolvem conflitos entre diferentes níveis de contexto.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Prioridade mal definida gera comportamentos inesperados.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Override, herança, escopo, resolução de conflitos.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-hierarquia')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#hierarquia">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-4" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 💾 Contexto Persistente vs Dinâmico <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-4"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Diferenciar contexto que permanece vs contexto que muda por interação.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Otimiza uso da janela e mantém consistência.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Static context, dynamic injection, context refresh.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-persistente')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#persistente-dinamico">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-5" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🎯 Controle de Escopo em Contextos Longos <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-5"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Manter foco quando há muito contexto disponível.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Mais contexto nem sempre é melhor - foco é essencial.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Scope boundaries, attention steering, relevance filtering.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-escopo')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#escopo">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-6" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> ⚠️ Falhas Causadas por Excesso de Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-6"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Anti-patterns e problemas de contexto excessivo ou mal organizado.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> "Lost in the middle", diluição de instruções, conflitos.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context overflow, attention dilution, instruction drift.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModal('avancado-m1-falhas')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html#falhas">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-purple-500 text-white text-xs rounded font-semibold hover:bg-purple-600" onclick="openModuleModal(1)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo1-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-2" data-arckhé-track="3" id="modulo-3-2"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">⚙️</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 2: Gestão de Long Context (100k → 1M+)</h2> </div> <span class="px-2 py-0.5 bg-violet-500 text-white text-xs font-semibold rounded-full">Evolução</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-7" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔬 Como Modelos Interpretam Long Context <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-7"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Mecanismos internos de atenção em contextos extensos.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Entender limitações ajuda a otimizar uso.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Attention patterns, recency bias, position encoding.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-interpretacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#interpretacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-8" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> ⚖️ Janelas Grandes vs RAG Tradicional <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-8"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Quando usar janela completa vs recuperação seletiva.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Com 1M+ tokens, RAG nem sempre é necessário.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Full context loading, selective retrieval, hybrid approaches.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-rag')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#janelas-vs-rag">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-9" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📂 Estratégias de Organização de Contexto Extenso <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-9"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Como estruturar 100k-1M tokens de forma eficiente.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Organização impacta diretamente a qualidade das respostas.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Document ordering, section markers, table of contents.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-organizacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#organizacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-10" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🗜️ Resumo Progressivo e Compressão Semântica <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-10"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Técnicas para manter informação essencial em menos tokens.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Preserva conhecimento quando janela é insuficiente.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Hierarchical summarization, semantic compression, lossy vs lossless.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-compressao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#compressao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-11" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🎚️ Priorização e Descarte de Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-11"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Decidir o que manter e o que descartar quando espaço é limitado.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Priorização inteligente é crítica para eficácia.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Relevance scoring, recency weighting, importance markers.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-priorizacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#priorizacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-12" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🚫 Anti-Patterns em Long Context <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-12"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Erros comuns ao trabalhar com contextos massivos.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Evitar armadilhas que degradam performance.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context dumping, lost in the middle, noise injection.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModal('avancado-m2-anti-patterns')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html#anti-patterns">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-violet-500 text-white text-xs rounded font-semibold hover:bg-violet-600" onclick="openModuleModal(2)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo2-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-3" data-arckhé-track="3" id="modulo-3-3"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">🧩</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 3: Engenharia de Skill</h2> </div> <span class="px-2 py-0.5 bg-fuchsia-500 text-white text-xs font-semibold rounded-full">Claude-Style</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-13" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🎓 O que são "Skills" em LLMs <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-13"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Capacidades modulares e reutilizáveis que definem comportamentos.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Skills transformam prompts de comandos em capacidades.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill definition, capability boundaries, skill interface.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-skills')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#o-que-sao-skills">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-14" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📝 Prompt como Definição de Habilidade <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-14"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Estruturar prompts que definem habilidades, não apenas tarefas.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Habilidades são generalizáveis, tarefas são pontuais.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill prompt template, capability scope, generalization.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-habilidade')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#prompt-como-habilidade">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-15" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔄 Skills Reutilizáveis e Combináveis <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-15"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Criar skills que funcionam em múltiplos contextos e combinações.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Reutilização acelera desenvolvimento e garante consistência.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Modular skills, skill composition, inheritance patterns.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-reutilizaveis')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#reutilizaveis">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-16" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🏢 Skills Especializadas por Domínio <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-16"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Skills otimizadas para domínios específicos (código, análise, escrita).</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Especialização aumenta qualidade em áreas específicas.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Domain expertise, specialized prompts, vertical skills.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-especializadas')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#especializadas">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-17" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔛 Ativação e Desativação de Skills por Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-17"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Controlar quais skills estão ativas em cada momento.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Skills conflitantes podem degradar resultados.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill toggling, conditional activation, context-aware loading.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-ativacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#ativacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-18" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📋 Versionamento de Skills <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-18"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Gerenciar versões e evolução de skills ao longo do tempo.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite rollback, testes A/B e melhoria contínua.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Semantic versioning, changelog, migration strategies.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModal('avancado-m3-versionamento')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html#versionamento">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-fuchsia-500 text-white text-xs rounded font-semibold hover:bg-fuchsia-600" onclick="openModuleModal(3)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo3-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-4" data-arckhé-track="3" id="modulo-3-4"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">🔗</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 4: Orquestração de Contexto e Skills</h2> </div> <span class="px-2 py-0.5 bg-indigo-500 text-white text-xs font-semibold rounded-full">Integração</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-19" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔀 Combinação de Múltiplos Contextos <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-19"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Integrar diferentes fontes de contexto em um sistema coerente.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Aplicações reais requerem múltiplas fontes de informação.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context merging, source attribution, priority rules.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-contextos')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#multiplos-contextos">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-20" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🎼 Orquestração de Skills por Tarefa <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-20"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Selecionar e combinar skills apropriadas para cada tarefa.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Tarefas complexas requerem múltiplas habilidades.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Skill routing, task decomposition, skill chaining.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-orquestracao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#orquestracao-skills">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-21" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📊 Fluxos Baseados em Contexto, não em Código <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-21"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Definir comportamentos via contexto em vez de programação tradicional.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Flexibilidade e iteração mais rápida.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context-driven flows, declarative behavior, prompt-as-code.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-fluxos')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#fluxos-contexto">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-22" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> ⚔️ Conflitos de Instruções e Resolução <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-22"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Identificar e resolver conflitos entre diferentes instruções/skills.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Conflitos geram comportamentos imprevisíveis.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Conflict detection, resolution strategies, priority chains.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-conflitos')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#conflitos">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-23" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> ⛓️ Cadeias Baseadas em Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-23"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Construir cadeias de processamento usando contexto como conexão.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite pipelines complexos sem código adicional.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context chaining, output-to-input, state propagation.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-cadeias')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#cadeias">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-24" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 💼 Casos Técnicos Reais <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-24"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Exemplos de implementação em produtos reais.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Conecta teoria com prática profissional.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Case studies, production patterns, lessons learned.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModal('avancado-m4-casos')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html#casos-reais">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-indigo-500 text-white text-xs rounded font-semibold hover:bg-indigo-600" onclick="openModuleModal(4)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo4-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-5" data-arckhé-track="3" id="modulo-3-5"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">🧠</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 5: RAG Moderno e Contexto Híbrido</h2> </div> <span class="px-2 py-0.5 bg-teal-500 text-white text-xs font-semibold rounded-full">Pós-RAG</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-25" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> ❓ Quando RAG Ainda é Necessário <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-25"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Critérios para decidir usar RAG vs contexto completo.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> RAG não é obsoleto, mas seu papel mudou.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Scale thresholds, freshness needs, precision requirements.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-quando-rag')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#quando-rag">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-26" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🤝 RAG como Complemento ao Long Context <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-26"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Usar RAG para enriquecer, não substituir, contexto extenso.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Combinação oferece o melhor dos dois mundos.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Hybrid retrieval, context augmentation, selective injection.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-complemento')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#rag-complemento">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-27" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 💉 Injeção Seletiva de Conhecimento <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-27"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Adicionar conhecimento específico apenas quando necessário.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Evita poluição do contexto com informação irrelevante.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Just-in-time retrieval, query-aware injection, relevance gates.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-injecao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#injecao-seletiva">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-28" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔀 Contexto Híbrido (Fixo + Recuperado) <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-28"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Arquitetura que combina contexto estático com dinâmico.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Balanceia estabilidade com atualização.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Static base, dynamic overlay, context composition.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-hibrido')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#contexto-hibrido">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-29" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🛡️ Redução de Alucinação via Contexto <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-29"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Usar contexto estrategicamente para reduzir fabricação.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Contexto adequado é a melhor defesa contra alucinações.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Grounding, source attribution, confidence calibration.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-alucinacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#alucinacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-30" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📊 Avaliação de Qualidade Contextual <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-30"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Métricas e métodos para avaliar eficácia do contexto.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Sem métricas, não há melhoria sistemática.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Context relevance, utilization rate, signal-to-noise ratio.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModal('avancado-m5-avaliacao')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html#avaliacao">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-teal-500 text-white text-xs rounded font-semibold hover:bg-teal-600" onclick="openModuleModal(5)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo5-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="module-card bg-white dark:bg-neutral-800 rounded-xl shadow-md p-4 mb-4" data-arckhé-module="3-6" data-arckhé-track="3" id="modulo-3-6"> <div class="flex items-center justify-between mb-3"> <div class="flex items-center gap-2"> <span class="text-xl">🚀</span> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Módulo 6: Preparação para o Masterclass</h2> </div> <span class="px-2 py-0.5 bg-rose-500 text-white text-xs font-semibold rounded-full">Ponte</span> </div> <ul class="topics-list space-y-0.5"> <li class="topic-item"> <button aria-controls="painel-trilha-3-31" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🏗️ Prompt como Componente Arquitetural <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-31"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Tratar prompts como componentes de software, não scripts.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Permite design patterns e engenharia de software aplicada.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Prompt components, interfaces, contracts, dependencies.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-componente')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#componente-arquitetural">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-32" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📜 Contexto como Contrato de Comportamento <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-32"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Definir expectativas comportamentais via contexto formal.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Contratos permitem verificação e garantias.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Behavioral contracts, invariants, preconditions, postconditions.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-contrato')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#contrato-comportamento">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-33" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🔧 Skills como Unidades de Engenharia <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-33"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Aplicar práticas de engenharia de software a skills.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Profissionaliza o desenvolvimento de prompts.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Testing, documentation, CI/CD for prompts, observability.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-unidades')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#unidades-engenharia">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-34" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🚧 Limites do Nível Técnico <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-34"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> O que você domina agora e o que ainda precisa aprender.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Auto-avaliação honesta é essencial para crescimento.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Competency map, skill gaps, learning path.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-limites')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#limites">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-35" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 🎯 O que Muda no Masterclass <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-35"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Preview do próximo nível e suas expectativas.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Prepara mentalmente para a próxima etapa.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> Arquitetura avançada, sistemas multi-agente, produção enterprise.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-masterclass')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#masterclass-preview">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> <li class="topic-item"> <button aria-controls="painel-trilha-3-36" aria-expanded="false" class="topic-button text-neutral-800 dark:text-neutral-200" onclick="toggleTopic(this)"> 📋 Projeto Integrador (Context + Skills) <span class="ml-auto text-neutral-400 text-xs">▼</span> </button> <div class="topic-explanation hidden" id="painel-trilha-3-36"> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">O que é:</strong> Projeto final que integra todos os conceitos da trilha.</p> <p class="text-xs mb-1 text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Por que:</strong> Demonstra competência completa no nível avançado.</p> <p class="text-xs text-neutral-700 dark:text-neutral-300"><strong class="text-purple-600 dark:text-purple-400">Conceitos:</strong> System design, implementation, evaluation, documentation.</p> <div class="flex gap-2 mt-2"> <button class="px-3 py-1 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModal('avancado-m6-projeto')">📖 Modal</button> <a class="px-3 py-1 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html#projeto-integrador">Ver Completo</a> <a class="px-3 py-1 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="docs/md/Curso Completo de Engenharia de Prompt_ Da Fundamentação à Engenharia de Agentes.md">⬇️ MD</a> </div> </div> </li> </ul> <div class="mt-3 pt-3 border-t border-neutral-200 dark:border-neutral-700 flex gap-2"> <button class="px-3 py-1.5 bg-rose-500 text-white text-xs rounded font-semibold hover:bg-rose-600" onclick="openModuleModal(6)">📖 Ver Modal</button> <a class="px-3 py-1.5 bg-blue-500 text-white text-xs rounded font-semibold hover:bg-blue-600" href="conteudo/avancado/modulo6-completo.html">Ver Completo</a> <a class="px-3 py-1.5 border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 text-xs rounded font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700" download="" href="https://linnoff88-dev.github.io/arckhe-fep/">⬇️ PDF</a> </div> </section> <section class="bg-gradient-to-r from-purple-600 to-fuchsia-600 rounded-xl p-6 text-center text-white"> <h3 class="text-xl font-bold mb-2">Pronto para o Masterclass?</h3> <p class="text-purple-100 text-sm mb-4">Após dominar Contexto &amp; Skills, você está preparado para arquitetura avançada</p> <a class="inline-block px-6 py-2 bg-white text-purple-600 rounded-lg font-semibold hover:bg-purple-50 transition-colors" href="nivel-masterclass.html"> 🚀 Ir para Masterclass </a> </section> </main> <footer class="bg-neutral-100 dark:bg-neutral-800 border-t border-neutral-200 dark:border-neutral-700 mt-8 py-6"> <div class="max-w-4xl mx-auto px-4 text-center"> <p class="text-sm text-neutral-600 dark:text-neutral-400"> FEP - Fundamentos de Engenharia de Prompt </p> </div> </footer> <script> // Theme Toggle
         const themeToggle = document.getElementById('theme-toggle');
         const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
         const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
@@ -1113,10 +243,4 @@
 
             explanation.classList.toggle('hidden');
             arrow.textContent = explanation.classList.contains('hidden') ? '▼' : '▲';
-        }
-    </script>
-<script src="assets/v2.js"></script>
-<script src="assets/learn.js"></script>
-<script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script>
-</body>
-</html>
+        } </script> <script src="assets/v2.js"></script> <script src="assets/learn.js"></script> <script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script> </body> </html>

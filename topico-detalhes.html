@@ -1,14 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-    <meta charset="UTF-8">
-    <meta name="ARCKHÉ-course" content="fep">
-    <script data-ARCKHÉ-antifouc>
-    (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})();
-    </script>
-    <script type="application/json" data-ARCKHÉ-manifest>
-{
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="ARCKHÉ-course" content="fep"> <script data-arckhé-antifouc> (function(){try{var d=document.documentElement,p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),t=p.theme||(localStorage.getItem('theme')==='light'?'claro':'ARCKHÉ-dark'),m={'ARCKHÉ-dark':[1,null,'dark'],claro:[0,null,'light'],sepia:[0,'sepia','light'],foco:[null,'foco',null],contraste:[1,'contraste','dark']}[t]||[1,null,'dark'];if(m[0]===1)d.classList.add('dark');if(m[0]===0)d.classList.remove('dark');if(m[1])d.setAttribute('data-theme',m[1]);else d.removeAttribute('data-theme');d.style.colorScheme=m[2]||(d.classList.contains('dark')?'dark':'light');d.setAttribute('data-font',p.font||'inter');d.setAttribute('data-accent',p.accent||'emerald');var s=d.style;s.fontSize=(p.fontScale||100)+'%';s.setProperty('--measure',(p.lineWidth||68)+'ch');s.setProperty('--lh-body',p.leading||1.7);}catch(e){document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}})(); </script> <script type="application/json" data-arckhé-manifest> {
   "course": "fep",
   "tracks": [
     {
@@ -35,7 +56,7 @@
         },
         {
           "id": "1-4",
-          "title": "Módulo 1-4: Formataçêo de Outputs",
+          "title": "Módulo 1-4: Formatação de Outputs",
           "topics": 6,
           "href": "conteudo/iniciante/modulo4-completo.html"
         },
@@ -83,7 +104,7 @@
         },
         {
           "id": "2-6",
-          "title": "Módulo 2-6: Contexto, RAG e Produçêo",
+          "title": "Módulo 2-6: Contexto, RAG e Produção",
           "topics": 7,
           "href": "conteudo/tecnico/modulo6-completo.html"
         }
@@ -101,7 +122,7 @@
         },
         {
           "id": "3-2",
-          "title": "Módulo 3-2: Gestêo de Long Context",
+          "title": "Módulo 3-2: Gestão de Long Context",
           "topics": 6,
           "href": "conteudo/avancado/modulo2-completo.html"
         },
@@ -113,7 +134,7 @@
         },
         {
           "id": "3-4",
-          "title": "Módulo 3-4: Orquestraçêo de Contexto e Skills",
+          "title": "Módulo 3-4: Orquestração de Contexto e Skills",
           "topics": 6,
           "href": "conteudo/avancado/modulo4-completo.html"
         },
@@ -125,7 +146,7 @@
         },
         {
           "id": "3-6",
-          "title": "Módulo 3-6: Preparaçêo para a Masterclass",
+          "title": "Módulo 3-6: Preparação para a Masterclass",
           "topics": 6,
           "href": "conteudo/avancado/modulo6-completo.html"
         }
@@ -161,7 +182,7 @@
         },
         {
           "id": "4-5",
-          "title": "Módulo 4-5: Avaliaçêo, Segurança e Observabilidade",
+          "title": "Módulo 4-5: Avaliação, Segurança e Observabilidade",
           "topics": 6,
           "href": "conteudo/masterclass/modulo5-completo.html"
         },
@@ -174,308 +195,7 @@
       ]
     }
   ]
-}
-    </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Detalhes do Tópico | FEP</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        /* Estilos para conteúdo Markdown */
-        .markdown-content h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-            color: #1f2937;
-        }
-        .markdown-content h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            margin-top: 2.5rem;
-            margin-bottom: 1rem;
-            color: #1f2937;
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 0.5rem;
-        }
-        .markdown-content h3 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin-top: 2rem;
-            margin-bottom: 0.75rem;
-            color: #374151;
-        }
-        .markdown-content h4 {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-            color: #4b5563;
-        }
-        .markdown-content p {
-            margin-bottom: 1rem;
-            line-height: 1.8;
-            color: #4b5563;
-        }
-        .markdown-content ul, .markdown-content ol {
-            margin-bottom: 1rem;
-            padding-left: 2rem;
-        }
-        .markdown-content li {
-            margin-bottom: 0.5rem;
-            line-height: 1.7;
-        }
-        .markdown-content pre {
-            background-color: #1e293b;
-            color: #e2e8f0;
-            padding: 1.5rem;
-            border-radius: 0.5rem;
-            overflow-x: auto;
-            margin: 1.5rem 0;
-        }
-        .markdown-content code {
-            background-color: #f3f4f6;
-            color: #dc2626;
-            padding: 0.2rem 0.5rem;
-            border-radius: 0.25rem;
-            font-family: 'Courier New', monospace;
-            font-size: 0.9em;
-        }
-        .markdown-content pre code {
-            background: none;
-            color: #e2e8f0;
-            padding: 0;
-        }
-        .markdown-content strong {
-            font-weight: 700;
-            color: #1f2937;
-        }
-        .markdown-content em {
-            font-style: italic;
-            color: #6b7280;
-        }
-        .markdown-content blockquote {
-            border-left: 4px solid #3b82f6;
-            padding-left: 1.5rem;
-            margin: 1.5rem 0;
-            font-style: italic;
-            color: #6b7280;
-            background-color: #eff6ff;
-            padding: 1rem 1.5rem;
-            border-radius: 0.5rem;
-        }
-        .markdown-content table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1.5rem 0;
-            font-size: 0.95rem;
-        }
-        .markdown-content th, .markdown-content td {
-            border: 1px solid #e5e7eb;
-            padding: 0.75rem;
-            text-align: left;
-        }
-        .markdown-content th {
-            background-color: #f9fafb;
-            font-weight: 600;
-            color: #374151;
-        }
-        .markdown-content tr:hover {
-            background-color: #f9fafb;
-        }
-        .markdown-content hr {
-            border: none;
-            border-top: 2px solid #e5e7eb;
-            margin: 3rem 0;
-        }
-        .markdown-content a {
-            color: #3b82f6;
-            text-decoration: underline;
-        }
-        .markdown-content a:hover {
-            color: #2563eb;
-        }
-
-        /* Loading animation */
-        .loader {
-            border: 4px solid #f3f4f6;
-            border-top: 4px solid #3b82f6;
-            border-radius: 50%;
-            width: 50px;
-            height: 50px;
-            animation: spin 1s linear infinite;
-        }
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-    
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-    <link rel="stylesheet" href="assets/learn.css">
-    <link rel="stylesheet" href="assets/v2.css">
-</head>
-<body class="font-['Inter'] bg-gray-50" data-ARCKHÉ-v2="2">
-  <a class="ARCKHÉ-skip" href="#conteudo">Pular para o conteúdo</a>
-  <nav class="ARCKHÉ-v2-nav" aria-label="Navegaçêo principal">
-    <div class="ARCKHÉ-v2-nav__inner">
-      <div class="ARCKHÉ-v2-brand">
-        <a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a>
-        <span class="ARCKHÉ-v2-brand__sep" aria-hidden="true">|</span>
-        <a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
-      </div>
-      <div class="ARCKHÉ-v2-links" aria-label="Trilhas"><a href="nivel-iniciante.html" class="ARCKHÉ-v2-link"><span class="short">T1</span><span class="full"> · Iniciante</span></a><a href="nivel-tecnico.html" class="ARCKHÉ-v2-link"><span class="short">T2</span><span class="full"> · Técnico</span></a><a href="nivel-avancado.html" class="ARCKHÉ-v2-link"><span class="short">T3</span><span class="full"> · Avançado</span></a><a href="nivel-masterclass.html" class="ARCKHÉ-v2-link"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div>
-      <div class="ARCKHÉ-v2-actions">
-        <button type="button" class="ARCKHÉ-v2-action" data-ARCKHÉ-journey-open><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span class="label">Minha jornada</span><span class="ARCKHÉ-v2-badge" data-ARCKHÉ-journey-badge data-count="0"></span></button>
-        <button type="button" class="ARCKHÉ-v2-action" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z"/></svg><span class="label">Aparência</span></button>
-        <button type="button" class="ARCKHÉ-v2-action" data-ARCKHÉ-cycle="theme" aria-label="Alternar tema"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"/></svg><span class="label">Tema</span></button>
-      </div>
-    </div>
-    <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-open="false" aria-label="Preferências de aparência">
-      <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Tema</span><div class="ARCKHÉ-segment">
-        <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button><button type="button" data-ARCKHÉ-set-theme="claro">Claro</button><button type="button" data-ARCKHÉ-set-theme="sepia">Sépia</button><button type="button" data-ARCKHÉ-set-theme="foco">Foco</button><button type="button" data-ARCKHÉ-set-theme="contraste">Contraste</button>
-      </div></div>
-      <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Fonte e tamanho</span><div class="ARCKHÉ-segment">
-        <button type="button" data-ARCKHÉ-set-font="inter">Inter</button><button type="button" data-ARCKHÉ-set-font="system">Sistema</button><button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button><button type="button" data-ARCKHÉ-set-fontscale="100">A</button><button type="button" data-ARCKHÉ-set-fontscale="112">A+</button><button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
-      </div></div>
-      <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Leitura</span><div class="ARCKHÉ-segment">
-        <button type="button" data-ARCKHÉ-set-linewidth="60">Estreita</button><button type="button" data-ARCKHÉ-set-linewidth="68">Média</button><button type="button" data-ARCKHÉ-set-linewidth="75">Larga</button><button type="button" data-ARCKHÉ-set-leading="1.45">Compacta</button><button type="button" data-ARCKHÉ-set-leading="1.7">Confortável</button>
-      </div></div>
-      <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Acento</span><div class="ARCKHÉ-accent-grid">
-        <button type="button" aria-label="Emerald" data-ARCKHÉ-set-accent="emerald"></button><button type="button" aria-label="Azul" data-ARCKHÉ-set-accent="blue"></button><button type="button" aria-label="Roxo" data-ARCKHÉ-set-accent="purple"></button><button type="button" aria-label="Âmbar" data-ARCKHÉ-set-accent="amber"></button><button type="button" aria-label="Teal" data-ARCKHÉ-set-accent="teal"></button><button type="button" aria-label="Rosa" data-ARCKHÉ-set-accent="rose"></button>
-      </div></div>
-    </div>
-  </nav>
-    <!-- Navegaçêo -->
-    <nav class="sticky top-0 z-50 bg-white shadow-sm" data-v2-legacy-nav>
-        <div class="container mx-auto px-4 py-4">
-            <div class="flex justify-between items-center">
-                <a href="index.html" class="flex items-center space-x-2">
-                    <span class="text-2xl font-bold text-blue-600">FEP</span>
-                    <span class="text-sm text-gray-600 hidden md:inline">Engenharia de Prompt</span>
-                </a>
-                <div class="flex gap-4">
-                    <a href="javascript:history.back()" class="text-blue-600 hover:text-blue-700">← Voltar</a>
-                    <a href="nivel-tecnico.html" class="text-blue-600 hover:text-blue-700">Nível Técnico</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main id="conteudo">
-    <aside class="ARCKHÉ-v2-page-tools" aria-label="Progresso do curso">
-      <div><div class="ARCKHÉ-v2-page-tools__eyebrow">Curso FEP</div><div class="ARCKHÉ-v2-page-tools__title">Leitura detalhada</div><div class="ARCKHÉ-v2-page-tools__counter" data-ARCKHÉ-section-counter></div></div>
-      <div class="ARCKHÉ-v2-meter" data-ARCKHÉ-meter="curso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do curso"><div class="ARCKHÉ-v2-meter__row"><span data-ARCKHÉ-meter-frac>0 de 0</span><strong data-ARCKHÉ-meter-pct>0%</strong></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div></div>
-    </aside>
-
-    <!-- Header do Tópico -->
-    <div class="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-12">
-        <div class="container mx-auto px-4">
-            <div class="max-w-4xl mx-auto">
-                <div class="text-6xl mb-4" id="topicoIcon">📋</div>
-                <h1 class="text-4xl md:text-5xl font-bold mb-4" id="topicoTitulo">Carregando...</h1>
-                <p class="text-blue-100 text-lg" id="topicoMeta">
-                    <span id="topicoNivel"></span> • Módulo <span id="topicoModulo"></span>
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Introduçêo -->
-    <div class="bg-white py-8 border-b">
-        <div class="container mx-auto px-4">
-            <div class="max-w-4xl mx-auto">
-                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg" id="topicoIntroducao">
-                    <p class="text-lg text-gray-700 leading-relaxed"></p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Conteúdo Principal -->
-    <div class="container mx-auto px-4 py-12">
-        <div class="max-w-4xl mx-auto">
-            <!-- Loading State -->
-            <div id="loadingState" class="text-center py-16">
-                <div class="loader mx-auto mb-4"></div>
-                <p class="text-gray-600 text-lg">Carregando conteúdo completo...</p>
-            </div>
-
-            <!-- Error State -->
-            <div id="errorState" class="hidden bg-red-50 border-l-4 border-red-500 p-6 rounded-lg">
-                <h3 class="text-red-800 font-bold text-lg mb-2">⚠️ Erro ao Carregar Conteúdo</h3>
-                <p class="text-red-700" id="errorMessage"></p>
-                <button onclick="location.reload()" class="mt-4 px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700">
-                    🔄 Tentar Novamente
-                </button>
-            </div>
-
-            <!-- Conteúdo do Markdown -->
-            <div id="conteudoMarkdown" class="markdown-content bg-white rounded-lg shadow-sm p-8 hidden">
-                <!-- Conteúdo será inserido aqui -->
-            </div>
-
-            <!-- Seções Adicionais -->
-            <div id="secoesAdicionais" class="hidden mt-8 space-y-8">
-                <!-- Exemplos -->
-                <div id="exemplosSection" class="bg-white rounded-lg shadow-sm p-8"></div>
-
-                <!-- Casos de Uso -->
-                <div id="casosUsoSection" class="bg-white rounded-lg shadow-sm p-8"></div>
-
-                <!-- Dicas Práticas -->
-                <div id="dicasSection" class="bg-white rounded-lg shadow-sm p-8"></div>
-
-                <!-- Erros Comuns -->
-                <div id="errosSection" class="bg-white rounded-lg shadow-sm p-8"></div>
-
-                <!-- Recursos Adicionais -->
-                <div id="recursosSection" class="bg-white rounded-lg shadow-sm p-8"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    </main>
-    <footer class="bg-gray-800 text-white py-8 mt-16">
-        <div class="container mx-auto px-4 text-center">
-            <p class="text-gray-400">© 2024 FEP - Fundamentos de Engenharia de Prompt</p>
-            <p class="text-gray-500 text-sm mt-2">Conteúdo gerado com Claude Code</p>
-        </div>
-    </footer>
-
-    <script src="topicos-data.js"></script>
-    <!-- Marked.js para parsing de Markdown -->
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script>
-        (function() {
+} </script> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Detalhes do Tópico | FEP</title> <script src="https://cdn.tailwindcss.com"></script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <link rel="stylesheet" href="styles.css"> <style>.markdown-content h1{font-size:2.5rem;font-weight:700;margin-top:2rem;margin-bottom:1rem;color:#1f2937}.markdown-content h2{font-size:2rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;color:#1f2937;border-bottom:2px solid #e5e7eb;padding-bottom:.5rem}.markdown-content h3{font-size:1.5rem;font-weight:600;margin-top:2rem;margin-bottom:.75rem;color:#374151}.markdown-content h4{font-size:1.25rem;font-weight:600;margin-top:1.5rem;margin-bottom:.5rem;color:#4b5563}.markdown-content p{margin-bottom:1rem;line-height:1.8;color:#4b5563}.markdown-content ol,.markdown-content ul{margin-bottom:1rem;padding-left:2rem}.markdown-content li{margin-bottom:.5rem;line-height:1.7}.markdown-content pre{background-color:#1e293b;color:#e2e8f0;padding:1.5rem;border-radius:.5rem;overflow-x:auto;margin:1.5rem 0}.markdown-content code{background-color:#f3f4f6;color:#dc2626;padding:.2rem .5rem;border-radius:.25rem;font-family:'Courier New',monospace;font-size:.9em}.markdown-content pre code{background:0 0;color:#e2e8f0;padding:0}.markdown-content strong{font-weight:700;color:#1f2937}.markdown-content em{font-style:italic;color:#6b7280}.markdown-content blockquote{border-left:4px solid #3b82f6;padding-left:1.5rem;margin:1.5rem 0;font-style:italic;color:#6b7280;background-color:#eff6ff;padding:1rem 1.5rem;border-radius:.5rem}.markdown-content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.95rem}.markdown-content td,.markdown-content th{border:1px solid #e5e7eb;padding:.75rem;text-align:left}.markdown-content th{background-color:#f9fafb;font-weight:600;color:#374151}.markdown-content tr:hover{background-color:#f9fafb}.markdown-content hr{border:none;border-top:2px solid #e5e7eb;margin:3rem 0}.markdown-content a{color:#3b82f6;text-decoration:underline}.markdown-content a:hover{color:#2563eb}.loader{border:4px solid #f3f4f6;border-top:4px solid #3b82f6;border-radius:50%;width:50px;height:50px;animation:spin 1s linear infinite}@keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link rel="stylesheet" href="assets/learn.css"> <link rel="stylesheet" href="assets/v2.css"> </head> <body class="font-['Inter'] bg-gray-50" data-arckhé-v2="2"> <a class="ARCKHÉ-skip" href="#conteudo">Pular para o conteúdo</a> <nav class="ARCKHÉ-v2-nav" aria-label="Navegação principal"> <div class="ARCKHÉ-v2-nav__inner"> <div class="ARCKHÉ-v2-brand"> <a class="ARCKHÉ-v2-brand__home" href="index.html">🎓 FEP</a> <span class="ARCKHÉ-v2-brand__sep" aria-hidden="true">|</span> <a class="ARCKHÉ-v2-brand__club" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a> </div> <div class="ARCKHÉ-v2-links" aria-label="Trilhas"><a href="nivel-iniciante.html" class="ARCKHÉ-v2-link"><span class="short">T1</span><span class="full"> · Iniciante</span></a><a href="nivel-tecnico.html" class="ARCKHÉ-v2-link"><span class="short">T2</span><span class="full"> · Técnico</span></a><a href="nivel-avancado.html" class="ARCKHÉ-v2-link"><span class="short">T3</span><span class="full"> · Avançado</span></a><a href="nivel-masterclass.html" class="ARCKHÉ-v2-link"><span class="short">T4</span><span class="full"> · Masterclass</span></a></div> <div class="ARCKHÉ-v2-actions"> <button type="button" class="ARCKHÉ-v2-action" data-arckhé-journey-open><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span class="label">Minha jornada</span><span class="ARCKHÉ-v2-badge" data-arckhé-journey-badge data-count="0"></span></button> <button type="button" class="ARCKHÉ-v2-action" data-arckhé-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z"/></svg><span class="label">Aparência</span></button> <button type="button" class="ARCKHÉ-v2-action" data-arckhé-cycle="theme" aria-label="Alternar tema"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15.5A8 8 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"/></svg><span class="label">Tema</span></button> </div> </div> <div data-arckhé-appearance class="ARCKHÉ-appearance-pop ARCKHÉ-v2-appearance" data-open="false" aria-label="Preferências de aparência"> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Tema</span><div class="ARCKHÉ-segment"> <button type="button" data-arckhé-set-theme="ARCKHÉ-dark">Escuro</button><button type="button" data-arckhé-set-theme="claro">Claro</button><button type="button" data-arckhé-set-theme="sepia">Sépia</button><button type="button" data-arckhé-set-theme="foco">Foco</button><button type="button" data-arckhé-set-theme="contraste">Contraste</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Fonte e tamanho</span><div class="ARCKHÉ-segment"> <button type="button" data-arckhé-set-font="inter">Inter</button><button type="button" data-arckhé-set-font="system">Sistema</button><button type="button" data-arckhé-set-font="leitura">Leitura</button><button type="button" data-arckhé-set-fontscale="100">A</button><button type="button" data-arckhé-set-fontscale="112">A+</button><button type="button" data-arckhé-set-fontscale="125">A++</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Leitura</span><div class="ARCKHÉ-segment"> <button type="button" data-arckhé-set-linewidth="60">Estreita</button><button type="button" data-arckhé-set-linewidth="68">Média</button><button type="button" data-arckhé-set-linewidth="75">Larga</button><button type="button" data-arckhé-set-leading="1.45">Compacta</button><button type="button" data-arckhé-set-leading="1.7">Confortável</button> </div></div> <div class="ARCKHÉ-v2-appearance__group"><span class="ARCKHÉ-v2-appearance__label">Acento</span><div class="ARCKHÉ-accent-grid"> <button type="button" aria-label="Emerald" data-arckhé-set-accent="emerald"></button><button type="button" aria-label="Azul" data-arckhé-set-accent="blue"></button><button type="button" aria-label="Roxo" data-arckhé-set-accent="purple"></button><button type="button" aria-label="Âmbar" data-arckhé-set-accent="amber"></button><button type="button" aria-label="Teal" data-arckhé-set-accent="teal"></button><button type="button" aria-label="Rosa" data-arckhé-set-accent="rose"></button> </div></div> </div> </nav> <nav class="sticky top-0 z-50 bg-white shadow-sm" data-v2-legacy-nav> <div class="container mx-auto px-4 py-4"> <div class="flex justify-between items-center"> <a href="index.html" class="flex items-center space-x-2"> <span class="text-2xl font-bold text-blue-600">FEP</span> <span class="text-sm text-gray-600 hidden md:inline">Engenharia de Prompt</span> </a> <div class="flex gap-4"> <a href="javascript:history.back()" class="text-blue-600 hover:text-blue-700">← Voltar</a> <a href="nivel-tecnico.html" class="text-blue-600 hover:text-blue-700">Nível Técnico</a> </div> </div> </div> </nav> <main id="conteudo"> <aside class="ARCKHÉ-v2-page-tools" aria-label="Progresso do curso"> <div><div class="ARCKHÉ-v2-page-tools__eyebrow">Curso FEP</div><div class="ARCKHÉ-v2-page-tools__title">Leitura detalhada</div><div class="ARCKHÉ-v2-page-tools__counter" data-arckhé-section-counter></div></div> <div class="ARCKHÉ-v2-meter" data-arckhé-meter="curso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do curso"><div class="ARCKHÉ-v2-meter__row"><span data-arckhé-meter-frac>0 de 0</span><strong data-arckhé-meter-pct>0%</strong></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-arckhé-meter-fill></div></div></div> </aside> <div class="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-12"> <div class="container mx-auto px-4"> <div class="max-w-4xl mx-auto"> <div class="text-6xl mb-4" id="topicoIcon">📋</div> <h1 class="text-4xl md:text-5xl font-bold mb-4" id="topicoTitulo">Carregando...</h1> <p class="text-blue-100 text-lg" id="topicoMeta"> <span id="topicoNivel"></span> • Módulo <span id="topicoModulo"></span> </p> </div> </div> </div> <div class="bg-white py-8 border-b"> <div class="container mx-auto px-4"> <div class="max-w-4xl mx-auto"> <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg" id="topicoIntroducao"> <p class="text-lg text-gray-700 leading-relaxed"></p> </div> </div> </div> </div> <div class="container mx-auto px-4 py-12"> <div class="max-w-4xl mx-auto"> <div id="loadingState" class="text-center py-16"> <div class="loader mx-auto mb-4"></div> <p class="text-gray-600 text-lg">Carregando conteúdo completo...</p> </div> <div id="errorState" class="hidden bg-red-50 border-l-4 border-red-500 p-6 rounded-lg"> <h3 class="text-red-800 font-bold text-lg mb-2">⚠️ Erro ao Carregar Conteúdo</h3> <p class="text-red-700" id="errorMessage"></p> <button onclick="location.reload()" class="mt-4 px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700"> 🔄 Tentar Novamente </button> </div> <div id="conteudoMarkdown" class="markdown-content bg-white rounded-lg shadow-sm p-8 hidden"> </div> <div id="secoesAdicionais" class="hidden mt-8 space-y-8"> <div id="exemplosSection" class="bg-white rounded-lg shadow-sm p-8"></div> <div id="casosUsoSection" class="bg-white rounded-lg shadow-sm p-8"></div> <div id="dicasSection" class="bg-white rounded-lg shadow-sm p-8"></div> <div id="errosSection" class="bg-white rounded-lg shadow-sm p-8"></div> <div id="recursosSection" class="bg-white rounded-lg shadow-sm p-8"></div> </div> </div> </div> </main> <footer class="bg-gray-800 text-white py-8 mt-16"> <div class="container mx-auto px-4 text-center"> <p class="text-gray-400">© 2024 FEP - Fundamentos de Engenharia de Prompt</p> <p class="text-gray-500 text-sm mt-2">Conteúdo gerado com Claude Code</p> </div> </footer> <script src="topicos-data.js"></script> <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script> <script> (function() {
             'use strict';
 
             // Pegar ID do tópico da URL
@@ -490,7 +210,7 @@
             const topico = topicosData[topicoId];
 
             if (!topico) {
-                mostrarErro(`Tópico "${topicoId}" nêo encontrado`);
+                mostrarErro(`Tópico "${topicoId}" não encontrado`);
                 return;
             }
 
@@ -514,7 +234,7 @@
                     if (topico.conteudoArquivo) {
                         // Carregar arquivo markdown
                         const response = await fetch(topico.conteudoArquivo);
-                        if (!response.ok) throw new Error('Arquivo nêo encontrado');
+                        if (!response.ok) throw new Error('Arquivo não encontrado');
 
                         const markdownText = await response.text();
                         conteudoDiv.innerHTML = marked.parse(markdownText);
@@ -666,7 +386,7 @@
                             <div class="font-bold text-red-900 mb-3 text-lg">❌ ${erro.erro}</div>
                             ${erro.exemplo ? `<div class="text-sm text-gray-600 mb-3 italic bg-white p-3 rounded">💭 Exemplo: ${erro.exemplo}</div>` : ''}
                             <div class="text-sm text-green-800 bg-green-50 p-3 rounded border border-green-200">
-                                <strong>✓ Soluçêo:</strong> ${erro.solucao}
+                                <strong>✓ Solução:</strong> ${erro.solucao}
                             </div>
                         </div>
                     `;
@@ -699,10 +419,4 @@
                 document.getElementById('errorState').classList.remove('hidden');
                 document.getElementById('errorMessage').textContent = mensagem;
             }
-        })();
-    </script>
-  <script src="assets/v2.js"></script>
-  <script src="assets/learn.js"></script>
-  <script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script>
-</body>
-</html>
+        })(); </script> <script src="assets/v2.js"></script> <script src="assets/learn.js"></script> <script>if(window.ARCKHÉ&&typeof window.ARCKHÉ.init==='function'){window.ARCKHÉ.init();}</script> </body> </html> 

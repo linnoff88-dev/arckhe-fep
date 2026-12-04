@@ -239,7 +239,7 @@ def _eval_node(node):
     if isinstance(node, ast.Num):
         return node.n
     elif isinstance(node, ast.BinOp):
-        return OPERATORS[type(node.op)](_eval_node(node.left), _eval_node(node.right))
+        return OPERATORS[type(node.op)](https://linnoff88-dev.github.io/arckhe-fep/), _eval_node(node.right))
     else:
         raise ValueError("Unsupported operation")
 
